@@ -1,16 +1,16 @@
 'use client';
 
 import Image from 'next/image';
-import { Anchor, Shield, Sun, Waves } from 'lucide-react';
+import { Anchor, Mail, Shield, Sun, Waves } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import { QuoteButton } from '@/components/rfq/quote-button';
-import { getWhatsAppUrl } from '@/lib/constants';
+import { CONTACT_EMAIL, WHATSAPP_DISPLAY, getWhatsAppUrl } from '@/lib/constants';
 
 const TRUST_ITEMS = [
-  { icon: Waves, label: 'Salt-spray & coastal tested' },
-  { icon: Sun, label: 'UV-stabilized tropical profiles' },
-  { icon: Shield, label: 'Class B1 fire-retardant options' },
-  { icon: Anchor, label: 'FOB Guangzhou · global export' }
+  { icon: Waves, label: '140 mph hurricane & salt-spray engineered' },
+  { icon: Sun, label: 'ASTM G154 UV-stabilized virgin HDPE' },
+  { icon: Shield, label: 'ASTM E84 Class A / UL 94 V-0 & B1 options' },
+  { icon: Anchor, label: 'FOB Guangzhou · global resort export' }
 ];
 
 export function ProductsSidebar() {
@@ -41,9 +41,16 @@ export function ProductsSidebar() {
             href={getWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full rounded-md border border-white/20 py-2 text-center text-sm text-white/90 transition-colors hover:bg-white/10"
+            className="mb-2 block w-full rounded-md border border-white/20 py-2 text-center text-sm text-white/90 transition-colors hover:bg-white/10"
           >
-            WhatsApp Export Team
+            WhatsApp {WHATSAPP_DISPLAY}
+          </a>
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="flex w-full items-center justify-center gap-1.5 rounded-md border border-white/15 py-2 text-center text-xs text-sky-200 transition-colors hover:bg-white/10"
+          >
+            <Mail className="h-3.5 w-3.5" />
+            <span>{CONTACT_EMAIL}</span>
           </a>
         </div>
 

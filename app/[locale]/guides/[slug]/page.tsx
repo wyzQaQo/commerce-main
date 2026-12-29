@@ -1,10 +1,10 @@
 import { notFound } from 'next/navigation';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { JsonLd } from '@/components/seo/json-ld';
 import { getPillarBySlug, getAllPillarSlugs, type PillarPage } from '@/lib/pillars';
 import { getProductBySlug, getLocalized } from '@/lib/data';
-import { buildBreadcrumbJsonLd } from '@/lib/metadata';
+import { buildBreadcrumbJsonLd, buildMetadata } from '@/lib/metadata';
 import { SITE_URL } from '@/lib/constants';
 import type { Locale } from '@/lib/types';
 
@@ -23,13 +23,12 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const pillar = getPillarBySlug(slug);
   if (!pillar) return {};
-  return {
+  return buildMetadata({
     title: pillar.title,
     description: pillar.description,
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/guides/${slug}`
-    }
-  };
+    path: `/guides/${slug}`,
+    locale
+  });
 }
 
 function PillarBody({ pillar, loc }: { pillar: PillarPage; loc: Locale }) {

@@ -32,7 +32,7 @@
       "fr": "palmiers artificiels, aménagement paysager d'hôtel, palmiers synthétiques, décoration de resort, vente en gros B2B",
       "de": "künstliche Palmen, Hotel-Landschaftsbau, synthetische Palmen, Resort-Dekoration, B2B-Großhandel"
     },
-    "coverImage": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+    "coverImage": "/images/blog/hotel-artificial-palm-thatch.webp",
     "publishedAt": "2025-03-15",
     "author": "PalmGrass Team",
     "contentFile": "why-artificial-palms-for-hotels.md"
@@ -70,7 +70,7 @@
       "fr": "chaume résistant aux UV, indice UV gazon artificiel, matériaux synthétiques extérieurs, ASTM G154",
       "de": "UV-beständiges Reet, UV-Wert Kunstrasen, synthetische Außenmaterialien, ASTM G154"
     },
-    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+    "coverImage": "/images/blog/uv-resistant-synthetic-thatch.webp",
     "publishedAt": "2025-02-28",
     "author": "PalmGrass Team",
     "contentFile": "uv-resistant-materials-guide.md"
@@ -108,7 +108,7 @@
       "fr": "commande de palmiers en gros, MOQ chaume artificiel, importation en vrac, fret maritime CBM",
       "de": "Palmen-Großhandelsbestellung, MOQ synthetisches Reet, Massenimport, Seefracht CBM"
     },
-    "coverImage": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=800&q=80",
+    "coverImage": "/images/blog/wholesale-thatch-container-export.webp",
     "publishedAt": "2025-01-20",
     "author": "PalmGrass Team",
     "contentFile": "wholesale-ordering-tips.md"

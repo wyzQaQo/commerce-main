@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | 合成茅葺き屋根メーカー",
-    "description": "工場直営の合成茅葺き屋根メーカー — リゾート・ホテル・別荘向けパーム、ニッパ、カジャン、リード、ストロー製パネル。卸売・OEM対応。",
+    "title": "100Tiki | 耐台風・難燃クラスA合成茅葺き屋根メーカー",
+    "description": "工場直営の合成茅葺き屋根メーカーです。風速140mph耐台風・ASTM E84クラスA難燃HDPE、パーム・ニパ・カジャン屋根を世界のリゾートへ供給します。",
     "keywords": "合成茅葺き, 人工パームサッチ, ニッパサッチ, カジャン屋根, B2B卸売, 防炎サッチ, リゾート屋根"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "茅葺き製品ライン",
-    "categoriesSubtitle": "リゾート、パラパ、ティキハット、エコロッジ向け6つの地域プロファイル",
+    "categoriesSubtitle": "耐台風クラスA HDPEを含む7種類の建築・地域別プロファイルをご用意しています",
     "viewCategory": "ラインを見る",
     "statsTitle": "PalmGrass Proが選ばれる理由",
     "featuredTitle": "おすすめ茅葺きパネル",
@@ -34,12 +34,12 @@
     "aboutText": "広州に拠点を置く合成茅葺き屋根専門メーカー。ホテル、リゾート、テーマパーク、エコツーリズム向けに、防炎仕様のパーム・ニッパ・カジャン・リード・ストロー各プロファイルを、OEMサイズ、技術サポート、24時間以内の見積もり付きで50カ国以上の施工会社に供給しています。",
     "learnMore": "詳しく見る",
     "viewAllProducts": "全製品を見る",
-    "aboutLink": "About Link"
+    "aboutLink": "自社工場のご案内"
   },
   "products": {
-    "title": "合成茅葺きパネル・屋根材 | PalmGrass Pro",
-    "h1": "合成茅葺きパネル・屋根材",
-    "description": "工場直営の合成茅葺きパネル一覧 — パーム、ニッパ、カジャン、リード、ストロー、マクティ。防炎オプション、OEMサイズ、卸売価格。",
+    "title": "合成茅葺き・耐台風クラスA HDPE屋根 | 100Tiki",
+    "h1": "合成茅葺きパネルおよび沿岸耐台風クラスA HDPE屋根システム",
+    "description": "風速140mph対応クラスA難燃HDPE、パーム、ニパ、カジャン、リード、マクティの各合成茅葺き屋根を工場直販・OEM対応でご提供します。",
     "filterCategory": "カテゴリー",
     "filterBrand": "ブランド",
     "filterPrice": "価格帯",
@@ -67,18 +67,18 @@
     "noSpecs": "記載された仕様はありません。",
     "heading": "合成茅葺きパネル・屋根材",
     "listHeading": "合成茅葺きパネル ラインアップ",
-    "buyerGuides": "購入ガイド",
+    "buyerGuides": "バイヤー向け技術ガイド",
     "specCartonSize": "カートンサイズ",
     "specCartonWeight": "カートン重量",
     "specPanelsPerCarton": "カートンあたりパネル数",
     "specCartonVolume": "カートン容積",
     "specPriceBand": "価格帯",
-    "priceUnit": "1m²あたり",
+    "priceUnit": "/ パネル",
     "breadcrumbHome": "ホーム",
     "breadcrumbProducts": "製品",
-    "faqWhereUsed": "この製品はどこで使用されますか？",
-    "faqLifespan": "耐用年数はどのくらいですか？",
-    "faqFireRating": "防火等級はどれに該当しますか？",
+    "faqWhereUsed": "{name}はどのような施設に採用されますか？",
+    "faqLifespan": "{name}の屋外耐用年数はどのくらいですか？",
+    "faqFireRating": "{name}の難燃・防火等級は何ですか？",
     "faqMoq": "最小発注数量はいくらですか？",
     "faqInstall": "どのように施工しますか？",
     "faqSample": "サンプルを注文できますか？",
@@ -92,18 +92,52 @@
     "certTitle": "認証",
     "compareTitle": "合成茅葺きと天然茅葺きの比較",
     "useCasesTitle": "主な用途",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison 導入",
-    "comparisonTitle": "Comparison タイトル",
-    "containerTitle": "Container タイトル",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description タイトル",
-    "environmentsLead": "海岸部・強UV・多湿環境向けに設計。",
-    "faqMaintenance": "メンテナンスはどの程度必要ですか？",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "使用箇所"
+    "browseCategory": "{category}の一覧を見る",
+    "comparisonLead": "{ours}と{alternative}の性能比較をご確認いただけます。",
+    "comparisonTitle": "合成茅葺きと天然茅葺きの比較",
+    "containerTitle": "梱包仕様・コンテナ積載量計算（CBM）",
+    "coreParameters": "主要技術仕様",
+    "descriptionTitle": "製品詳細・施工ガイド",
+    "environmentsLead": "{name}が適しているリゾート・沿岸施設の施工環境です。",
+    "faqMaintenance": "{name}にはどの程度のメンテナンスが必要ですか？",
+    "guide": {
+      "title": "商業施設向け合成茅葺き屋根の選定ポイント",
+      "body": "設計事務所や施工会社様は、防火適合性・耐風圧性能・耐UV色安定性・コンテナ輸送効率の4基準で合成茅葺き屋根を評価されています。",
+      "items": [
+        {
+          "term": "難燃規格（クラスA・B1）",
+          "detail": "ASTM E84クラスA / UL 94 V-0練り込みバージンHDPE、またはDIN 4102-1クラスB1から施設要件に合わせて選定いただけます。"
+        },
+        {
+          "term": "風速140 mphの沿岸耐風固定",
+          "detail": "台風帯では316Lステンレス防風レール（20〜25cm間隔）と連動ロック式棟・軒先キットの併用を推奨しています。"
+        },
+        {
+          "term": "耐塩害・耐UV性能",
+          "detail": "HALS耐候安定剤配合のバージンHDPEがASTM B117塩水噴霧およびASTM G154 3,000時間UV試験（ΔE < 3）に対応します。"
+        },
+        {
+          "term": "輸出梱包・最小発注量（MOQ）",
+          "detail": "FOB広州にてパレット梱包出荷いたします。20フィートコンテナ1本で概ね1,500〜2,000 m²積載可能です。"
+        }
+      ]
+    },
+    "guide2": {
+      "title": "建築様式に合わせたプロファイル選定",
+      "body": "量産前に設計承認用のカラーサンプルボックスをお取り寄せいただけます。",
+      "items": [
+        {
+          "term": "沿岸耐台風クラスA HDPEシステム",
+          "detail": "水上ヴィラやビーチフロントのティキバーなど、高い防火性と耐風圧が求められる施設に最適です。"
+        },
+        {
+          "term": "パーム・ニパ・カジャン各種ライン",
+          "detail": "15〜20年以上の長寿命と自然な陰影表現を両立し、葺き替えコストを大幅に削減します。"
+        }
+      ]
+    },
+    "relatedInCategory": "{category}の関連製品",
+    "whereUsed": "主な採用用途"
   },
   "cbm": {
     "title": "CBM・輸送計算ツール",
@@ -136,23 +170,75 @@
     "dragHint": "ハンドルをドラッグして比較"
   },
   "projects": {
-    "title": "合成茅葺き施工事例 | PalmGrass Pro",
-    "description": "世界中の合成茅葺き施工事例 — リゾート、ホテル、水上ヴィラ、テーマパーク。実際の茅葺き屋根の施工ケースをご紹介。",
+    "title": "世界の合成茅葺き屋根 施工事例 | 100Tiki",
+    "description": "50か国以上の水上ヴィラ、ビーチクラブ、リゾートレストラン、テーマパークへの合成茅葺き屋根納入実績をご紹介します。",
     "region": "地域",
     "heading": "合成茅葺き施工事例",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "厳しい沿岸環境での納入実績",
+      "body": "すべての出荷にカラーロット管理、施工図面、コンテナ積載計画書を添付しています。",
+      "items": [
+        {
+          "term": "水上ヴィラ・離島リゾート",
+          "detail": "軽量なバージンHDPEモジュールが桟橋構造への荷重を抑えつつ、潮風による腐食を防ぎます。"
+        },
+        {
+          "term": "ビーチフロント飲食施設",
+          "detail": "樹脂一体型の難燃仕様により、ホテル・商業施設の安全審査を円滑にクリアできます。"
+        }
+      ]
+    },
+    "guide2": {
+      "title": "サンプル・参考資料のご請求",
+      "body": "屋根勾配・設計風速・ご希望の色調をお知らせいただければ、24時間以内にご提案いたします。",
+      "items": [
+        {
+          "term": "国際クーリエによるサンプル発送",
+          "detail": "発注前の設計承認用として、カラーサンプルボックスを世界各地へ迅速発送いたします。"
+        },
+        {
+          "term": "入札・設計提出用資料",
+          "detail": "SKU仕様書、CBM計算書、固定ピッチ図面、難燃・耐UV試験資料をご提供します。"
+        }
+      ]
+    },
+    "h1": "世界のリゾート合成茅葺き屋根 施工事例"
   },
   "blog": {
-    "title": "人工茅ブログ | PalmGrass Pro",
-    "description": "人工茅ブログ — PalmGrass Proによる合成茅業界のインサイト、購入ガイド、耐UV性、卸売発注のコツ。",
+    "title": "合成茅葺き屋根 技術ブログ | 100Tiki",
+    "description": "耐台風クラスA HDPE茅葺き、ASTM G154耐UV試験、防火規格、コンテナ輸入のノウハウをわかりやすく解説します。",
     "readMore": "続きを読む",
     "backToList": "ブログ一覧へ",
     "heading": "人工茅ブログ＆ニュース",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "リゾート調達担当者様向けの主要テーマ",
+      "body": "海外ホテル・リゾート案件の実務に基づき、設計・調達に役立つ技術情報を発信しています。",
+      "items": [
+        {
+          "term": "素材科学と耐候性試験",
+          "detail": "HALS配合バージンHDPEが再生樹脂や天然茅葺きと比べて長期耐久性に優れる理由を解説します。"
+        },
+        {
+          "term": "海上輸送・CBM計画",
+          "detail": "着工前にカートン数、20ft/40HC積載率、製造リードタイムを正確に把握できます。"
+        }
+      ]
+    },
+    "guide2": {
+      "title": "案件ごとの個別相談も承ります",
+      "body": "sales@100tiki.com または WhatsApp（+1 (786) 408-2951）までお気軽にお問い合わせください。",
+      "items": [
+        {
+          "term": "図面からの数量拾い出し",
+          "detail": "PDF・CAD図面をお送りいただければ、24時間以内にパネル・棟材数量を算出します。"
+        },
+        {
+          "term": "OEMカラー調色対応",
+          "detail": "既存リゾート建築になじむカスタム色調での生産にも対応しています。"
+        }
+      ]
+    },
+    "h1": "合成茅葺き屋根の技術情報・調達ガイド"
   },
   "about": {
     "title": "合成茅葺きメーカーについて | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "合成茅葺きメーカーについて"
   },
   "contact": {
-    "title": "茅葺き屋根メーカーへのお問い合わせ | PalmGrass Pro",
-    "description": "茅葺き屋根メーカーPalmGrass Proへの合成茅の卸売お問い合わせ、特注品、工場直営見積もりはこちら。24時間以内にご返信。",
+    "title": "お問い合わせ・お見積り依頼 | 100Tiki",
+    "description": "耐台風クラスA HDPE茅葺き屋根のお見積り・サンプル請求は sales@100tiki.com または WhatsApp +1 (786) 408-2951 までお気軽にどうぞ。",
     "formTitle": "問い合わせ送信",
     "name": "お名前",
     "email": "メールアドレス",
@@ -228,9 +314,35 @@
     "addressLabel": "住所",
     "chatWhatsApp": "WhatsAppでチャット",
     "heading": "茅葺き屋根メーカーへのお問い合わせ",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "お見積り依頼時にご共有いただきたい項目",
+      "body": "以下の4項目をお知らせいただくと、輸出担当より24時間以内にFOB見積りとコンテナ試算をご返信いたします。",
+      "items": [
+        {
+          "term": "屋根面積と勾配",
+          "detail": "概算施工面積（m²）、屋根勾配、棟・隅棟の延長距離をご共有ください。"
+        },
+        {
+          "term": "防火・耐風要件",
+          "detail": "ASTM E84クラスA / UL 94 V-0、DIN 4102-1 B1、および沿岸設計風速（最大140 mph）をお知らせください。"
+        }
+      ]
+    },
+    "guide2": {
+      "title": "輸出窓口への直接連絡先",
+      "body": "中間マージンなしの工場直販体制で、技術相談から出荷まで一貫対応いたします。",
+      "items": [
+        {
+          "term": "営業メール窓口",
+          "detail": "sales@100tiki.com — 図面・数量表・仕様書をお送りください（24時間以内返信）。"
+        },
+        {
+          "term": "WhatsApp 輸出デスク",
+          "detail": "+1 (786) 408-2951 — サンプル手配や色確認、出荷日程のご相談に便利です。"
+        }
+      ]
+    },
+    "h1": "合成茅葺き屋根の工場直送お見積り依頼"
   },
   "footer": {
     "quickLinks": "クイックリンク",
@@ -240,13 +352,19 @@
     "tagline": "リゾート、ホテル、別荘向けの工場直販合成茅葺き屋根。",
     "readyTitle": "プロジェクトを始める準備はできましたか？",
     "readyBody": "屋根面積とスケジュールをお送りください。24時間以内にFOB見積もりをご返信します。",
-    "blurb": "Blurb",
+    "blurb": "沿岸耐台風クラスA難燃HDPEおよび各地域スタイルの合成茅葺き屋根システムを世界のリゾート・ホテルへ供給する工場直営メーカーです。",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "WhatsAppでチャット",
-    "defaultMessage": "こんにちは。人工パームグラス製品に興味があります。見積もりを送ってください。"
+    "tooltip": "WhatsApp・メールでのクイック相談",
+    "defaultMessage": "100Tikiご担当者様、合成茅葺き屋根の工場直送見積りをお願いいたします。",
+    "quickTitle": "クイック相談",
+    "quickSubtitle": "リゾート・設計会社様向け輸出直通窓口です。24時間以内にFOB見積りをご案内します。",
+    "emailDirect": "メールで相談する",
+    "openRfq": "詳細見積りフォームへ",
+    "responseSla": "通常2〜24時間以内にご返信します · sales@100tiki.com",
+    "closeLabel": "クイック相談カードを閉じる"
   },
   "validation": {
     "required": "この項目は必須です",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "ブラウザ翻訳を検出",
-    "message": "Chromeの翻訳機能はインタラクティブなページを壊すことがあります。安定した表示のため、上部ナビのEN / RU / ES / JA切替をご利用ください。",
+    "message": "ブラウザの自動翻訳は計算ツールの動作に影響する場合があります。画面上部の8言語切替をご利用ください。",
     "dismiss": "閉じる"
   }
 }

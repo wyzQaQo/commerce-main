@@ -1,6 +1,11 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { InquiryForm } from '@/components/inquiry-form';
-import { CONTACT_ADDRESS, CONTACT_EMAIL, CONTACT_PHONE } from '@/lib/constants';
+import {
+  CONTACT_ADDRESS,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  getWhatsAppUrl
+} from '@/lib/constants';
 import { buildMetadata } from '@/lib/metadata';
 import { IndexGuide } from '@/components/sections/index-guide';
 import { routing } from '@/i18n/routing';
@@ -41,8 +46,24 @@ export default async function ContactPage({
           <p className="mb-8 text-muted-foreground">{t('description')}</p>
           <ul className="space-y-3 text-sm text-muted-foreground">
             <li>{CONTACT_ADDRESS}</li>
-            <li>{CONTACT_EMAIL}</li>
-            <li>{CONTACT_PHONE}</li>
+            <li>
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="font-medium text-brand-ocean hover:underline"
+              >
+                {CONTACT_EMAIL}
+              </a>
+            </li>
+            <li>
+              <a
+                href={getWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-brand-ocean hover:underline"
+              >
+                WhatsApp: {CONTACT_PHONE}
+              </a>
+            </li>
           </ul>
         </div>
         <div className="rounded-xl border bg-white p-6 shadow-card">

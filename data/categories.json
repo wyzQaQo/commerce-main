@@ -1,20 +1,45 @@
 [
   {
+    "id": "cat-hurricane",
+    "slug": "hurricane-class-a-thatch",
+    "name": {
+      "en": "Hurricane Class-A HDPE Thatch",
+      "ru": "Ураганостойкая HDPE-солома Class A",
+      "es": "Paja HDPE Antihuracán Clase A",
+      "it": "Paglia HDPE Anti-Uragano Classe A",
+      "id": "Atap HDPE Tahan Badai Kelas A",
+      "ja": "耐台風クラスA HDPE茅葺き",
+      "fr": "Chaume HDPE Anti-Ouragan Classe A",
+      "de": "Sturm-HDPE-Reet Klasse A"
+    },
+    "description": {
+      "en": "ASTM E84 Class A / UL 94 V-0 flame-retardant virgin HDPE thatch engineered for 140 mph coastal winds and salt spray.",
+      "ru": "Огнестойкая HDPE-солома ASTM E84 Class A / UL 94 V-0 для прибрежных ветров до 140 mph и морского солевого тумана.",
+      "es": "Paja HDPE ignífuga ASTM E84 Clase A / UL 94 V-0 diseñada para vientos costeros de 140 mph y niebla salina.",
+      "it": "Paglia HDPE ignifuga ASTM E84 Classe A / UL 94 V-0 progettata per venti costieri fino a 140 mph e salsedine.",
+      "id": "Atap jerami HDPE tahan api ASTM E84 Kelas A / UL 94 V-0 untuk angin pesisir 140 mph dan semprotan garam.",
+      "ja": "風速140mphの沿岸強風・塩害に対応したASTM E84クラスA / UL 94 V-0難燃バージンHDPE合成茅葺きシステム。",
+      "fr": "Chaume HDPE ignifugé ASTM E84 Classe A / UL 94 V-0 conçu pour les vents côtiers de 140 mph et les embruns salins.",
+      "de": "Flammhemmendes HDPE-Reet nach ASTM E84 Klasse A / UL 94 V-0 für Küstenwinde bis 140 mph und Salzsprühnebel."
+    },
+    "image": "/images/products/hurricane-class-a-hdpe-palm-thatch-main.webp"
+  },
+  {
     "id": "cat-palm",
     "slug": "palm-thatch",
     "name": {
       "en": "Palm Thatch",
-      "ru": "Palm Thatch",
+      "ru": "Пальмовая солома",
       "es": "Paja de Palma",
       "it": "Paglia di palma",
       "id": "Atap Jerami Palem",
       "ja": "パーム茅葺き",
       "fr": "Chaume de palmier",
-      "de": "Palmreeth"
+      "de": "Palmreet"
     },
     "description": {
       "en": "Tropical palm leaf profiles for tiki bars, palapas and resort villas.",
-      "ru": "Tropical palm leaf profiles for tiki bars, palapas and resort villas.",
+      "ru": "Тропические профили пальмового листа для тики-баров, палап и курортных вилл.",
       "es": "Perfiles de hoja de palma para bares tiki, palapas y villas.",
       "it": "Profili di foglie di palma tropicali per tiki bar, palapa e ville dei resort.",
       "id": "Profil daun palem tropis untuk bar tiki, palapa dan vila resor.",
@@ -29,7 +54,7 @@
     "slug": "nipa-thatch",
     "name": {
       "en": "Nipa Thatch",
-      "ru": "Nipa Thatch",
+      "ru": "Солома Нипа",
       "es": "Paja Nipa",
       "it": "Paglia Nipa",
       "id": "Atap Jerami Nipa",
@@ -39,7 +64,7 @@
     },
     "description": {
       "en": "Southeast Asian nipa hut style panels for zoos, parks and beach clubs.",
-      "ru": "Southeast Asian nipa hut style panels for zoos, parks and beach clubs.",
+      "ru": "Панели в стиле азиатских хижин нипа для зоопарков, парков и пляжных клубов.",
       "es": "Paneles estilo cabaña nipa para parques y clubes de playa.",
       "it": "Pannelli in stile capanna nipa del Sud-Est asiatico per zoo, parchi e beach club.",
       "id": "Panel bergaya pondok nipa Asia Tenggara untuk kebun binatang, taman dan klub pantai.",
@@ -54,7 +79,7 @@
     "slug": "cadjan-thatch",
     "name": {
       "en": "Cadjan / Kajan",
-      "ru": "Cadjan / Kajan",
+      "ru": "Каджан / Kajan",
       "es": "Cadjan / Kajan",
       "it": "Cadjan / Kajan",
       "id": "Cadjan / Kajan",
@@ -64,7 +89,7 @@
     },
     "description": {
       "en": "Sri Lankan cadjan weave look for overwater villas and eco-resorts.",
-      "ru": "Sri Lankan cadjan weave look for overwater villas and eco-resorts.",
+      "ru": "Плетение каджан в стиле Шри-Ланки для вилл на воде и эко-курортов.",
       "es": "Tejido cadjan para villas sobre el agua y eco-resorts.",
       "it": "Trama cadjan dello Sri Lanka per ville sull'acqua ed eco-resort.",
       "id": "Anyaman cadjan khas Sri Lanka untuk vila overwater dan eco-resort.",
@@ -79,7 +104,7 @@
     "slug": "reed-thatch",
     "name": {
       "en": "Reed Thatch",
-      "ru": "Reed Thatch",
+      "ru": "Тростниковая кровля",
       "es": "Paja de Junco",
       "it": "Paglia di canna",
       "id": "Atap Jerami Reed",
@@ -89,7 +114,7 @@
     },
     "description": {
       "en": "European reed hut aesthetics with UV-stable synthetic fibres.",
-      "ru": "European reed hut aesthetics with UV-stable synthetic fibres.",
+      "ru": "Эстетика европейской тростниковой кровли из УФ-стабильных синтетических волокон.",
       "es": "Estética de cabaña de junco con fibras sintéticas UV.",
       "it": "Estetica capanna europea in canna con fibre sintetiche stabili ai raggi UV.",
       "id": "Estetika pondok reed Eropa dengan serat sintetis tahan UV.",
@@ -97,14 +122,14 @@
       "fr": "Esthétique de hutte en roseaux européenne avec fibres synthétiques stables aux UV.",
       "de": "Europäische Schilfhütten-Optik mit UV-stabilen Kunstfasern."
     },
-    "image": "/images/products/island-country-tropical-style-artificial-thatch-roofing-mate.jpg"
+    "image": "/images/products/island-country-tropical-artificial-thatch-roofing-material.jpg"
   },
   {
     "id": "cat-straw",
     "slug": "straw-thatch",
     "name": {
       "en": "Straw Thatch",
-      "ru": "Straw Thatch",
+      "ru": "Солома Сафари",
       "es": "Paja de Trigo",
       "it": "Paglia",
       "id": "Atap Jerami Straw",
@@ -114,7 +139,7 @@
     },
     "description": {
       "en": "Safari and cottage straw roof tiles for gazebos and garden structures.",
-      "ru": "Safari and cottage straw roof tiles for gazebos and garden structures.",
+      "ru": "Кровельные плиты в стиле сафари и коттедж для беседок и садовых павильонов.",
       "es": "Tejas de paja para cenadores y estructuras de jardín.",
       "it": "Tegole in paglia stile safari e cottage per gazebo e strutture da giardino.",
       "id": "Panel atap jerami safari dan cottage untuk gazebo serta struktur taman.",
@@ -129,7 +154,7 @@
     "slug": "makuti-thatch",
     "name": {
       "en": "Makuti / Coconut",
-      "ru": "Makuti / Coconut",
+      "ru": "Макути / Кокос",
       "es": "Makuti / Coco",
       "it": "Makuti / Cocco",
       "id": "Makuti / Kelapa",
@@ -139,14 +164,14 @@
     },
     "description": {
       "en": "East African makuti coconut thatch for lodges and themed venues.",
-      "ru": "East African makuti coconut thatch for lodges and themed venues.",
+      "ru": "Восточноафриканская кокосовая кровля макути для лоджей и тематических парков.",
       "es": "Makuti de coco para lodges y venues temáticos.",
       "it": "Paglia di cocco makuti dell'Africa orientale per lodge e location a tema.",
       "id": "Jerami kelapa makuti Afrika Timur untuk lodge dan venue bertema.",
       "ja": "ロッジやテーマ会場向けの東アフリカ産マクティココナッツ茅葺き。",
       "fr": "Chaume de coco makuti d'Afrique de l'Est pour lodges et lieux à thème.",
-      "de": "Ostafrikanisches Makuti-Kokosreeth für Lodges und Themenanlagen."
+      "de": "Ostafrikanisches Makuti-Kokosreet für Lodges und Themenanlagen."
     },
-    "image": "/images/products/plastic-coconut-thatch-roof-products-be-customized-for-your-.jpg"
+    "image": "/images/products/custom-plastic-coconut-thatch-roof-resort-seaview-villa.jpg"
   }
 ]

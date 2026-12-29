@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Synthetic Thatch Roofing Manufacturer",
-    "description": "Factory-direct synthetic thatch roofing manufacturer — palm, nipa, cadjan, reed and straw panels for resorts, hotels and villas. Wholesale and OEM.",
+    "title": "100Tiki | Coastal Hurricane & Fire-Rated Synthetic Thatch",
+    "description": "Factory-direct HDPE synthetic thatch manufacturer — 140 mph hurricane Class-A fire-rated, palm, nipa & cadjan roof systems for global resorts.",
     "keywords": "synthetic thatch, artificial palm thatch, nipa thatch, cadjan roof, B2B wholesale, fire retardant thatch, resort roofing"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Thatch Product Lines",
-    "categoriesSubtitle": "Six regional profiles for resorts, palapas, tiki huts and eco-lodges",
+    "categoriesSubtitle": "Seven engineered & regional profiles — including 140 mph coastal Class-A HDPE",
     "viewCategory": "View Line",
     "statsTitle": "Why Choose PalmGrass Pro",
     "featuredTitle": "Featured Thatch Panels",
@@ -34,12 +34,12 @@
     "aboutText": "Guangzhou-based manufacturer specializing in synthetic thatch roofing for hotels, resorts, theme parks and eco-tourism. We supply fire-retardant palm, nipa, cadjan, reed and straw profiles to contractors in 50+ countries with OEM sizing, technical support and 24h quotations.",
     "learnMore": "Learn More",
     "viewAllProducts": "View All Products",
-    "aboutLink": "About Link"
+    "aboutLink": "Explore Our Factory"
   },
   "products": {
-    "title": "Synthetic Thatch Panels & Roofing | PalmGrass Pro",
-    "h1": "Synthetic Thatch Panels & Roofing",
-    "description": "Browse factory-direct synthetic thatch panels — palm, nipa, cadjan, reed, straw and makuti. Fire-retardant options, OEM sizes, wholesale pricing.",
+    "title": "Synthetic Thatch & Class-A HDPE Roofs | 100Tiki",
+    "h1": "Synthetic Thatch Panels & Coastal Class-A HDPE Roof Systems",
+    "description": "Factory-direct synthetic thatch — 140 mph hurricane Class-A HDPE, palm, nipa, cadjan, reed, straw and makuti panels. OEM sizes & FOB pricing.",
     "filterCategory": "Category",
     "filterBrand": "Brand",
     "filterPrice": "Price Range",
@@ -67,18 +67,18 @@
     "noSpecs": "No specifications listed.",
     "heading": "Synthetic Thatch Panels & Roofing",
     "listHeading": "Synthetic Thatch Panel Range",
-    "buyerGuides": "Buyer guides",
+    "buyerGuides": "Engineering Buyer Guides",
     "specCartonSize": "Carton size",
     "specCartonWeight": "Carton weight",
     "specPanelsPerCarton": "Panels per carton",
     "specCartonVolume": "Carton volume",
     "specPriceBand": "Price band",
-    "priceUnit": "per m²",
+    "priceUnit": "per panel",
     "breadcrumbHome": "Home",
     "breadcrumbProducts": "Products",
-    "faqWhereUsed": "Where is this product used?",
-    "faqLifespan": "How long does it last?",
-    "faqFireRating": "What fire rating applies?",
+    "faqWhereUsed": "Where can {name} be installed?",
+    "faqLifespan": "How long does {name} last outdoors?",
+    "faqFireRating": "What fire rating applies to {name}?",
     "faqMoq": "What is the minimum order quantity?",
     "faqInstall": "How is it installed?",
     "faqSample": "Can I order a sample?",
@@ -92,18 +92,52 @@
     "certTitle": "Certifications",
     "compareTitle": "Synthetic vs natural thatch",
     "useCasesTitle": "Typical applications",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Lead",
-    "comparisonTitle": "Comparison Title",
-    "containerTitle": "Container Title",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Title",
-    "environmentsLead": "Built for coastal, high-UV and high-humidity environments.",
-    "faqMaintenance": "How much maintenance does it need?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "Where it is used"
+    "browseCategory": "Browse all {category}",
+    "comparisonLead": "Engineering comparison between {ours} and {alternative}:",
+    "comparisonTitle": "Synthetic vs. Natural Thatch",
+    "containerTitle": "Packaging & Container Loading (CBM)",
+    "coreParameters": "Core Engineering Parameters",
+    "descriptionTitle": "Technical Details & Installation",
+    "environmentsLead": "Recommended hospitality and coastal environments for {name}:",
+    "faqMaintenance": "What maintenance does {name} require?",
+    "guide": {
+      "title": "How to Specify Commercial Synthetic Thatch Roofing",
+      "body": "Hospitality architects and resort contractors evaluate synthetic thatch on four measurable criteria: fire compliance, coastal wind uplift, UV colorfastness and container logistics.",
+      "items": [
+        {
+          "term": "Fire Compliance (Class A & B1)",
+          "detail": "Choose integral ASTM E84 Class A / UL 94 V-0 virgin HDPE for North American and strict resort codes, or DIN 4102-1 Class B1 for European hospitality venues."
+        },
+        {
+          "term": "140 mph Coastal Wind Anchoring",
+          "detail": "In hurricane and typhoon corridors, pair reinforced HDPE panels with 316L marine stainless wind-lock rails at 20–25 cm purlin centers and interlocked ridge/eave kits."
+        },
+        {
+          "term": "Salt-Spray & UV Longevity",
+          "detail": "Virgin HDPE compounded with HALS UV stabilizers resists ASTM B117 marine salt mist and ASTM G154 3,000-hour UV exposure with ΔE < 3 color stability."
+        },
+        {
+          "term": "Export Packing & MOQ",
+          "detail": "Cartons ship palletized FOB Guangzhou with verified CBM volume; a 20ft container loads approx. 1,500–2,000 m² depending on profile."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Matching Regional Profiles to Resort Architecture",
+      "body": "Each architectural region favors distinct blade density, frond width and roof pitch. Request color-matched sample boxes before bulk production.",
+      "items": [
+        {
+          "term": "Coastal Hurricane Class-A HDPE",
+          "detail": "Engineered for beachfront tiki bars, Florida/Caribbean palapas and overwater suites requiring Class A fire and 140 mph wind uplift performance."
+        },
+        {
+          "term": "Palm, Nipa & Cadjan Profiles",
+          "detail": "Ideal for Maldives water villas, Bali pavilions, theme parks and luxury poolside cabanas seeking authentic tropical shadow lines with 15–20+ year lifespan."
+        }
+      ]
+    },
+    "relatedInCategory": "More {category} Systems",
+    "whereUsed": "Where It Is Used"
   },
   "cbm": {
     "title": "CBM & Shipping Calculator",
@@ -136,23 +170,75 @@
     "dragHint": "Drag the handle to compare"
   },
   "projects": {
-    "title": "Synthetic Thatch Installation Projects | PalmGrass Pro",
-    "description": "Explore synthetic thatch installation projects worldwide — resorts, hotels, water villas and theme parks. See real thatch roofing case studies.",
+    "title": "Resort Synthetic Thatch Projects Worldwide | 100Tiki",
+    "description": "Completed synthetic thatch roof projects for overwater villas, beachfront tiki bars, diving clubs and theme parks across 50+ countries.",
     "region": "Region",
     "heading": "Synthetic Thatch Installation Projects",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Project Delivery Across Coastal Climates",
+      "body": "From Indian Ocean atolls to Gulf waterfronts, every shipment includes color-batch traceability, installation drawings and container loading schedules.",
+      "items": [
+        {
+          "term": "Overwater Lagoon Resorts",
+          "detail": "Lightweight virgin HDPE modules reduce structural dead load on marine timber piers while resisting relentless salt spray."
+        },
+        {
+          "term": "Beachfront F&B Venues",
+          "detail": "Built-in flame-retardant formulations keep beach clubs and tiki bars compliant with hospitality safety inspections."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Request Reference Photos & Samples",
+      "body": "Share your roof pitch, coastal wind speed and target color swatch to receive matched sample panels and reference case sheets within 24 hours.",
+      "items": [
+        {
+          "term": "Sample Express Dispatch",
+          "detail": "Courier-ready color swatch boxes ship worldwide for architect sign-off prior to deposit."
+        },
+        {
+          "term": "Engineering Submittal Pack",
+          "detail": "Includes SKU spec sheets, CBM estimates, fastening spacing drawings and batch fire/UV test reports."
+        }
+      ]
+    },
+    "h1": "Global Synthetic Thatch Roofing Installations"
   },
   "blog": {
-    "title": "Artificial Thatch Blog | PalmGrass Pro",
-    "description": "Artificial thatch blog — synthetic thatch industry insights, buying guides, UV resistance and wholesale ordering tips from PalmGrass Pro.",
+    "title": "Synthetic Thatch Roofing Technical Blog | 100Tiki",
+    "description": "Technical guides on hurricane-rated Class-A HDPE thatch, ASTM G154 UV resistance, fire ratings and wholesale container ordering.",
     "readMore": "Read More",
     "backToList": "Back to Blog",
     "heading": "Artificial Thatch Blog & News",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Key Topics for Resort Specifiers",
+      "body": "Our engineering team publishes practical procurement and installation guidance based on real hospitality tenders.",
+      "items": [
+        {
+          "term": "Material Science & UV Testing",
+          "detail": "Understand how virgin HDPE, HALS stabilizers and mineral pigments outperform recycled plastics and natural palm thatch."
+        },
+        {
+          "term": "Freight & Container Planning",
+          "detail": "Calculate carton counts, 20ft/40HC container fill rates and lead times before scheduling on-site roofing crews."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Need Project-Specific Advice?",
+      "body": "Email sales@100tiki.com or message our export engineers on WhatsApp +1 (786) 408-2951 for tailored roofing take-offs.",
+      "items": [
+        {
+          "term": "Roof Take-Off Review",
+          "detail": "Send PDF or CAD roof plans for panel, ridge and hip quantity calculations within 24 hours."
+        },
+        {
+          "term": "Custom OEM Color Blending",
+          "detail": "Match weathered grey, tropical golden palm or aged nipa tones to blend seamlessly with existing structures."
+        }
+      ]
+    },
+    "h1": "Synthetic Thatch Engineering Blog & Buyer Insights"
   },
   "about": {
     "title": "About Synthetic Thatch Manufacturer | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "About Synthetic Thatch Manufacturer"
   },
   "contact": {
-    "title": "Contact Thatch Roof Manufacturer | PalmGrass Pro",
-    "description": "Contact thatch roof manufacturer PalmGrass Pro for wholesale synthetic thatch inquiries, custom orders and factory-direct quotes. Reply within 24 hours.",
+    "title": "Contact Synthetic Thatch Manufacturer | 100Tiki",
+    "description": "Contact 100Tiki (PalmGrass Pro) at sales@100tiki.com or WhatsApp +1 (786) 408-2951 for coastal Class-A HDPE thatch quotes and samples.",
     "formTitle": "Send Inquiry",
     "name": "Full Name",
     "email": "Email Address",
@@ -228,9 +314,35 @@
     "addressLabel": "Address",
     "chatWhatsApp": "Chat on WhatsApp",
     "heading": "Contact Thatch Roof Manufacturer",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "What to Include in Your RFQ",
+      "body": "Providing four quick project parameters lets our export desk return an accurate FOB quotation and container plan within 24 hours.",
+      "items": [
+        {
+          "term": "Roof Area & Pitch",
+          "detail": "Approximate m² roof surface, pitch angle and ridge/hip linear meters for exact panel and accessory counts."
+        },
+        {
+          "term": "Fire & Wind Requirements",
+          "detail": "Specify ASTM E84 Class A / UL 94 V-0, DIN 4102-1 B1 and coastal wind design speed (up to 140 mph)."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Direct Export Desk Channels",
+      "body": "Reach our Guangzhou manufacturing and international sales desk directly with zero broker mark-ups.",
+      "items": [
+        {
+          "term": "Sales Email",
+          "detail": "sales@100tiki.com — send drawings, BOQs and tender packages for 24-hour engineering replies."
+        },
+        {
+          "term": "WhatsApp Export Desk",
+          "detail": "+1 (786) 408-2951 — fast sample coordination, color photos and container schedule updates."
+        }
+      ]
+    },
+    "h1": "Request a Factory-Direct Synthetic Thatch Quote"
   },
   "footer": {
     "quickLinks": "Quick Links",
@@ -240,13 +352,19 @@
     "tagline": "Factory-direct synthetic thatch roofing for resorts, hotels and villas.",
     "readyTitle": "Ready to start your project?",
     "readyBody": "Send us your roof area and timeline — we reply with an FOB quotation within 24 hours.",
-    "blurb": "Blurb",
+    "blurb": "Factory-direct manufacturer of coastal hurricane-rated Class-A HDPE and regional synthetic thatch roofing systems serving resorts, hotels and contractors worldwide.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Chat with us on WhatsApp",
-    "defaultMessage": "Hello, I am interested in your artificial palm grass products. Please send me a quote."
+    "tooltip": "Quick Inquiry via WhatsApp or Email",
+    "defaultMessage": "Hello 100Tiki team, I would like a factory-direct quote for synthetic thatch roofing.",
+    "quickTitle": "Quick Quote",
+    "quickSubtitle": "Direct export desk for resorts, architects & contractors. FOB quote in 24h.",
+    "emailDirect": "Email Export Desk",
+    "openRfq": "Open Full RFQ Form",
+    "responseSla": "Typical response within 2–24 hours · sales@100tiki.com",
+    "closeLabel": "Close quick inquiry card"
   },
   "validation": {
     "required": "This field is required",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Browser translation detected",
-    "message": "Chrome translation can break interactive pages. For a stable experience, please use the EN / RU / ES switcher in the top navigation.",
+    "message": "Browser auto-translation can disrupt interactive calculators. Please use our built-in 8-language switcher in the top navigation.",
     "dismiss": "Dismiss"
   }
 }

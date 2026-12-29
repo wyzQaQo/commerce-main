@@ -4,6 +4,7 @@ import { ProductsListPanel } from '@/components/products/products-list-panel';
 import { ProductsSidebar } from '@/components/products/products-sidebar';
 import { IndexGuide } from '@/components/sections/index-guide';
 import { products } from '@/lib/data';
+import { SITE_URL } from '@/lib/constants';
 import { buildMetadata } from '@/lib/metadata';
 import type { Locale } from '@/lib/types';
 import { routing } from '@/i18n/routing';
@@ -57,7 +58,7 @@ export default async function ProductsPage({
               '@type': 'ListItem',
               position: i + 1,
               name: p.name[loc] ?? p.name.en,
-              url: `/${locale}/products/${p.slug}`
+              url: `${SITE_URL}/${locale}/products/${p.slug}`
             }))
           })
         }}
@@ -69,8 +70,8 @@ export default async function ProductsPage({
             '@context': 'https://schema.org',
             '@type': 'BreadcrumbList',
             itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: `/${locale}` },
-              { '@type': 'ListItem', position: 2, name: t('h1'), item: `/${locale}/products` }
+              { '@type': 'ListItem', position: 1, name: t('breadcrumbHome'), item: `${SITE_URL}/${locale}` },
+              { '@type': 'ListItem', position: 2, name: t('h1'), item: `${SITE_URL}/${locale}/products` }
             ]
           })
         }}

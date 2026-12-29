@@ -23,16 +23,60 @@ interface BuildMetadataOptions {
   modifiedTime?: string;
 }
 
-const TITLE_MAX = 65;
-const DESC_MAX = 165;
-
 /**
- * Trim at a word boundary. The non-product routes (projects, blog, contact)
- * were authored with 30-54 character descriptions — shorter than the ~70 a
- * SERP will actually show — and the copy rewritten for them lands at 146-171,
- * so the top end needs a ceiling as well as a floor.
+ * Market-specific SERP length caps aligned with everyinfra/seo-skills markets.json:
+ * - en / es / fr / it / id: 60 / 155 chars
+ * - de: 65 / 150 chars
+ * - ru: 55 / 160 chars
+ * - ja: 32 / 120 fullwidth units (CJK = 1.0, halfwidth Latin = 0.5)
  */
-function clamp(text: string, max: number): string {
+const MARKET_LIMITS: Record<
+  string,
+  { title: number; desc: number; unit: 'chars' | 'fullwidth' }
+> = {
+  en: { title: 60, desc: 155, unit: 'chars' },
+  es: { title: 60, desc: 155, unit: 'chars' },
+  fr: { title: 60, desc: 155, unit: 'chars' },
+  it: { title: 60, desc: 155, unit: 'chars' },
+  id: { title: 60, desc: 155, unit: 'chars' },
+  de: { title: 65, desc: 150, unit: 'chars' },
+  ru: { title: 55, desc: 160, unit: 'chars' },
+  ja: { title: 32, desc: 120, unit: 'fullwidth' }
+};
+
+function charWidth(ch: string): number {
+  const cp = ch.codePointAt(0) ?? 0;
+  // CJK Unified Ideographs, Hiragana, Katakana, Fullwidth Forms, CJK punctuation
+  if (
+    (cp >= 0x3000 && cp <= 0x9fff) ||
+    (cp >= 0xf900 && cp <= 0xfaff) ||
+    (cp >= 0xff01 && cp <= 0xff60) ||
+    (cp >= 0xffe0 && cp <= 0xffe6)
+  ) {
+    return 1;
+  }
+  return 0.5;
+}
+
+function clampFullwidth(text: string, maxUnits: number): string {
+  let width = 0;
+  let end = 0;
+  for (const ch of text) {
+    const w = charWidth(ch);
+    if (width + w > maxUnits) break;
+    width += w;
+    end += ch.length;
+  }
+  return text.slice(0, end).replace(/[\s|,、。・–—-]+$/, '');
+}
+
+/** Trim metadata text to the active market's threshold at a clean word boundary. */
+function clampForLocale(text: string, locale: string, kind: 'title' | 'desc'): string {
+  const cfg = MARKET_LIMITS[locale] ?? MARKET_LIMITS.en!;
+  const max = cfg[kind];
+  if (cfg.unit === 'fullwidth') {
+    return clampFullwidth(text, max);
+  }
   if (text.length <= max) return text;
   const cut = text.slice(0, max);
   const space = cut.lastIndexOf(' ');
@@ -50,26 +94,24 @@ export function buildMetadata({
   publishedTime,
   modifiedTime
 }: BuildMetadataOptions): Metadata {
-  const url = `${SITE_URL}/${locale}${path ? `/${path.replace(/^\//, '')}` : ''}`;
+  const cleanPath = path ? `/${path.replace(/^\//, '')}` : '';
+  const url = `${SITE_URL}/${locale}${cleanPath}`;
   const keywordStr = Array.isArray(keywords) ? keywords.join(', ') : keywords;
-  // Clamped centrally: /en/blog, /es/products and /es/projects each measured 66
-  // characters, one over the limit, and the rewritten descriptions need the
-  // same ceiling.
-  const t = clamp(title, TITLE_MAX);
-  const d = clamp(description, DESC_MAX);
+  const t = clampForLocale(title, locale, 'title');
+  const d = clampForLocale(description, locale, 'desc');
+  const languages = Object.fromEntries([
+    ...LOCALES.map((l) => [l, `${SITE_URL}/${l}${cleanPath}`]),
+    ['x-default', `${SITE_URL}/en${cleanPath}`]
+  ]) as Record<(typeof LOCALES)[number] | 'x-default', string>;
+
   return {
     title: t,
     description: d,
     keywords: keywordStr,
-    // Canonical plus hreflang alternates; locale list mirrors i18n/routing.ts.
+    // Self-referencing canonical plus bidirectional hreflang alternates + x-default.
     alternates: {
       canonical: url,
-      languages: Object.fromEntries(
-        LOCALES.map((l) => [
-          l,
-          `${SITE_URL}/${l}${path ? `/${path.replace(/^\//, '')}` : ''}`
-        ])
-      ) as Record<(typeof LOCALES)[number], string>
+      languages
     },
     openGraph: {
       title: t,
@@ -365,6 +407,15 @@ export function buildOrganizationJsonLd() {
     description: SITE_TAGLINE,
     email: CONTACT_EMAIL,
     telephone: CONTACT_PHONE,
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        email: CONTACT_EMAIL,
+        telephone: CONTACT_PHONE,
+        availableLanguage: ['en', 'ru', 'es', 'it', 'id', 'ja', 'fr', 'de']
+      }
+    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: CONTACT_ADDRESS,
@@ -374,12 +425,12 @@ export function buildOrganizationJsonLd() {
     },
     areaServed: { '@type': 'Place', name: 'Worldwide' },
     knowsAbout: [
+      'Coastal hurricane-rated HDPE synthetic thatch roofing',
+      'Class A ASTM E84 and UL 94 V-0 fire-retardant synthetic thatch',
       'Artificial thatch roofing',
       'Synthetic palm thatch panels',
       'Nipa thatch roofing',
-      'Fire-retardant thatch',
-      'Resort roofing materials',
-      'Tiki hut roofing'
+      'Resort tiki roof systems'
     ]
   };
 }

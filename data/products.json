@@ -1,7 +1,1164 @@
 [
   {
+    "id": "p-201",
+    "slug": "coastal-hurricane-class-a-hdpe-palm-thatch-roof-system",
+    "sku": "PG-HUR-201",
+    "categoryId": "cat-hurricane",
+    "brand": "PalmGrass Pro",
+    "priceMin": 26,
+    "priceMax": 38,
+    "featured": true,
+    "tags": [
+      "hurricane-rated",
+      "class-a-fire",
+      "hdpe-thatch",
+      "coastal-resort",
+      "140mph"
+    ],
+    "images": [
+      "/images/products/hurricane-class-a-hdpe-palm-thatch-main.webp",
+      "/images/products/hurricane-class-a-hdpe-palm-thatch-detail.webp"
+    ],
+    "imageAlt": {
+      "en": "Coastal hurricane-rated Class-A fire-retardant HDPE palm thatch roof system installed on a beachfront resort pavilion",
+      "ru": "Ураганостойкая огнезащитная HDPE-кровля класса A для пляжного курортного павильона",
+      "es": "Sistema de techo de paja HDPE ignífuga Clase A antihuracán instalado en un pabellón de resort costero",
+      "it": "Sistema di copertura in paglia HDPE ignifuga Classe A anti-uragano installato su un padiglione resort costiero",
+      "id": "Sistem atap jerami palem HDPE tahan api Kelas A tahan badai terpasang di paviliun resor pesisir",
+      "ja": "沿岸リゾートパビリオンに施工された耐台風クラスA難燃HDPE合成パーム茅葺き屋根システム",
+      "fr": "Système de toiture en chaume HDPE ignifugé Classe A anti-ouragan posé sur un pavillon de resort côtier",
+      "de": "Sturmgeprüftes flammhemmendes HDPE-Palmreetdach Klasse A auf einem Küstenresort-Pavillon"
+    },
+    "name": {
+      "en": "Coastal Hurricane-Rated Class-A Fire-Retardant HDPE Palm Thatch Roof System",
+      "ru": "Ураганостойкая HDPE-кровля Class A для прибрежных курортов",
+      "es": "Sistema de Techo de Paja HDPE Antihuracán Clase A para Resorts",
+      "it": "Sistema Copertura Paglia HDPE Anti-Uragano Classe A Costiero",
+      "id": "Sistem Atap Jerami HDPE Pesisir Tahan Badai & Api Kelas A",
+      "ja": "沿岸耐台風・クラスA難燃HDPEパーム茅葺き屋根システム",
+      "fr": "Système Toiture Chaume HDPE Anti-Ouragan Classe A Côtier",
+      "de": "Sturm-HDPE-Palmreetdach Klasse A für Küstenresorts"
+    },
+    "shortDescription": {
+      "en": "ASTM E84 Class A / UL 94 V-0 fire-retardant virgin HDPE palm thatch engineered for 140 mph coastal wind uplift, marine salt spray and 15–20+ yr resort service.",
+      "ru": "Первичная HDPE-солома ASTM E84 Class A / UL 94 V-0 для прибрежных ветров до 140 mph, солевого тумана и 15–20+ лет службы на курортах.",
+      "es": "Paja de palma HDPE virgen ignífuga ASTM E84 Clase A / UL 94 V-0 para vientos costeros de 140 mph, niebla salina y 15–20+ años de vida útil.",
+      "it": "Paglia di palma HDPE vergine ignifuga ASTM E84 Classe A / UL 94 V-0 per venti costieri fino a 140 mph, salsedine e durata di 15–20+ anni.",
+      "id": "Atap jerami palem HDPE murni tahan api ASTM E84 Kelas A / UL 94 V-0 untuk angin pesisir 140 mph, semprotan garam, dan usia pakai 15–20+ tahun.",
+      "ja": "ASTM E84クラスA / UL 94 V-0難燃バージンHDPE採用。風速140mphの沿岸強風・塩害に対応し15〜20年以上の耐久性を実現します。",
+      "fr": "Chaume de palmier HDPE vierge ignifugé ASTM E84 Classe A / UL 94 V-0 conçu pour vents côtiers 140 mph, embruns salins et 15–20+ ans de service.",
+      "de": "Flammhemmendes Virgin-HDPE-Palmreet nach ASTM E84 Klasse A / UL 94 V-0 für Küstenwinde bis 140 mph, Salzsprühnebel und 15–20+ Jahre Lebensdauer."
+    },
+    "seoKeywords": {
+      "en": "hurricane rated synthetic thatch, Class A fire retardant HDPE thatch, ASTM E84 thatch roof, UL 94 V-0 tiki roof, 140 mph coastal resort thatch",
+      "ru": "ураганостойкая искусственная солома, огнестойкая HDPE кровля Class A, ASTM E84 солома, кровля для прибрежного курорта",
+      "es": "paja sintética antihuracán, techo de paja HDPE Clase A, paja ignífuga ASTM E84, techo tiki 140 mph resort costero",
+      "it": "paglia sintetica anti-uragano, copertura HDPE Classe A ignifuga, paglia ASTM E84, tetto tiki resort costiero",
+      "id": "atap jerami sintetis tahan badai, atap HDPE tahan api Kelas A, atap tiki pesisir 140 mph, atap resor tahan garam",
+      "ja": "耐台風 合成茅葺き屋根, クラスA 難燃 HDPE 茅葺き, ASTM E84 茅葺き, 沿岸リゾート ティキ屋根",
+      "fr": "chaume synthétique anti-ouragan, chaume HDPE Classe A ignifugé, toiture ASTM E84, toit tiki resort côtier 140 mph",
+      "de": "sturmgeprüftes synthetisches Reetdach, flammhemmendes HDPE-Reet Klasse A, ASTM E84 Reetdach, Küstenresort Tiki-Dach"
+    },
+    "description": {
+      "en": "Engineered specifically for hurricane-belt hospitality resorts, beachfront tiki bars and island villas, the PG-HUR-201 system compounds flame-retardant additives (formulated to ASTM E84 Class A and UL 94 V-0 requirements) and HALS UV stabilizers directly into virgin HDPE resin. Reinforced 1.2 mm backing strips clamp under marine 316L stainless wind-lock rails to resist sustained coastal gusts up to 140 mph (225 km/h) without shedding, rotting or leaching flame retardant in torrential rain.",
+      "ru": "Система PG-HUR-201 разработана для прибрежных отелей, пляжных тики-баров и островных вилл в ураганных зонах. Антипирены (под требования ASTM E84 Class A и UL 94 V-0) и UV-стабилизаторы HALS вводятся в массу первичного HDPE. Усиленная основа 1,2 мм фиксируется планками из морской нержавеющей стали 316L и выдерживает порывы ветра до 140 mph (225 км/ч) без осыпания и гниения.",
+      "es": "Diseñado para resorts costeros, bares tiki frente al mar y villas isleñas en zonas de huracanes, el sistema PG-HUR-201 integra aditivos ignífugos (formulados para ASTM E84 Clase A y UL 94 V-0) y estabilizadores UV HALS en resina HDPE virgen. Su banda reforzada de 1,2 mm se fija con rieles de acero inoxidable marino 316L para resistir ráfagas costeras de hasta 140 mph (225 km/h) sin desprendimientos ni pudrición.",
+      "it": "Progettato per resort costieri, tiki bar fronte mare e ville isolane in zone soggette a uragani, il sistema PG-HUR-201 integra additivi ignifughi (formulati secondo ASTM E84 Classe A e UL 94 V-0) e stabilizzatori UV HALS nella resina HDPE vergine. La base rinforzata da 1,2 mm si fissa con profili antivento in acciaio inox marino 316L resistendo a raffiche fino a 140 mph (225 km/h).",
+      "id": "Dirancang khusus untuk resor pesisir, bar tiki tepi pantai, dan vila pulau di zona badai, sistem PG-HUR-201 memadukan aditif tahan api (diformulasikan untuk ASTM E84 Kelas A dan UL 94 V-0) serta penstabil UV HALS langsung ke dalam resin HDPE murni. Strip penyangga 1,2 mm terkunci dengan rel baja tahan karat 316L untuk menahan embusan angin pesisir hingga 140 mph (225 km/jam).",
+      "ja": "ハリケーンや台風帯の沿岸リゾート、ビーチフロントのティキバー、離島ヴィラ向けに設計されたPG-HUR-201システムです。ASTM E84クラスAおよびUL 94 V-0相当の難燃剤とHALS耐候安定剤をバージンHDPE樹脂に練り込み成形しています。1.2mm厚の強化ベースをマリングレード316Lステンレス製防風レールで固定し、最大風速140mph（225km/h）の突風にも耐える構造です。",
+      "fr": "Conçu pour les resorts côtiers, bars tiki de plage et villas insulaires exposés aux ouragans, le système PG-HUR-201 intègre des retardateurs de flamme (formulés selon ASTM E84 Classe A et UL 94 V-0) et des stabilisants UV HALS directement dans la résine HDPE vierge. La base renforcée de 1,2 mm se verrouille sous des rails inox marin 316L pour résister à des rafales jusqu’à 140 mph (225 km/h).",
+      "de": "Das System PG-HUR-201 wurde speziell für Küstenresorts, Strand-Tiki-Bars und Inselvillen in Hurrikan- und Taifunzonen entwickelt. Flammhemmende Additive (ausgelegt auf ASTM E84 Klasse A und UL 94 V-0) sowie HALS-UV-Stabilisatoren werden direkt in Virgin-HDPE eingearbeitet. Verstärkte 1,2-mm-Trägerleisten werden unter Wind-Lock-Schienen aus Marine-Edelstahl 316L geklemmt und halten Küstenböen bis 140 mph (225 km/h) stand."
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "ru": "Материал",
+          "es": "Material",
+          "it": "Materiale",
+          "id": "Material",
+          "ja": "材質",
+          "fr": "Matériau",
+          "de": "Material"
+        },
+        "value": {
+          "en": "Virgin HDPE + integral FR & HALS UV stabilizer",
+          "ru": "Первичный HDPE + антипирен и UV-стабилизатор HALS",
+          "es": "HDPE virgen + retardante integral y estabilizador UV HALS",
+          "it": "HDPE vergine + ritardante integrale e stabilizzatore UV HALS",
+          "id": "HDPE murni + aditif tahan api integral & penstabil UV HALS",
+          "ja": "バージンHDPE（難燃剤・HALS耐UV剤練り込み）",
+          "fr": "HDPE vierge + ignifugeant intégral et stabilisant UV HALS",
+          "de": "Virgin-HDPE mit integralem Flammschutz & HALS-UV-Stabilisator"
+        }
+      },
+      {
+        "label": {
+          "en": "Fire Rating",
+          "ru": "Класс огнестойкости",
+          "es": "Clasificación al fuego",
+          "it": "Classe di reazione al fuoco",
+          "id": "Tingkat Tahan Api",
+          "ja": "難燃グレード",
+          "fr": "Classement feu",
+          "de": "Brandschutzklasse"
+        },
+        "value": {
+          "en": "ASTM E84 Class A / UL 94 V-0 (DIN 4102-1 B1 also available)",
+          "ru": "ASTM E84 Class A / UL 94 V-0 (также доступен DIN 4102-1 B1)",
+          "es": "ASTM E84 Clase A / UL 94 V-0 (DIN 4102-1 B1 disponible)",
+          "it": "ASTM E84 Classe A / UL 94 V-0 (disponibile anche DIN 4102-1 B1)",
+          "id": "ASTM E84 Kelas A / UL 94 V-0 (tersedia juga DIN 4102-1 B1)",
+          "ja": "ASTM E84 クラスA / UL 94 V-0（DIN 4102-1 B1対応可）",
+          "fr": "ASTM E84 Classe A / UL 94 V-0 (DIN 4102-1 B1 disponible)",
+          "de": "ASTM E84 Klasse A / UL 94 V-0 (auch DIN 4102-1 B1 verfügbar)"
+        }
+      },
+      {
+        "label": {
+          "en": "Wind-Uplift Rating",
+          "ru": "Ветровая нагрузка",
+          "es": "Resistencia al viento",
+          "it": "Resistenza al vento",
+          "id": "Ketahanan Angin",
+          "ja": "耐風圧性能",
+          "fr": "Résistance au vent",
+          "de": "Windlast-Auslegung"
+        },
+        "value": {
+          "en": "Engineered up to 140 mph (225 km/h) with 316L rail lock",
+          "ru": "До 140 mph (225 км/ч) с крепёжной планкой 316L",
+          "es": "Hasta 140 mph (225 km/h) con riel de bloqueo 316L",
+          "it": "Fino a 140 mph (225 km/h) con profilo di blocco 316L",
+          "id": "Hingga 140 mph (225 km/jam) dengan rel pengunci 316L",
+          "ja": "最大140 mph（225 km/h）対応（316L防風レール併用時）",
+          "fr": "Jusqu’à 140 mph (225 km/h) avec rail de verrouillage 316L",
+          "de": "Ausgelegt bis 140 mph (225 km/h) mit 316L-Klemmleiste"
+        }
+      },
+      {
+        "label": {
+          "en": "Coastal Durability",
+          "ru": "Стойкость к солевому туману и УФ",
+          "es": "Durabilidad costera",
+          "it": "Durabilità costiera",
+          "id": "Ketahanan Pesisir",
+          "ja": "耐塩害・耐UV性能",
+          "fr": "Durabilité côtière",
+          "de": "Küstenbeständigkeit"
+        },
+        "value": {
+          "en": "ASTM B117 marine salt-spray & ASTM G154 3,000h UV (ΔE < 3)",
+          "ru": "Солевой туман ASTM B117 и УФ ASTM G154 3 000 ч (ΔE < 3)",
+          "es": "Niebla salina ASTM B117 y UV ASTM G154 3.000 h (ΔE < 3)",
+          "it": "Nebbia salina ASTM B117 e UV ASTM G154 3.000 h (ΔE < 3)",
+          "id": "Semprotan garam ASTM B117 & UV ASTM G154 3.000 jam (ΔE < 3)",
+          "ja": "ASTM B117塩水噴霧・ASTM G154 3,000時間UV試験対応（ΔE < 3）",
+          "fr": "Brouillard salin ASTM B117 et UV ASTM G154 3 000 h (ΔE < 3)",
+          "de": "ASTM B117 Salzsprühnebel & ASTM G154 3.000 Std. UV (ΔE < 3)"
+        }
+      },
+      {
+        "label": {
+          "en": "Panel Dimensions",
+          "ru": "Размер панели",
+          "es": "Dimensiones del panel",
+          "it": "Dimensioni pannello",
+          "id": "Dimensi Panel",
+          "ja": "パネル寸法",
+          "fr": "Dimensions du panneau",
+          "de": "Paneelmaße"
+        },
+        "value": {
+          "en": "500 × 500 mm × 1.2 mm reinforced backing (8–10 pcs/m²)",
+          "ru": "500 × 500 мм, усиленная основа 1,2 мм (8–10 шт/м²)",
+          "es": "500 × 500 mm, base reforzada de 1,2 mm (8–10 uds/m²)",
+          "it": "500 × 500 mm, base rinforzata 1,2 mm (8–10 pz/m²)",
+          "id": "500 × 500 mm, penyangga 1,2 mm (8–10 panel/m²)",
+          "ja": "500 × 500 mm・1.2 mm強化ベース（8〜10枚/m²）",
+          "fr": "500 × 500 mm, base renforcée 1,2 mm (8–10 pcs/m²)",
+          "de": "500 × 500 mm, 1,2 mm verstärkter Rücken (8–10 Stk./m²)"
+        }
+      }
+    ],
+    "packaging": {
+      "lengthCm": 54,
+      "widthCm": 44,
+      "heightCm": 40,
+      "weightKg": 14.5,
+      "piecesPerCarton": 10
+    },
+    "installationGuide": {
+      "en": "## Hurricane-Zone Installation Protocol\n\n1. Set minimum roof pitch to 28°–45° over waterproof marine underlayment.\n2. Space structural battens at 20–25 cm centers for 140 mph coastal wind zones.\n3. Clamp each PG-HUR-201 panel beneath continuous 316L stainless wind-lock rails using #10 marine stainless screws at 20 cm intervals.\n4. Overlap courses by 14–16 cm and finish ridges/hips with the PG-HUR-203 hurricane-lock kit.\n\nDetailed CAD fastening drawings ship with every project order.",
+      "ru": "## Протокол монтажа для ураганных зон\n\n1. Рекомендуемый уклон кровли — 28°–45° по морской гидроизоляционной мембране.\n2. Шаг несущей обрешётки — 20–25 см для ветровых зон до 140 mph.\n3. Фиксируйте панели PG-HUR-201 прижимной планкой из нержавеющей стали 316L саморезами через каждые 20 см.\n4. Нахлёст рядов 14–16 см; коньки и рёбра закрывайте комплектом PG-HUR-203.",
+      "es": "## Protocolo de instalación en zonas de huracanes\n\n1. Establezca una pendiente mínima de 28°–45° sobre lámina impermeable marina.\n2. Instale rastreles estructurales cada 20–25 cm para zonas costeras de 140 mph.\n3. Fije cada panel PG-HUR-201 bajo rieles continuos de acero inox 316L con tornillos marinos cada 20 cm.\n4. Solape hiladas 14–16 cm y remate cumbreras con el kit PG-HUR-203.",
+      "it": "## Protocollo di posa in zone uragano\n\n1. Impostare una pendenza minima di 28°–45° su membrana impermeabile marina.\n2. Disporre listelli strutturali a passo 20–25 cm per zone costiere da 140 mph.\n3. Bloccare i pannelli PG-HUR-201 con profili continui in inox 316L e viti marine ogni 20 cm.\n4. Sovrapporre le file di 14–16 cm e completare i colmi con il kit PG-HUR-203.",
+      "id": "## Protokol Pemasangan Zona Badai\n\n1. Tetapkan kemiringan atap 28°–45° di atas lapisan kedap air maritim.\n2. Pasang reng struktural dengan jarak 20–25 cm untuk zona angin 140 mph.\n3. Kunci panel PG-HUR-201 di bawah rel baja tahan karat 316L dengan sekrup tiap 20 cm.\n4. Tumpang tindih antar baris 14–16 cm dan selesaikan bubungan dengan kit PG-HUR-203.",
+      "ja": "## 耐台風エリア施工プロトコル\n\n1. 防水下地の上に屋根勾配28°〜45°を確保します。\n2. 風速140 mph沿岸エリアでは胴縁を20〜25 cm間隔で配置します。\n3. 316Lステンレス製防風レールでPG-HUR-201を挟み込み、20 cm間隔でマリンステンレスビス止めします。\n4. 上下14〜16 cm重ね、棟・隅棟にはPG-HUR-203システムを使用します。",
+      "fr": "## Protocole de pose en zone cyclonique\n\n1. Prévoir une pente de 28° à 45° sur écran de sous-toiture marin étanche.\n2. Espacer les liteaux structurels de 20 à 25 cm pour les zones côtières 140 mph.\n3. Bloquer chaque panneau PG-HUR-201 sous un rail inox 316L continu avec vis inox marin tous les 20 cm.\n4. Recouvrir les rangs de 14 à 16 cm et poser le faîtage avec le kit PG-HUR-203.",
+      "de": "## Montageprotokoll für Sturm- und Küstenzonen\n\n1. Dachneigung von 28°–45° über seewasserfester Unterspannbahn herstellen.\n2. Traglattung im Abstand von 20–25 cm für Windzonen bis 140 mph montieren.\n3. PG-HUR-201 Paneele unter durchgehenden 316L-Edelstahl-Klemmleisten im 20-cm-Abstand verschrauben.\n4. Reihen 14–16 cm überlappen und First/Grat mit dem System PG-HUR-203 abschließen."
+    },
+    "certifications": [
+      {
+        "id": "cert-class-a",
+        "title": {
+          "en": "ASTM E84 Class A / UL 94 V-0 Fire Grade",
+          "ru": "Огнестойкость ASTM E84 Class A / UL 94 V-0",
+          "es": "Grado Ignífugo ASTM E84 Clase A / UL 94 V-0",
+          "it": "Classe Fuoco ASTM E84 Classe A / UL 94 V-0",
+          "id": "Standar Api ASTM E84 Kelas A / UL 94 V-0",
+          "ja": "ASTM E84 クラスA / UL 94 V-0 難燃仕様",
+          "fr": "Classement Feu ASTM E84 Classe A / UL 94 V-0",
+          "de": "Brandschutz ASTM E84 Klasse A / UL 94 V-0"
+        },
+        "description": {
+          "en": "Integral flame-retardant HDPE masterbatch formulated for commercial resort fire reviews; batch test documentation supplied with order.",
+          "ru": "Антипирен в массе полимера HDPE для прохождения пожарных инспекций курортов; документация по партии прилагается к заказу.",
+          "es": "Masterbatch ignífugo integral en HDPE para inspecciones contra incendios de resorts; documentación de lote incluida en el pedido.",
+          "it": "Masterbatch ignifugo integrale in HDPE per verifiche antincendio dei resort; documentazione di lotto fornita con l’ordine.",
+          "id": "Masterbatch tahan api integral dalam HDPE untuk audit keselamatan resor; dokumen uji batch disertakan pada pesanan.",
+          "ja": "商業リゾートの防災確認に対応した難燃マスターバッチ練り込み仕様。ロット試験資料を納品時に提供します。",
+          "fr": "Mélange-maître ignifuge intégral dans le HDPE pour les contrôles incendie hôteliers ; documentation de lot fournie à la commande.",
+          "de": "Integrales Flammschutz-Masterbatch im HDPE für Brandschutzprüfungen im Resortbau; Chargendokumentation bei Auftragserteilung."
+        }
+      },
+      {
+        "id": "cert-marine",
+        "title": {
+          "en": "ASTM B117 Salt-Spray & ASTM G154 UV",
+          "ru": "Солевой туман ASTM B117 и УФ ASTM G154",
+          "es": "Niebla salina ASTM B117 y UV ASTM G154",
+          "it": "Nebbia salina ASTM B117 e UV ASTM G154",
+          "id": "Semprotan Garam ASTM B117 & UV ASTM G154",
+          "ja": "ASTM B117 塩水噴霧・ASTM G154 耐UV試験",
+          "fr": "Brouillard salin ASTM B117 & UV ASTM G154",
+          "de": "ASTM B117 Salzsprühnebel & ASTM G154 UV"
+        },
+        "description": {
+          "en": "Non-corrosive virgin HDPE with HALS UV stabilization designed for salt-laden tropical oceanfront installations.",
+          "ru": "Коррозионно-стойкий первичный HDPE с UV-стабилизацией HALS для объектов на первой береговой линии.",
+          "es": "HDPE virgen resistente a la corrosión marina con estabilización UV HALS para instalaciones frente al océano.",
+          "it": "HDPE vergine resistente alla salsedine con stabilizzazione UV HALS per strutture fronte oceano.",
+          "id": "HDPE murni tahan korosi garam dengan stabilisasi UV HALS untuk instalasi tepi laut tropis.",
+          "ja": "塩害腐食に強いバージンHDPEとHALS耐候安定剤により、海辺のリゾート環境でも色調と柔軟性を維持します。",
+          "fr": "HDPE vierge insensible aux embruns salins avec stabilisation UV HALS pour installations en bord d’océan.",
+          "de": "Korrosionsbeständiges Virgin-HDPE mit HALS-UV-Schutz für salzbelastete tropische Küstenlagen."
+        }
+      }
+    ],
+    "answer_lead": {
+      "en": "PG-HUR-201 is a coastal hurricane-rated Class-A fire-retardant HDPE palm thatch roof system (ASTM E84 Class A / UL 94 V-0) engineered for 140 mph (225 km/h) wind uplift, marine salt-spray resistance and 15–20+ year low-maintenance resort operation.",
+      "ru": "PG-HUR-201 — ураганостойкая огнезащитная кровельная система из первичного HDPE (ASTM E84 Class A / UL 94 V-0), рассчитанная на ветровую нагрузку до 140 mph (225 км/ч), морской солевой туман и 15–20+ лет эксплуатации.",
+      "es": "PG-HUR-201 es un sistema de cubierta de paja de palma HDPE ignífuga Clase A (ASTM E84 / UL 94 V-0) diseñado para ráfagas costeras de hasta 140 mph (225 km/h), niebla salina y 15–20+ años de servicio en resorts.",
+      "it": "PG-HUR-201 è un sistema di copertura in paglia di palma HDPE ignifuga Classe A (ASTM E84 / UL 94 V-0) progettato per venti costieri fino a 140 mph (225 km/h), salsedine e 15–20+ anni di esercizio.",
+      "id": "PG-HUR-201 adalah sistem atap jerami palem HDPE pesisir tahan badai dan tahan api Kelas A (ASTM E84 / UL 94 V-0) untuk angin 140 mph (225 km/jam), semprotan garam laut, dan masa pakai 15–20+ tahun.",
+      "ja": "PG-HUR-201は、風速140 mph（225 km/h）の沿岸強風・塩害に対応し、ASTM E84クラスA / UL 94 V-0難燃仕様を備えた15〜20年以上耐久のバージンHDPEパーム茅葺き屋根システムです。",
+      "fr": "PG-HUR-201 est un système de toiture en chaume de palmier HDPE ignifugé Classe A (ASTM E84 / UL 94 V-0) conçu pour des rafales côtières jusqu’à 140 mph (225 km/h), les embruns marins et 15–20+ ans de service.",
+      "de": "PG-HUR-201 ist ein sturmgeprüftes flammhemmendes HDPE-Palmreetdachsystem der Klasse A (ASTM E84 / UL 94 V-0) für Küstenböen bis 140 mph (225 km/h), Salzsprühnebel und 15–20+ Jahre Betriebsdauer."
+    },
+    "use_cases": [
+      {
+        "scenario": {
+          "en": "Hurricane-Belt Beachfront Resorts",
+          "ru": "Пляжные курорты в ураганных зонах",
+          "es": "Resorts frente al mar en zonas de huracanes",
+          "it": "Resort fronte mare in zone uragano",
+          "id": "Resor Tepi Pantai di Zona Badai",
+          "ja": "ハリケーン・台風帯のビーチリゾート",
+          "fr": "Resorts de plage en zone cyclonique",
+          "de": "Strandresorts in Hurrikan-Zonen"
+        },
+        "detail": {
+          "en": "Resists 140 mph coastal wind uplift across Caribbean, Florida, Maldives and Pacific beachfront pavilions.",
+          "ru": "Выдерживает ветровой подрыв до 140 mph на пляжных павильонах Карибского бассейна, Флориды и Мальдив.",
+          "es": "Resiste levantamiento por viento de 140 mph en pabellones costeros del Caribe, Florida, Maldivas y el Pacífico.",
+          "it": "Resiste al sollevamento da vento fino a 140 mph su padiglioni costieri di Caraibi, Florida, Maldive e Pacifico.",
+          "id": "Menahan daya angkat angin 140 mph untuk paviliun tepi pantai di Karibia, Florida, Maladewa, dan Pasifik.",
+          "ja": "カリブ海、フロリダ、モルディブ、太平洋諸島のビーチパビリオンで風速140 mphの吹き上げに対抗します。",
+          "fr": "Résiste au soulèvement du vent jusqu’à 140 mph pour les pavillons des Caraïbes, de Floride, des Maldives et du Pacifique.",
+          "de": "Widersteht Windsog bis 140 mph bei Strandpavillons in der Karibik, Florida, den Malediven und im Pazifik."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Commercial Tiki Bars & Pool Cabanas",
+          "ru": "Коммерческие тики-бары и кабаны у бассейна",
+          "es": "Bares tiki comerciales y cabañas de piscina",
+          "it": "Tiki bar commerciali e cabanas a bordo piscina",
+          "id": "Bar Tiki Komersial & Cabana Kolam Renang",
+          "ja": "商業ティキバー・プールサイドカバナ",
+          "fr": "Bars tiki commerciaux et cabanas de piscine",
+          "de": "Gewerbliche Tiki-Bars & Pool-Cabanas"
+        },
+        "detail": {
+          "en": "Integral ASTM E84 Class A / UL 94 V-0 flame-retardant HDPE eliminates annual fire-spray downtime near open kitchens and fire pits.",
+          "ru": "Встроенный антипирен ASTM E84 Class A / UL 94 V-0 исключает ежегодную пропитку рядом с открытыми кухнями и барами.",
+          "es": "El HDPE ignífugo integral ASTM E84 Clase A / UL 94 V-0 elimina el mantenimiento anual de rociado cerca de cocinas y fogatas.",
+          "it": "L’HDPE ignifugo integrale ASTM E84 Classe A / UL 94 V-0 elimina i trattamenti spray annuali vicino a cucine e bracieri.",
+          "id": "HDPE tahan api integral ASTM E84 Kelas A / UL 94 V-0 menghilangkan penyemprotan ulang tahunan di dekat area dapur terbuka.",
+          "ja": "難燃剤練り込みHDPE（ASTM E84クラスA / UL 94 V-0）により、飲食店や焚き火周辺でも毎年の防炎再塗布が不要です。",
+          "fr": "Le HDPE ignifugé intégral ASTM E84 Classe A / UL 94 V-0 supprime les pulvérisations annuelles près des cuisines extérieures.",
+          "de": "Integrales flammhemmendes HDPE nach ASTM E84 Klasse A / UL 94 V-0 erspart jährliches Nachimprägnieren nahe offener Gastronomie."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Waterparks & Coastal Theme Parks",
+          "ru": "Аквапарки и прибрежные тематические парки",
+          "es": "Parques acuáticos y parques temáticos costeros",
+          "it": "Parchi acquatici e parchi tematici costieri",
+          "id": "Waterpark & Taman Hiburan Pesisir",
+          "ja": "ウォーターパーク・沿岸テーマパーク",
+          "fr": "Parcs aquatiques et parcs à thème côtiers",
+          "de": "Wasserparks & Freizeitparks an der Küste"
+        },
+        "detail": {
+          "en": "Chlorine-, salt-mist- and UV-inert HDPE strands will not shed fibers into pools or attract nesting birds and insects.",
+          "ru": "Инертные к хлору, солевому туману и УФ волокна HDPE не осыпаются в бассейны и не привлекают птиц и насекомых.",
+          "es": "Las fibras HDPE inertes al cloro, salitre y UV no sueltan residuos en piscinas ni atraen aves o insectos.",
+          "it": "Le fibre HDPE inerti a cloro, salsedine e UV non rilasciano residui in piscina né attirano uccelli o insetti.",
+          "id": "Serat HDPE tahan klorin, kabut garam, dan UV tidak rontok ke kolam renang dan tidak menarik serangga.",
+          "ja": "塩素・塩霧・紫外線に強いHDPE繊維はプールへの落葉がなく、鳥害や虫害も防ぎます。",
+          "fr": "Les brins HDPE inertes au chlore, aux embruns et aux UV ne perdent aucune fibre dans les bassins et n’attirent ni oiseaux ni insectes.",
+          "de": "Chlor-, salznebel- und UV-beständige HDPE-Halme verlieren keine Fasern in Becken und bieten keinen Nistplatz für Vögel oder Insekten."
+        }
+      }
+    ],
+    "comparison": {
+      "ours_label": {
+        "en": "PG-HUR-201 Class-A HDPE",
+        "ru": "PG-HUR-201 HDPE Class A",
+        "es": "PG-HUR-201 HDPE Clase A",
+        "it": "PG-HUR-201 HDPE Classe A",
+        "id": "PG-HUR-201 HDPE Kelas A",
+        "ja": "PG-HUR-201 クラスA HDPE",
+        "fr": "PG-HUR-201 HDPE Classe A",
+        "de": "PG-HUR-201 Klasse-A HDPE"
+      },
+      "alternative_label": {
+        "en": "Natural Coastal Palm Thatch",
+        "ru": "Натуральная прибрежная пальмовая солома",
+        "es": "Paja de palma natural costera",
+        "it": "Paglia di palma naturale costiera",
+        "id": "Jerami Palem Alami Pesisir",
+        "ja": "天然沿岸パーム茅葺き",
+        "fr": "Chaume de palmier naturel côtier",
+        "de": "Natürliches Küsten-Palmreet"
+      },
+      "rows": [
+        {
+          "dimension": {
+            "en": "Fire rating",
+            "ru": "Огнестойкость",
+            "es": "Resistencia al fuego",
+            "it": "Reazione al fuoco",
+            "id": "Ketahanan api",
+            "ja": "難燃性能",
+            "fr": "Classement feu",
+            "de": "Brandschutz"
+          },
+          "ours": {
+            "en": "Integral ASTM E84 Class A / UL 94 V-0 HDPE (never washes off)",
+            "ru": "Встроенный ASTM E84 Class A / UL 94 V-0 (не смывается)",
+            "es": "ASTM E84 Clase A / UL 94 V-0 integral (no se lava)",
+            "it": "ASTM E84 Classe A / UL 94 V-0 integrale (non dilavabile)",
+            "id": "ASTM E84 Kelas A / UL 94 V-0 integral (tidak luntur)",
+            "ja": "ASTM E84 クラスA / UL 94 V-0 練り込み（雨で流出しない）",
+            "fr": "ASTM E84 Classe A / UL 94 V-0 intégral (ne se lessive pas)",
+            "de": "Integrales ASTM E84 Klasse A / UL 94 V-0 (wäscht nicht aus)"
+          },
+          "alternative": {
+            "en": "Combustible; requires costly annual spray re-application",
+            "ru": "Горючая; требует ежегодной повторной пропитки",
+            "es": "Combustible; requiere aplicación anual de spray ignífugo",
+            "it": "Combustibile; richiede trattamenti spray annuali",
+            "id": "Mudah terbakar; butuh penyemprotan ulang setiap tahun",
+            "ja": "可燃性であり毎年の防炎スプレー再施工が必要",
+            "fr": "Combustible ; pulvérisation ignifuge annuelle obligatoire",
+            "de": "Brennbar; jährliche kostenintensive Nachimprägnierung nötig"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Wind uplift",
+            "ru": "Ветровая нагрузка",
+            "es": "Carga de viento",
+            "it": "Resistenza al vento",
+            "id": "Ketahanan angin",
+            "ja": "耐風圧",
+            "fr": "Résistance au vent",
+            "de": "Windlast"
+          },
+          "ours": {
+            "en": "Up to 140 mph (225 km/h) with 316L stainless wind-lock rails",
+            "ru": "До 140 mph (225 км/ч) с крепёжными планками 316L",
+            "es": "Hasta 140 mph (225 km/h) con rieles inox 316L",
+            "it": "Fino a 140 mph (225 km/h) con profili inox 316L",
+            "id": "Hingga 140 mph (225 km/jam) dengan rel baja 316L",
+            "ja": "316Lステンレス防風レール併用で最大140 mph（225 km/h）",
+            "fr": "Jusqu’à 140 mph (225 km/h) avec rails inox 316L",
+            "de": "Bis 140 mph (225 km/h) mit 316L-Klemmleisten"
+          },
+          "alternative": {
+            "en": "Frequent storm tear-off above 60–75 mph",
+            "ru": "Массовый срыв ветром уже выше 60–75 mph",
+            "es": "Desprendimiento frecuente por encima de 60–75 mph",
+            "it": "Distacco frequente già sopra 60–75 mph",
+            "id": "Sering lepas saat badai di atas 60–75 mph",
+            "ja": "風速60〜75 mph超で飛散・破損が多発",
+            "fr": "Arrachements fréquents dès 60–75 mph",
+            "de": "Häufiges Abdecken bereits ab 60–75 mph"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Service life",
+            "ru": "Срок службы",
+            "es": "Vida útil",
+            "it": "Durata utile",
+            "id": "Masa pakai",
+            "ja": "耐用年数",
+            "fr": "Durée de vie",
+            "de": "Lebensdauer"
+          },
+          "ours": {
+            "en": "15–20+ years UV- and salt-spray stabilized",
+            "ru": "15–20+ лет с защитой от УФ и солевого тумана",
+            "es": "15–20+ años estabilizada frente a UV y niebla salina",
+            "it": "15–20+ anni stabilizzata contro UV e salsedine",
+            "id": "15–20+ tahun stabil terhadap UV dan semprotan garam",
+            "ja": "耐UV・耐塩害仕様で15〜20年以上",
+            "fr": "15–20+ ans stabilisé aux UV et embruns salins",
+            "de": "15–20+ Jahre UV- und salzsprühbeständig"
+          },
+          "alternative": {
+            "en": "2–4 years in humid coastal salt air",
+            "ru": "2–4 года во влажном морском климате",
+            "es": "2–4 años en clima costero húmedo y salino",
+            "it": "2–4 anni in clima costiero umido e salmastro",
+            "id": "2–4 tahun di iklim pesisir lembap bergaram",
+            "ja": "高温多湿な沿岸環境では2〜4年で劣化",
+            "fr": "2–4 ans en climat côtier humide et salin",
+            "de": "2–4 Jahre in feucht-salziger Küstenluft"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Maintenance",
+            "ru": "Обслуживание",
+            "es": "Mantenimiento",
+            "it": "Manutenzione",
+            "id": "Perawatan",
+            "ja": "メンテナンス",
+            "fr": "Entretien",
+            "de": "Wartung"
+          },
+          "ours": {
+            "en": "Zero re-thatching, zero pest fumigation, hose-rinse clean",
+            "ru": "Без перекладки кровли и фумигации от вредителей",
+            "es": "Sin retejado ni fumigación contra plagas",
+            "it": "Nessun rifacimento né disinfestazione da parassiti",
+            "id": "Tanpa ganti atap berkala dan bebas hama serangga",
+            "ja": "葺き替え・防虫処理不要、水洗いのみで維持可能",
+            "fr": "Aucun rechaumage ni traitement antiparasitaire",
+            "de": "Kein Neueindecken, keine Schädlingsbekämpfung"
+          },
+          "alternative": {
+            "en": "Recurring re-thatching, mould cleanup & pest control",
+            "ru": "Регулярная перекладка, борьба с плесенью и вредителями",
+            "es": "Retejado periódico, limpieza de moho y control de plagas",
+            "it": "Rifacimenti ricorrenti, rimozione muffe e parassiti",
+            "id": "Penggantian rutin, pembersihan jamur & pembasmian hama",
+            "ja": "定期的な葺き替え・カビ除去・害虫駆除が必須",
+            "fr": "Rechaumages répétés, traitement moisissures et nuisibles",
+            "de": "Regelmäßiges Neueindecken, Schimmel- und Schädlingsbekämpfung"
+          }
+        }
+      ]
+    },
+    "seo": {
+      "en": {
+        "title": "Hurricane-Rated Class-A HDPE Synthetic Thatch Roof System",
+        "h1": "Coastal Hurricane-Rated Class-A Fire-Retardant HDPE Palm Thatch Roof System",
+        "metaDescription": "ASTM E84 Class A & UL 94 V-0 fire-retardant HDPE synthetic thatch engineered for 140 mph coastal winds, marine salt spray and 15–20+ yr resort roofs.",
+        "blocks": [
+          {
+            "heading": "Why Coastal Resorts Specify Virgin HDPE Over Natural or Standard PE Thatch",
+            "paragraphs": [
+              "Standard natural palm roofs degrade in 2–4 seasons under tropical UV radiation and salt-laden winds, forcing resorts to close cabanas and villas for repeated re-thatching. PG-HUR-201 extrudes high-density virgin polyethylene (HDPE) compounded with HALS UV stabilizers and inorganic mineral pigments so the roof keeps its authentic weathered palm texture for 15–20+ years.",
+              "Unlike surface-sprayed thatch whose flame retardant washes off during monsoon and hurricane rains, PG-HUR-201 carries its ASTM E84 Class A / UL 94 V-0 flame-retardant chemistry inside every extruded strand."
+            ]
+          },
+          {
+            "heading": "140 mph Coastal Wind-Uplift Anchoring & 316L Stainless Fastening",
+            "paragraphs": [
+              "In coastal wind zones, roof blow-off starts at loose eaves and corroded fasteners. PG-HUR-201 uses a thickened 1.2 mm reinforced backing profile clamped beneath continuous 316L marine-grade stainless steel wind-lock rails at 20–25 cm purlin spacing, paired with PG-HUR-203 interlocking ridge and eave modules.",
+              "Each carton packs 10 panels (54 × 44 × 40 cm, 14.5 kg, 0.095 m³). Request CAD fastening spacing sheets and batch fire/UV test reports with your FOB quotation."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p-202",
+    "slug": "overwater-villa-salt-spray-ul94-v0-hdpe-tiki-thatch-shingle",
+    "sku": "PG-HUR-202",
+    "categoryId": "cat-hurricane",
+    "brand": "PalmGrass Pro",
+    "priceMin": 29,
+    "priceMax": 42,
+    "featured": true,
+    "tags": [
+      "overwater-villa",
+      "ul94-v0",
+      "salt-spray-resistant",
+      "hdpe-shingle",
+      "hurricane-rated"
+    ],
+    "images": [
+      "/images/products/overwater-marine-ul94v0-tiki-thatch-main.webp",
+      "/images/products/overwater-marine-ul94v0-tiki-thatch-detail.webp"
+    ],
+    "imageAlt": {
+      "en": "Overwater resort villa fitted with marine salt-spray resistant UL 94 V-0 HDPE synthetic tiki thatch shingles",
+      "ru": "Водная вилла курорта с морской огнестойкой HDPE-черепицей UL 94 V-0",
+      "es": "Villa sobre el agua equipada con tejas de paja HDPE UL 94 V-0 resistentes a la niebla salina marina",
+      "it": "Villa sull’acqua dotata di scandole in paglia HDPE UL 94 V-0 resistenti alla salsedine marina",
+      "id": "Vila overwater resor dengan sirap jerami HDPE UL 94 V-0 tahan semprotan garam laut",
+      "ja": "耐塩害UL 94 V-0難燃HDPE合成ティキ茅葺きシングルを施工した水上ヴィラ",
+      "fr": "Villa sur pilotis équipée de bardeaux de chaume HDPE UL 94 V-0 résistants aux embruns marins",
+      "de": "Wasservilla mit salzwasserbeständigen UL-94-V-0-HDPE-Reetschindeln"
+    },
+    "name": {
+      "en": "Overwater Villa Marine Salt-Spray UL 94 V-0 HDPE Tiki Thatch Shingle",
+      "ru": "Морская HDPE-черепица UL 94 V-0 для водных вилл",
+      "es": "Teja de Paja HDPE Marina UL 94 V-0 para Villas Sobre el Agua",
+      "it": "Scandola Paglia HDPE Marina UL 94 V-0 per Ville sull'Acqua",
+      "id": "Sirap Jerami HDPE Maritim UL 94 V-0 untuk Vila Overwater",
+      "ja": "水上ヴィラ向け耐塩害UL 94 V-0 HDPEティキ茅葺きシングル",
+      "fr": "Bardeau Chaume HDPE Marin UL 94 V-0 pour Villas sur Pilotis",
+      "de": "Marine-HDPE-Tiki-Reetschindel UL 94 V-0 für Wasservillen"
+    },
+    "shortDescription": {
+      "en": "Large-format 1000×600 mm UL 94 V-0 / ASTM E84 Class A marine HDPE thatch shingle with concealed 316L stainless channel for 140 mph overwater villas & palapas.",
+      "ru": "Крупноформатная морская HDPE-панель 1000×600 мм UL 94 V-0 / ASTM E84 Class A со скрытым каналом 316L для водных вилл в зонах до 140 mph.",
+      "es": "Teja HDPE marina de 1000×600 mm UL 94 V-0 / ASTM E84 Clase A con canal oculto inox 316L para villas sobre el agua y palapas de 140 mph.",
+      "it": "Scandola HDPE marina 1000×600 mm UL 94 V-0 / ASTM E84 Classe A con canale nascosto inox 316L per ville sull'acqua e palapa fino a 140 mph.",
+      "id": "Sirap jerami HDPE maritim 1000×600 mm UL 94 V-0 / ASTM E84 Kelas A dengan kanal tersembunyi 316L untuk vila overwater tahan angin 140 mph.",
+      "ja": "1000×600 mm大判・UL 94 V-0 / ASTM E84クラスA難燃マリンHDPEシングル。316Lステンレス隠し固定チャネルで風速140 mphの水上ヴィラに対応します。",
+      "fr": "Bardeau HDPE marin grand format 1000×600 mm UL 94 V-0 / ASTM E84 Classe A à rail caché inox 316L pour villas sur pilotis exposées à 140 mph.",
+      "de": "Großformatige Marine-HDPE-Reetschindel (1000×600 mm) nach UL 94 V-0 / ASTM E84 Klasse A mit verdecktem 316L-Kanal für Wasservillen bis 140 mph."
+    },
+    "seoKeywords": {
+      "en": "overwater villa synthetic thatch, UL 94 V-0 HDPE thatch shingle, salt spray resistant thatch roof, marine grade tiki thatch, Maldives synthetic thatch",
+      "ru": "кровля для водных вилл, морская HDPE солома UL 94 V-0, стойкая к соли искусственная солома, кровля Мальдивы",
+      "es": "techo de paja villas sobre el agua, teja HDPE UL 94 V-0, paja resistente niebla salina, techo tiki marino",
+      "it": "paglia sintetica ville sull'acqua, scandola HDPE UL 94 V-0, copertura resistente salsedine, tetto tiki marino",
+      "id": "atap jerami vila overwater, sirap HDPE UL 94 V-0, atap tahan semprotan garam laut, atap tiki maritim",
+      "ja": "水上ヴィラ 合成茅葺き, UL 94 V-0 HDPE シングル, 耐塩害 茅葺き屋根, マリングレード ティキ屋根",
+      "fr": "chaume synthétique villa sur pilotis, bardeau HDPE UL 94 V-0, toiture résistante embruns, chaume marin",
+      "de": "Wasservilla Synthetikreet, UL 94 V-0 HDPE Schindel, salzwasserbeständiges Reetdach, Marine-Tiki-Dach"
+    },
+    "description": {
+      "en": "Built for zero-compromise overwater bungalows in the Maldives, Bora Bora, Seychelles and Caribbean marine reserves, PG-HUR-202 combines multi-layer virgin HDPE fronds (UL 94 V-0 & ASTM E84 Class A flame-retardant compound) with a wide 1000×600 mm shingle footprint that cuts on-water installation labor by up to 35%. The concealed 316L stainless fastening channel shields screws from salt spray while resisting 140 mph (225 km/h) oceanfront gusts.",
+      "ru": "Модель PG-HUR-202 создана для водных бунгало на Мальдивах, Сейшелах и в Карибском регионе. Многослойные пряди из первичного HDPE (UL 94 V-0 и ASTM E84 Class A) в формате 1000×600 мм ускоряют монтаж на воде до 35%. Скрытый канал из нержавеющей стали 316L защищает крепёж от солевого тумана при ветрах до 140 mph.",
+      "es": "Desarrollada para bungalows sobre el agua en Maldivas, Seychelles y el Caribe, PG-HUR-202 combina capas múltiples de HDPE virgen ignífugo (UL 94 V-0 y ASTM E84 Clase A) en formato 1000×600 mm que agiliza la instalación sobre el agua hasta un 35%. Su canal oculto de acero inox 316L protege la fijación frente a la niebla salina y vientos de 140 mph.",
+      "it": "Sviluppata per bungalow sull'acqua alle Maldive, Seychelles e Caraibi, PG-HUR-202 unisce strati multipli in HDPE vergine ignifugo (UL 94 V-0 e ASTM E84 Classe A) nel formato 1000×600 mm che riduce i tempi di posa fino al 35%. Il canale nascosto in inox 316L protegge le viti dalla salsedine fino a 140 mph.",
+      "id": "Dirancang untuk bungalo overwater di Maladewa, Seychelles, dan Karibia, PG-HUR-202 memadukan helai HDPE murni berlapis tahan api (UL 94 V-0 & ASTM E84 Kelas A) dalam ukuran besar 1000×600 mm yang mempercepat pemasangan hingga 35%. Kanal tersembunyi baja 316L melindungi sekrup dari semprotan garam hingga angin 140 mph.",
+      "ja": "モルディブ、セーシェル、カリブ海などの水上バンガロー向けに開発されたPG-HUR-202です。UL 94 V-0およびASTM E84クラスA難燃バージンHDPEを多層成形した1000×600 mmの大判サイズにより、水上施工の工数を最大35%削減します。316Lステンレス隠し固定チャネルが塩害からビスを保護し、風速140 mphの海上強風に対応します。",
+      "fr": "Conçu pour les bungalows sur pilotis aux Maldives, aux Seychelles et aux Caraïbes, PG-HUR-202 associe plusieurs couches de brins HDPE vierge ignifugés (UL 94 V-0 et ASTM E84 Classe A) au grand format 1000×600 mm réduisant le temps de pose sur l’eau jusqu’à 35 %. Le rail caché en inox 316L protège les fixations des embruns jusqu’à 140 mph.",
+      "de": "Entwickelt für Wasservillen auf den Malediven, den Seychellen und in der Karibik, kombiniert PG-HUR-202 mehrlagiges Virgin-HDPE (UL 94 V-0 & ASTM E84 Klasse A) im Großformat 1000×600 mm für bis zu 35 % schnellere Montage über Wasser. Der verdeckte 316L-Edelstahlkanal schützt Schrauben vor Salzwasser und sichert gegen Küstenböen bis 140 mph."
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Shingle Format",
+          "ru": "Формат панели",
+          "es": "Formato de teja",
+          "it": "Formato scandola",
+          "id": "Ukuran Sirap",
+          "ja": "シングル寸法",
+          "fr": "Format du bardeau",
+          "de": "Schindelformat"
+        },
+        "value": {
+          "en": "1000 × 600 mm multi-layer heavy profile (4–5 pcs/m²)",
+          "ru": "1000 × 600 мм многослойный усиленный профиль (4–5 шт/м²)",
+          "es": "1000 × 600 mm perfil multicapa reforzado (4–5 uds/m²)",
+          "it": "1000 × 600 mm profilo multistrato rinforzato (4–5 pz/m²)",
+          "id": "1000 × 600 mm profil berlapis tebal (4–5 panel/m²)",
+          "ja": "1000 × 600 mm 多層高密度プロファイル（4〜5枚/m²）",
+          "fr": "1000 × 600 mm profil multicouche renforcé (4–5 pcs/m²)",
+          "de": "1000 × 600 mm mehrlagiges Schwerlastprofil (4–5 Stk./m²)"
+        }
+      },
+      {
+        "label": {
+          "en": "Fire Rating",
+          "ru": "Огнестойкость",
+          "es": "Clasificación al fuego",
+          "it": "Classe di reazione al fuoco",
+          "id": "Tingkat Tahan Api",
+          "ja": "難燃グレード",
+          "fr": "Classement feu",
+          "de": "Brandschutzklasse"
+        },
+        "value": {
+          "en": "UL 94 V-0 & ASTM E84 Class A integral FR virgin HDPE",
+          "ru": "UL 94 V-0 и ASTM E84 Class A, встроенный антипирен HDPE",
+          "es": "HDPE virgen con retardante integral UL 94 V-0 y ASTM E84 Clase A",
+          "it": "HDPE vergine ignifugo integrale UL 94 V-0 e ASTM E84 Classe A",
+          "id": "HDPE murni tahan api integral UL 94 V-0 & ASTM E84 Kelas A",
+          "ja": "UL 94 V-0・ASTM E84 クラスA 難燃剤練り込みバージンHDPE",
+          "fr": "HDPE vierge ignifugé intégral UL 94 V-0 & ASTM E84 Classe A",
+          "de": "Integrales flammhemmendes Virgin-HDPE nach UL 94 V-0 & ASTM E84 Klasse A"
+        }
+      },
+      {
+        "label": {
+          "en": "Fastening Channel",
+          "ru": "Крепёжный канал",
+          "es": "Canal de fijación",
+          "it": "Canale di fissaggio",
+          "id": "Kanal Pengunci",
+          "ja": "固定チャネル",
+          "fr": "Rail de fixation",
+          "de": "Befestigungskanal"
+        },
+        "value": {
+          "en": "Concealed 316L marine stainless steel lock strip",
+          "ru": "Скрытая зажимная планка из морской стали 316L",
+          "es": "Perfil de bloqueo oculto en acero inoxidable marino 316L",
+          "it": "Profilo di blocco nascosto in acciaio inox marino 316L",
+          "id": "Strip pengunci tersembunyi baja tahan karat maritim 316L",
+          "ja": "マリングレード316Lステンレス隠し固定ストリップ",
+          "fr": "Bande de verrouillage cachée en acier inoxydable marin 316L",
+          "de": "Verdeckte Klemmleiste aus seewasserfestem Edelstahl 316L"
+        }
+      },
+      {
+        "label": {
+          "en": "Wind & Salt Rating",
+          "ru": "Ветер и солевой туман",
+          "es": "Viento y niebla salina",
+          "it": "Vento e salsedine",
+          "id": "Angin & Garam Laut",
+          "ja": "耐風・耐塩害",
+          "fr": "Vent et embruns",
+          "de": "Wind & Salznebel"
+        },
+        "value": {
+          "en": "140 mph (225 km/h) wind uplift · ASTM B117 salt-spray inert",
+          "ru": "Ветер до 140 mph (225 км/ч) · стойкость к соли ASTM B117",
+          "es": "Viento 140 mph (225 km/h) · inerte a niebla salina ASTM B117",
+          "it": "Vento 140 mph (225 km/h) · inerte a nebbia salina ASTM B117",
+          "id": "Angin 140 mph (225 km/jam) · tahan semprotan garam ASTM B117",
+          "ja": "耐風速140 mph（225 km/h）・ASTM B117塩水噴霧対応",
+          "fr": "Vent 140 mph (225 km/h) · inerte au brouillard salin ASTM B117",
+          "de": "140 mph (225 km/h) Windsog · ASTM B117 salzsprühbeständig"
+        }
+      }
+    ],
+    "packaging": {
+      "lengthCm": 102,
+      "widthCm": 42,
+      "heightCm": 32,
+      "weightKg": 18.0,
+      "piecesPerCarton": 8
+    },
+    "answer_lead": {
+      "en": "PG-HUR-202 is a 1000×600 mm marine salt-spray resistant UL 94 V-0 / ASTM E84 Class A HDPE tiki thatch shingle with concealed 316L stainless wind-lock channels engineered for 140 mph overwater villas and oceanfront palapas.",
+      "ru": "PG-HUR-202 — крупноформатная морская HDPE-панель 1000×600 мм класса UL 94 V-0 / ASTM E84 Class A со скрытой планкой 316L для водных вилл с ветровой нагрузкой до 140 mph.",
+      "es": "PG-HUR-202 es una teja de paja HDPE marina de 1000×600 mm con certificación UL 94 V-0 / ASTM E84 Clase A y canal oculto inox 316L diseñada para villas sobre el agua y palapas de hasta 140 mph.",
+      "it": "PG-HUR-202 è una scandola in paglia HDPE marina da 1000×600 mm UL 94 V-0 / ASTM E84 Classe A con canale nascosto inox 316L progettata per ville sull'acqua fino a 140 mph.",
+      "id": "PG-HUR-202 adalah sirap jerami tiki HDPE maritim 1000×600 mm tahan semprotan garam UL 94 V-0 / ASTM E84 Kelas A dengan kanal pengunci 316L untuk vila overwater tahan angin 140 mph.",
+      "ja": "PG-HUR-202は、316Lステンレス隠し防風チャネルを備えた1000×600 mm大判の耐塩害UL 94 V-0 / ASTM E84クラスA難燃HDPE茅葺きシングルです。風速140 mphの水上ヴィラ向けに設計されています。",
+      "fr": "PG-HUR-202 est un bardeau de chaume HDPE marin 1000×600 mm classé UL 94 V-0 / ASTM E84 Classe A à rail caché inox 316L, conçu pour les villas sur pilotis jusqu’à 140 mph.",
+      "de": "PG-HUR-202 ist eine 1000×600 mm große salzwasserbeständige HDPE-Reetschindel (UL 94 V-0 / ASTM E84 Klasse A) mit verdecktem 316L-Klemmkanal für Wasservillen bis 140 mph."
+    },
+    "use_cases": [
+      {
+        "scenario": {
+          "en": "Overwater Bungalows & Island Suites",
+          "ru": "Водные бунгало и островные виллы",
+          "es": "Bungalows sobre el agua y suites isleñas",
+          "it": "Bungalow sull'acqua e suite isolane",
+          "id": "Bungalo Overwater & Vila Pulau",
+          "ja": "水上バンガロー・離島スイート",
+          "fr": "Bungalows sur pilotis et suites insulaires",
+          "de": "Wasservillen & Inselsuiten"
+        },
+        "detail": {
+          "en": "Large 1000×600 mm modules minimize scaffolding time over open lagoons while resisting continuous ocean spray.",
+          "ru": "Модули 1000×600 мм сокращают время работ на лесах над водой и не подвержены коррозии от морских брызг.",
+          "es": "Los módulos de 1000×600 mm reducen el tiempo de andamiaje sobre lagunas y resisten la brisa marina continua.",
+          "it": "I moduli da 1000×600 mm riducono i tempi di ponteggio in laguna resistendo agli spruzzi marini costanti.",
+          "id": "Modul 1000×600 mm mempersingkat waktu pemasangan di atas laguna sekaligus tahan semprotan air laut.",
+          "ja": "1000×600 mmの大判モジュールが水上足場作業を短縮し、絶え間ない潮風・塩霧に耐えます。",
+          "fr": "Les modules 1000×600 mm limitent la durée d’échafaudage sur lagon tout en résistant aux embruns continus.",
+          "de": "Großmodule (1000×600 mm) verkürzen Gerüstzeiten über Lagunen und trotzen dauerhaftem Seewassersprühnebel."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Luxury Beachfront Palapas & Spa Pavilions",
+          "ru": "Пляжные палапы и спа-павильоны",
+          "es": "Palapas frente al mar y pabellones de spa",
+          "it": "Palapa fronte spiaggia e padiglioni spa",
+          "id": "Palapa Tepi Pantai & Paviliun Spa",
+          "ja": "高級ビーチパラパ・スパパビリオン",
+          "fr": "Palapas de plage et pavillons spa",
+          "de": "Strand-Palapas & Spa-Pavillons"
+        },
+        "detail": {
+          "en": "Dense multi-layer drape delivers realistic shadow lines from inside open-rafter ceilings without shedding debris.",
+          "ru": "Плотная многослойная фактура формирует естественный рельеф без осыпания частиц в открытых интерьерах.",
+          "es": "Su caída multicapa ofrece sombras naturales desde techos con vigas vistas sin desprender fibras.",
+          "it": "Il profilo multistrato garantisce un’estetica naturale sotto capriate a vista senza rilascio di residui.",
+          "id": "Lapisan tebal menghasilkan bayangan alami dari bawah rangka kayu terbuka tanpa rontok.",
+          "ja": "多層構造の自然な陰影が化粧垂木の天井意匠を引き立て、繊維の脱落もありません。",
+          "fr": "Le tombé multicouche assure un relief authentique sous charpente apparente sans chute de brins.",
+          "de": "Dichte mehrlagige Halme erzeugen authentische Schattenlinien bei offenen Dachstühlen ohne Faserabfall."
+        }
+      }
+    ],
+    "comparison": {
+      "ours_label": {
+        "en": "PG-HUR-202 Marine HDPE Shingle",
+        "ru": "PG-HUR-202 Морская HDPE-панель",
+        "es": "PG-HUR-202 Teja HDPE Marina",
+        "it": "PG-HUR-202 Scandola HDPE Marina",
+        "id": "PG-HUR-202 Sirap HDPE Maritim",
+        "ja": "PG-HUR-202 マリンHDPEシングル",
+        "fr": "PG-HUR-202 Bardeau HDPE Marin",
+        "de": "PG-HUR-202 Marine-HDPE-Schindel"
+      },
+      "alternative_label": {
+        "en": "Conventional Synthetic / Natural Thatch",
+        "ru": "Обычная синтетическая / натуральная солома",
+        "es": "Paja sintética estándar / natural",
+        "it": "Paglia sintetica standard / naturale",
+        "id": "Jerami Sintetis Standar / Alami",
+        "ja": "一般的な合成・天然茅葺き",
+        "fr": "Chaume synthétique standard / naturel",
+        "de": "Standard-Synthetik- / Naturreet"
+      },
+      "rows": [
+        {
+          "dimension": {
+            "en": "Coverage speed",
+            "ru": "Скорость монтажа",
+            "es": "Velocidad de instalación",
+            "it": "Velocità di posa",
+            "id": "Kecepatan pasang",
+            "ja": "施工効率",
+            "fr": "Vitesse de pose",
+            "de": "Montagegeschwindigkeit"
+          },
+          "ours": {
+            "en": "4–5 wide 1000×600 mm shingles per m² (~35% faster)",
+            "ru": "4–5 широких панелей 1000×600 мм на м² (до 35% быстрее)",
+            "es": "4–5 tejas de 1000×600 mm por m² (~35% más rápido)",
+            "it": "4–5 scandole 1000×600 mm al m² (~35% più veloce)",
+            "id": "4–5 sirap lebar 1000×600 mm per m² (~35% lebih cepat)",
+            "ja": "1000×600 mm大判 4〜5枚/m²（施工時間最大35%短縮）",
+            "fr": "4–5 bardeaux 1000×600 mm par m² (~35 % plus rapide)",
+            "de": "4–5 Großschindeln 1000×600 mm pro m² (~35 % schneller)"
+          },
+          "alternative": {
+            "en": "8–12 small tiles per m² or hand-tied palm bundles",
+            "ru": "8–12 мелких плиток на м² или ручная укладка связок",
+            "es": "8–12 piezas pequeñas por m² o atado manual",
+            "it": "8–12 tegole piccole al m² o posa manuale a fasci",
+            "id": "8–12 panel kecil per m² atau ikatan manual",
+            "ja": "小判パネル8〜12枚/m² または手作業の束葺き",
+            "fr": "8–12 petits panneaux/m² ou pose manuelle en bottes",
+            "de": "8–12 kleine Paneele/m² oder manuelle Bündeldeckung"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Salt-spray corrosion",
+            "ru": "Стойкость к коррозии",
+            "es": "Corrosión salina",
+            "it": "Corrosione salina",
+            "id": "Korosi garam laut",
+            "ja": "耐塩害腐食",
+            "fr": "Corrosion saline",
+            "de": "Salzkorrosion"
+          },
+          "ours": {
+            "en": "Inert virgin HDPE + concealed 316L stainless lock strip",
+            "ru": "Инертный HDPE + скрытая планка из стали 316L",
+            "es": "HDPE inerte + perfil oculto inox 316L",
+            "it": "HDPE inerte + profilo nascosto inox 316L",
+            "id": "HDPE inert + strip pengunci baja 316L",
+            "ja": "耐塩害バージンHDPE＋316Lステンレス隠し固定",
+            "fr": "HDPE inerte + bande cachée inox 316L",
+            "de": "Inertes Virgin-HDPE + verdeckte 316L-Edelstahlleiste"
+          },
+          "alternative": {
+            "en": "Exposed staples/galvanized clips rust in coastal air",
+            "ru": "Открытые скобы и оцинкованные клипсы ржавеют у моря",
+            "es": "Grapas y clips galvanizados se oxidan en la costa",
+            "it": "Graffe e clip zincate arrugginiscono sulla costa",
+            "id": "Steples dan klip galvanis cepat berkarat di pantai",
+            "ja": "露出ステープルや亜鉛メッキ金具が潮風で腐食",
+            "fr": "Agrafes et clips galvanisés rouillent en bord de mer",
+            "de": "Offene Klammern und verzinkte Clips korrodieren an der Küste"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Fire rating",
+            "ru": "Огнестойкость",
+            "es": "Clasificación al fuego",
+            "it": "Reazione al fuoco",
+            "id": "Ketahanan api",
+            "ja": "難燃性能",
+            "fr": "Classement feu",
+            "de": "Brandschutz"
+          },
+          "ours": {
+            "en": "UL 94 V-0 & ASTM E84 Class A built into polymer",
+            "ru": "UL 94 V-0 и ASTM E84 Class A в составе полимера",
+            "es": "UL 94 V-0 y ASTM E84 Clase A integrados en el polímero",
+            "it": "UL 94 V-0 e ASTM E84 Classe A integrati nel polimero",
+            "id": "UL 94 V-0 & ASTM E84 Kelas A menyatu dalam polimer",
+            "ja": "UL 94 V-0・ASTM E84 クラスA 樹脂一体難燃",
+            "fr": "UL 94 V-0 & ASTM E84 Classe A intégrés au polymère",
+            "de": "UL 94 V-0 & ASTM E84 Klasse A im Polymer integriert"
+          },
+          "alternative": {
+            "en": "Unrated or Class B2/B1 only",
+            "ru": "Без рейтинга либо только класс B2/B1",
+            "es": "Sin clasificación o solo Clase B2/B1",
+            "it": "Non classificata o solo Classe B2/B1",
+            "id": "Tanpa sertifikasi atau hanya Kelas B2/B1",
+            "ja": "無等級またはB2/B1グレードのみ",
+            "fr": "Non classé ou Classe B2/B1 uniquement",
+            "de": "Ungeprüft oder nur Klasse B2/B1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p-203",
+    "slug": "commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system",
+    "sku": "PG-HUR-203",
+    "categoryId": "cat-hurricane",
+    "brand": "PalmGrass Pro",
+    "priceMin": 32,
+    "priceMax": 46,
+    "featured": true,
+    "tags": [
+      "ridge-hip-system",
+      "hurricane-lock",
+      "class-a-fire",
+      "hdpe-thatch",
+      "resort-roofing"
+    ],
+    "images": [
+      "/images/products/hurricane-lock-ridge-eave-thatch-main.webp",
+      "/images/products/hurricane-lock-ridge-eave-thatch-detail.webp"
+    ],
+    "imageAlt": {
+      "en": "Commercial beach resort tiki roof finished with hurricane-lock Class-A HDPE ridge, hip and eave thatch system",
+      "ru": "Коммерческая тики-кровля курорта с ураганостойкой коньковой и карнизной системой PG-HUR-203",
+      "es": "Techo tiki de resort comercial rematado con sistema de cumbrera, limatesa y alero HDPE antihuracán Clase A",
+      "it": "Tetto tiki di resort commerciale rifinito con sistema di colmo, displuvio e gronda HDPE anti-uragano Classe A",
+      "id": "Atap tiki resor pantai komersial dengan sistem bubungan, jurai, dan lisplang HDPE tahan badai Kelas A",
+      "ja": "耐台風ロック機構付きクラスA HDPE棟・隅棟・軒先システムを施工した商業ビーチリゾートのティキ屋根",
+      "fr": "Toit tiki de resort commercial équipé du système faîtage, arêtier et rive HDPE anti-ouragan Classe A",
+      "de": "Gewerbliches Strandresort-Tikidach mit Sturm-Lock First-, Grat- und Traufsystem aus Klasse-A-HDPE"
+    },
+    "name": {
+      "en": "Commercial Resort Hurricane-Lock Ridge, Hip & Eave HDPE Thatch System",
+      "ru": "Ураганостойкая система коньков, рёбер и карнизов HDPE Class A",
+      "es": "Sistema Antihuracán de Cumbrera, Limatesa y Alero HDPE Clase A",
+      "it": "Sistema Anti-Uragano Colmo, Displuvio e Gronda HDPE Classe A",
+      "id": "Sistem Bubungan, Jurai & Lisplang HDPE Tahan Badai Kelas A",
+      "ja": "商業リゾート向け耐台風ロック HDPE棟・隅棟・軒先茅葺きシステム",
+      "fr": "Système Faîtage, Arêtier & Rive HDPE Anti-Ouragan Classe A",
+      "de": "Sturm-Lock First-, Grat- & Traufsystem aus Klasse-A-HDPE"
+    },
+    "shortDescription": {
+      "en": "Interlocking ASTM E84 Class A / UL 94 V-0 HDPE ridge, hip & eave starter system with EPDM storm flashing and 316L stainless battens rated for 140 mph coastal roofs.",
+      "ru": "Замковая система коньков, рёбер и карнизов HDPE (ASTM E84 Class A / UL 94 V-0) с уплотнителем EPDM и планками 316L для ветров до 140 mph.",
+      "es": "Sistema encajable de cumbrera, limatesa y alero HDPE Clase A / UL 94 V-0 con sellado EPDM y perfiles inox 316L para cubiertas costeras de 140 mph.",
+      "it": "Sistema ad incastro per colmi, displuvi e gronde HDPE Classe A / UL 94 V-0 con guarnizione EPDM e profili inox 316L fino a 140 mph.",
+      "id": "Sistem bubungan, jurai, dan starter lisplang HDPE Kelas A / UL 94 V-0 saling mengunci dengan flashing EPDM & reng 316L tahan 140 mph.",
+      "ja": "EPDMストームフラッシングと316Lステンレス胴縁を組み合わせたASTM E84クラスA / UL 94 V-0 HDPE棟・隅棟・軒先スターターシステム。風速140 mph対応。",
+      "fr": "Système emboîtable faîtage, arêtier et rive HDPE Classe A / UL 94 V-0 avec solin EPDM et liteaux inox 316L certifié pour zones côtières 140 mph.",
+      "de": "Ineinandergreifendes First-, Grat- und Traufsystem aus Klasse-A / UL-94-V-0-HDPE mit EPDM-Sturmdichtung und 316L-Edelstahlleisten bis 140 mph."
+    },
+    "seoKeywords": {
+      "en": "thatch roof ridge cap hurricane, synthetic thatch hip and eave system, Class A HDPE ridge thatch, 140 mph tiki roof flashing, resort thatch accessories",
+      "ru": "коньковый элемент искусственной соломы, ураганостойкий конёк HDPE, карнизная система для тики-кровли",
+      "es": "cumbrera paja sintética antihuracán, sistema alero y limatesa HDPE Clase A, accesorios techo tiki 140 mph",
+      "it": "colmo paglia sintetica anti-uragano, sistema gronda e displuvio HDPE Classe A, accessori tetto tiki",
+      "id": "bubungan atap jerami tahan badai, sistem jurai dan lisplang HDPE Kelas A, aksesoris atap tiki resor",
+      "ja": "合成茅葺き 棟カバー 耐台風, HDPE 隅棟 軒先システム, クラスA ティキ屋根 役物",
+      "fr": "faîtage chaume synthétique anti-ouragan, système arêtier rive HDPE Classe A, accessoires toiture tiki",
+      "de": "Synthetikreet Firstelement sturmsicher, Grat- und Traufsystem HDPE Klasse A, Tiki-Dach Zubehör 140 mph"
+    },
+    "description": {
+      "en": "Over 80% of coastal wind-uplift roof failures begin at exposed eaves, gable edges and ridge lines. PG-HUR-203 completes the PalmGrass Pro hurricane envelope with double-layered ASTM E84 Class A / UL 94 V-0 HDPE ridge caps, flexible hip modules and weighted eave starter strips integrated with EPDM storm flashing and 316L marine stainless lock battens. Color-matched to every PalmGrass Pro profile for seamless resort aesthetics.",
+      "ru": "Более 80% ветровых повреждений прибрежных кровель начинается с незащищённых карнизов и коньков. Комплект PG-HUR-203 замыкает ураганостойкий контур кровли: двухслойные коньковые модули HDPE (ASTM E84 Class A / UL 94 V-0), гибкие угловые элементы и стартовые карнизные полосы с уплотнителем EPDM и планками из стали 316L.",
+      "es": "Más del 80% de los fallos por viento en cubiertas costeras comienzan en aleros y cumbreras expuestas. PG-HUR-203 completa la envolvente antihuracán con cumbreras dobles de HDPE Clase A / UL 94 V-0, módulos flexibles para limatesas y perfiles de arranque de alero con sellado EPDM y rieles de acero inox 316L.",
+      "it": "Oltre l'80% dei cedimenti da vento sulle coperture costiere inizia lungo gronde e colmi esposti. PG-HUR-203 completa l'involucro anti-uragano con colmi a doppio strato HDPE Classe A / UL 94 V-0, moduli flessibili per displuvi e fasce di partenza gronda con guarnizione EPDM e profili inox 316L.",
+      "id": "Lebih dari 80% kerusakan atap akibat badai pesisir bermula di tepi lisplang dan garis bubungan. PG-HUR-203 melengkapi sistem atap tahan badai dengan tutup bubungan HDPE Kelas A / UL 94 V-0 berlapis ganda, modul jurai fleksibel, dan strip starter lisplang berflashing EPDM serta rel baja 316L.",
+      "ja": "沿岸部の強風による屋根破損の80%以上は、軒先や棟・隅棟の端部から発生します。PG-HUR-203は、二重構造のASTM E84クラスA / UL 94 V-0難燃HDPE棟カバー、曲面対応隅棟モジュール、EPDMストームフラッシング付き軒先スターターと316Lステンレス防風胴縁で屋根外周を強固に保護します。",
+      "fr": "Plus de 80 % des arrachements par vent côtier débutent aux rives et faîtages exposés. PG-HUR-203 complète l’enveloppe anti-ouragan avec des faîtières double couche HDPE Classe A / UL 94 V-0, des modules d’arêtier souples et des bandes de départ de rive intégrant un solin EPDM et des liteaux inox 316L.",
+      "de": "Über 80 % aller Sturmschäden an Küstendächern beginnen an ungeschützten Traufkanten und Firstlinien. PG-HUR-203 schließt die Sturmhülle mit doppellagigen Firsthauben aus Klasse-A / UL-94-V-0-HDPE, flexiblen Gratmodulen sowie Trauf-Starterleisten inklusive EPDM-Sturmdichtung und 316L-Klemmleisten."
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Module Size",
+          "ru": "Размер модуля",
+          "es": "Tamaño del módulo",
+          "it": "Dimensione modulo",
+          "id": "Ukuran Modul",
+          "ja": "モジュール寸法",
+          "fr": "Dimensions du module",
+          "de": "Modulmaße"
+        },
+        "value": {
+          "en": "1000 × 400 mm interlocking ridge / hip / eave kit",
+          "ru": "1000 × 400 мм замковый комплект конёк / ребро / карниз",
+          "es": "1000 × 400 mm kit encajable cumbrera / limatesa / alero",
+          "it": "1000 × 400 mm kit ad incastro colmo / displuvio / gronda",
+          "id": "1000 × 400 mm kit bubungan / jurai / lisplang saling kunci",
+          "ja": "1000 × 400 mm 連動ロック式 棟・隅棟・軒先キット",
+          "fr": "1000 × 400 mm kit emboîtable faîtage / arêtier / rive",
+          "de": "1000 × 400 mm Stecksystem First / Grat / Traufe"
+        }
+      },
+      {
+        "label": {
+          "en": "Fire & Weather Grade",
+          "ru": "Огне- и погодостойкость",
+          "es": "Grado ignífugo y climático",
+          "it": "Grado fuoco e clima",
+          "id": "Standar Api & Cuaca",
+          "ja": "難燃・耐候規格",
+          "fr": "Classement feu et climat",
+          "de": "Brand- & Witterungsschutz"
+        },
+        "value": {
+          "en": "ASTM E84 Class A / UL 94 V-0 HDPE + UV-stable EPDM seal",
+          "ru": "HDPE ASTM E84 Class A / UL 94 V-0 + UV-уплотнитель EPDM",
+          "es": "HDPE ASTM E84 Clase A / UL 94 V-0 + junta EPDM estable UV",
+          "it": "HDPE ASTM E84 Classe A / UL 94 V-0 + guarnizione EPDM UV",
+          "id": "HDPE ASTM E84 Kelas A / UL 94 V-0 + segel EPDM tahan UV",
+          "ja": "ASTM E84クラスA / UL 94 V-0 HDPE＋耐UV EPDMフラッシング",
+          "fr": "HDPE ASTM E84 Classe A / UL 94 V-0 + joint EPDM stable UV",
+          "de": "HDPE ASTM E84 Klasse A / UL 94 V-0 + UV-beständige EPDM-Dichtung"
+        }
+      },
+      {
+        "label": {
+          "en": "Perimeter Hardware",
+          "ru": "Периметральный крепёж",
+          "es": "Herraje perimetral",
+          "it": "Ferramenta perimetrale",
+          "id": "Perangkat Pengunci Tepi",
+          "ja": "外周固定金具",
+          "fr": "Quincaillerie de rive",
+          "de": "Randbefestigung"
+        },
+        "value": {
+          "en": "316L marine stainless wind-lock battens & neoprene-washer screws",
+          "ru": "Ветровые планки из стали 316L и винты с неопреновыми шайбами",
+          "es": "Rieles antiviento inox 316L y tornillos con arandela de neopreno",
+          "it": "Profili antivento inox 316L e viti con rondella in neoprene",
+          "id": "Reng anti-angin baja 316L & sekrup ring neoprena",
+          "ja": "316Lマリンステンレス防風胴縁・ネオプレン座金ビス付属",
+          "fr": "Liteaux anti-vent inox 316L et vis à rondelle néoprène",
+          "de": "316L-Marine-Edelstahlleisten & Schrauben mit Neoprendichtung"
+        }
+      },
+      {
+        "label": {
+          "en": "Wind-Uplift Rating",
+          "ru": "Ветровая нагрузка",
+          "es": "Resistencia al viento",
+          "it": "Resistenza al vento",
+          "id": "Ketahanan Angin",
+          "ja": "耐風圧性能",
+          "fr": "Résistance au vent",
+          "de": "Windlast-Auslegung"
+        },
+        "value": {
+          "en": "Engineered for 140 mph (225 km/h) coastal perimeter loads",
+          "ru": "Рассчитана на прибрежные нагрузки до 140 mph (225 км/ч)",
+          "es": "Diseñado para cargas perimetrales costeras de 140 mph (225 km/h)",
+          "it": "Progettato per carichi perimetrali costieri fino a 140 mph (225 km/h)",
+          "id": "Dirancang untuk beban tepi pesisir 140 mph (225 km/jam)",
+          "ja": "風速140 mph（225 km/h）沿岸端部風圧対応",
+          "fr": "Conçu pour des charges périphériques côtières de 140 mph (225 km/h)",
+          "de": "Ausgelegt für Küsten-Randwindlasten bis 140 mph (225 km/h)"
+        }
+      }
+    ],
+    "packaging": {
+      "lengthCm": 104,
+      "widthCm": 44,
+      "heightCm": 30,
+      "weightKg": 16.0,
+      "piecesPerCarton": 10
+    },
+    "answer_lead": {
+      "en": "PG-HUR-203 is a commercial resort hurricane-lock ridge, hip and eave HDPE thatch system combining ASTM E84 Class A / UL 94 V-0 double-layer caps, EPDM storm flashing and 316L stainless battens to seal roof perimeters up to 140 mph.",
+      "ru": "PG-HUR-203 — коммерческая ураганостойкая система коньков, рёбер и карнизов HDPE (ASTM E84 Class A / UL 94 V-0) с уплотнением EPDM и планками 316L для защиты периметра кровли при ветрах до 140 mph.",
+      "es": "PG-HUR-203 es un sistema comercial antihuracán de cumbrera, limatesa y alero en HDPE Clase A / UL 94 V-0 con sellado EPDM y perfiles inox 316L para proteger perímetros de cubierta hasta 140 mph.",
+      "it": "PG-HUR-203 è un sistema commerciale anti-uragano per colmi, displuvi e gronde in HDPE Classe A / UL 94 V-0 con guarnizione EPDM e profili inox 316L per proteggere i perimetri fino a 140 mph.",
+      "id": "PG-HUR-203 adalah sistem bubungan, jurai, dan lisplang HDPE Kelas A / UL 94 V-0 komersial dengan flashing EPDM dan reng 316L untuk mengunci tepi atap resor hingga 140 mph.",
+      "ja": "PG-HUR-203は、ASTM E84クラスA / UL 94 V-0二重構造HDPEカバー、EPDMストームフラッシング、316Lステンレス胴縁を一体化した、風速140 mph対応の商業リゾート向け棟・隅棟・軒先防風システムです。",
+      "fr": "PG-HUR-203 est un système anti-ouragan faîtage, arêtier et rive en HDPE Classe A / UL 94 V-0 associant solin EPDM et liteaux inox 316L pour verrouiller les périphéries de toiture jusqu’à 140 mph.",
+      "de": "PG-HUR-203 ist ein gewerbliches Sturm-Lock First-, Grat- und Traufsystem aus Klasse-A / UL-94-V-0-HDPE mit EPDM-Sturmdichtung und 316L-Klemmleisten für Dachränder bis 140 mph."
+    },
+    "use_cases": [
+      {
+        "scenario": {
+          "en": "Conical Tiki Huts & Multi-Hip Resort Roofs",
+          "ru": "Конические тики-хижины и многоскатные кровли",
+          "es": "Cabañas tiki cónicas y cubiertas multivertiente",
+          "it": "Capanne tiki coniche e tetti resort a più falde",
+          "id": "Gubuk Tiki Kerucut & Atap Resor Multi-Jurai",
+          "ja": "円錐形ティキハット・寄棟リゾート屋根",
+          "fr": "Cases tiki coniques et toitures multi-pentes",
+          "de": "Konische Tiki-Hütten & Walmdächer in Resorts"
+        },
+        "detail": {
+          "en": "Flexible articulated hip segments conform to 25°–50° roof pitches and conical umbrella rafters without gaps.",
+          "ru": "Гибкие сегменты точно повторяют скаты 25°–50° и конические стропила без зазоров.",
+          "es": "Los segmentos articulados se adaptan a pendientes de 25°–50° y cubiertas cónicas sin holguras.",
+          "it": "I segmenti articolati si adattano a pendenze da 25° a 50° e strutture coniche senza fessure.",
+          "id": "Segmen fleksibel menyesuaikan kemiringan 25°–50° dan rangka atap kerucut tanpa celah.",
+          "ja": "可動式隅棟モジュールが25°〜50°の屋根勾配や円錐屋根に隙間なく追従します。",
+          "fr": "Les segments articulés épousent les pentes de 25° à 50° et les toits coniques sans interstice.",
+          "de": "Flexible Gratsegmente passen sich Dachneigungen von 25°–50° und Kegeldächern spaltfrei an."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Exposed Oceanfront Eaves & Windward Gables",
+          "ru": "Открытые океанские карнизы и наветренные фронтоны",
+          "es": "Aleros expuestos al océano y hastiales a barlovento",
+          "it": "Gronde esposte sull’oceano e timpani sopravvento",
+          "id": "Lisplang Tepi Laut & Sisi Atap Menghadap Angin",
+          "ja": "強風を受ける海側軒先・妻側端部",
+          "fr": "Rives exposées à l’océan et pignons au vent",
+          "de": "Exponierte Meerestraufen & windzugewandte Giebel"
+        },
+        "detail": {
+          "en": "Weighted starter eave lock prevents initial suction lift during tropical storm gusts and driving horizontal rain.",
+          "ru": "Усиленный карнизный замок предотвращает первичный ветровой отрыв при штормовых порывах и косом дожде.",
+          "es": "El bloqueo reforzado en alero evita el levantamiento inicial por succión durante tormentas y lluvia horizontal.",
+          "it": "Il blocco rinforzato di gronda impedisce il sollevamento iniziale durante raffiche e pioggia battente.",
+          "id": "Pengunci lisplang berbobot mencegah pengangkatan awal oleh hisapan angin saat badai dan hujan deras.",
+          "ja": "強化スターターロックが暴風時の軒先めくれと横殴りの雨水侵入を防ぎます。",
+          "fr": "Le verrouillage renforcé de rive empêche le soulèvement initial sous les rafales et pluies battantes.",
+          "de": "Verstärkte Trauf-Starterriegel verhindern den ersten Windsog-Abriss bei Tropenstürmen und Schlagregen."
+        }
+      }
+    ],
+    "comparison": {
+      "ours_label": {
+        "en": "PG-HUR-203 Hurricane-Lock Perimeter",
+        "ru": "PG-HUR-203 Ураганостойкий периметр",
+        "es": "PG-HUR-203 Perímetro Antihuracán",
+        "it": "PG-HUR-203 Perimetro Anti-Uragano",
+        "id": "PG-HUR-203 Pengunci Tepi Badai",
+        "ja": "PG-HUR-203 耐台風外周システム",
+        "fr": "PG-HUR-203 Périphérie Anti-Ouragan",
+        "de": "PG-HUR-203 Sturm-Lock Randprofil"
+      },
+      "alternative_label": {
+        "en": "Folded Standard Panels / Adhesive Only",
+        "ru": "Сгиб стандартных панелей / только клей",
+        "es": "Paneles estándar doblados / solo adhesivo",
+        "it": "Pannelli standard piegati / solo adesivo",
+        "id": "Panel Standar Dilipat / Hanya Perekat",
+        "ja": "通常パネル折り曲げ・接着剤のみ",
+        "fr": "Panneaux standard pliés / colle seule",
+        "de": "Gebogene Standardpaneele / Nur Kleber"
+      },
+      "rows": [
+        {
+          "dimension": {
+            "en": "Perimeter wind lock",
+            "ru": "Фиксация периметра",
+            "es": "Bloqueo perimetral",
+            "it": "Blocco perimetrale",
+            "id": "Penguncian tepi",
+            "ja": "端部防風ロック",
+            "fr": "Verrouillage périphérique",
+            "de": "Rand-Windsicherung"
+          },
+          "ours": {
+            "en": "Mechanical 316L stainless lock + EPDM flashing (140 mph)",
+            "ru": "Механический замок 316L + EPDM-уплотнитель (140 mph)",
+            "es": "Bloqueo mecánico inox 316L + solapa EPDM (140 mph)",
+            "it": "Blocco meccanico inox 316L + guarnizione EPDM (140 mph)",
+            "id": "Kunci mekanis baja 316L + flashing EPDM (140 mph)",
+            "ja": "316Lステンレス機械固定＋EPDMフラッシング（140 mph）",
+            "fr": "Verrouillage mécanique inox 316L + solin EPDM (140 mph)",
+            "de": "Mechanische 316L-Klemmung + EPDM-Dichtung (140 mph)"
+          },
+          "alternative": {
+            "en": "Adhesive loosens under UV heat cycles; eaves peel in gusts",
+            "ru": "Клей слабеет от нагрева на солнце; карнизы отрывает ветром",
+            "es": "El adhesivo cede con el calor UV; los aleros se levantan",
+            "it": "L’adesivo cede ai cicli termici UV; le gronde si sollevano",
+            "id": "Perekat melemah oleh panas UV; tepi atap mudah terkelupas",
+            "ja": "熱・UVで接着剤が劣化し強風時にめくれやすい",
+            "fr": "La colle faiblit aux cycles UV ; les rives se soulèvent",
+            "de": "Kleber ermüdet unter UV-Hitze; Traufen heben bei Böen ab"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Waterproofing at ridge",
+            "ru": "Герметичность конька",
+            "es": "Estanqueidad en cumbrera",
+            "it": "Tenuta idrica al colmo",
+            "id": "Kedap air bubungan",
+            "ja": "棟部の防水性",
+            "fr": "Étanchéité au faîtage",
+            "de": "First-Wasserdichtheit"
+          },
+          "ours": {
+            "en": "Integrated UV-stable EPDM storm barrier stops driven rain",
+            "ru": "Интегрированный барьер EPDM защищает от косого ливня",
+            "es": "Barrera EPDM UV integrada impide entrada de lluvia horizontal",
+            "it": "Barriera EPDM UV integrata blocca la pioggia battente",
+            "id": "Penghalang badai EPDM tahan UV mencegah rembesan hujan miring",
+            "ja": "一体型耐UV EPDM防水バリアが横殴りの雨水を遮断",
+            "fr": "Barrière EPDM anti-UV intégrée bloquant la pluie battante",
+            "de": "Integrierte UV-feste EPDM-Sperre verhindert Schlagregeneintritt"
+          },
+          "alternative": {
+            "en": "Pinholes and gaps leak during horizontal tropical storms",
+            "ru": "Зазоры протекают при сильном боковом тропическом дожде",
+            "es": "Huecos y juntas filtran agua en tormentas tropicales",
+            "it": "Fessure e fori filtrano acqua durante i temporali tropicali",
+            "id": "Celah sambungan bocor saat badai hujan tropis",
+            "ja": "隙間やビス穴から暴風雨時に漏水しやすい",
+            "fr": "Interstices sujets aux infiltrations sous tempêtes tropicales",
+            "de": "Spalten und Schraublöcher neigen bei Starkregen zu Lecks"
+          }
+        }
+      ]
+    }
+  },
+  {
     "id": "p-001",
-    "slug": "island-country-tropical-style-artificial-thatch-roofing-mate",
+    "slug": "island-country-tropical-artificial-thatch-roofing-material",
     "sku": "PG-TCH-001",
     "name": {
       "en": "Island Country Tropical Style Artificial Thatch Roofing Material",
@@ -365,6 +1522,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Island-country tropical style artificial thatch roof with UV-stable synthetic palm panels for beach villas and resorts",
+      "ru": "Искусственная соломенная кровля в тропическом островном стиле — УФ-стойкие синтетические панели для пляжных вилл и резортов",
+      "es": "Cubierta sintética de paja de estilo tropical isleño con paneles sintéticos resistentes a UV para villas de playa y resorts",
+      "it": "Copertura in paglia sintetica in stile tropicale da isola con pannelli sintetici resistenti ai raggi UV per ville sul mare e resort",
+      "id": "Material Atap Jerami Sintetis Bergaya Tropis Pulau",
+      "ja": "アイランドカントリー トロピカル様式 人工茅葺き屋根材",
+      "fr": "Matériau de toiture en chaume synthétique style tropical insulaire",
+      "de": "Synthetisches Reetdachmaterial im tropischen Inselstil"
     }
   },
   {
@@ -733,6 +1900,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Overwater villa roof clad in artificial kajan (cadjan) thatch — UV-stable synthetic panels for Maldives-style lagoon resorts",
+      "ru": "Кровля виллы над водой из искусственной соломенной кровли каджан — УФ-стойкие синтетические панели для резортов в стиле Мальдив",
+      "es": "Techo de villa sobre el agua con paja kajan (cadjan) artificial — paneles sintéticos estables a UV para resorts estilo Maldivas",
+      "it": "Tetto di villa sull'acqua con paglia kajan (cadjan) sintetica — pannelli sintetici stabili ai raggi UV per resort stile Maldive",
+      "id": "Atap Jerami Kajan Artifisial untuk Vila Overwater",
+      "ja": "水上ヴィラ用 人工カジャン茅葺き屋根",
+      "fr": "Toit en chaume kajan artificiel pour villa sur pilotis",
+      "de": "Künstliches Kajan-Reetdach für Wasservillen"
     }
   },
   {
@@ -1101,11 +2278,21 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Palm thatch roof covering made of UV-grade synthetic palm panels, supplied factory-direct for wholesale resort projects",
+      "ru": "Соломенная кровля из пальмы из УФ-стойких синтетических панелей — прямые заводские поставки для оптовых проектов",
+      "es": "Cubierta de techo de paja de palmera con paneles sintéticos de grado UV, suministrada directo de fábrica para proyectos mayoristas",
+      "it": "Copertura in paglia di palma con pannelli sintetici di grado UV, fornita direttamente dalla fabbrica per progetti all'ingrosso",
+      "id": "Produsen Penutup Atap Jerami Palem",
+      "ja": "パーム茅葺き屋根材メーカー",
+      "fr": "Fabricant de couverture de toit en chaume de palmier",
+      "de": "Hersteller von Palmreeth-Dachdeckungen"
     }
   },
   {
     "id": "p-004",
-    "slug": "plastic-thatch-roof-tiles-for-private-home-gazebo-constructi",
+    "slug": "plastic-thatch-roof-tiles-gazebo-construction-png",
     "sku": "PG-TCH-004",
     "name": {
       "en": "Plastic Thatch Roof Tiles for Private Home Gazebo Construction Papua New Guinea",
@@ -1469,6 +2656,17 @@
           }
         }
       ]
+    },
+    "imageBackdrop": "white",
+    "imageAlt": {
+      "en": "Plastic thatch roof tiles on a private-home gazebo — UV-grade synthetic thatch panels for garden gazebos and island homes",
+      "ru": "Пластиковые соломенные черепицы на беседке частного дома — УФ-стойкие синтетические панели для садовых беседок и островных домов",
+      "es": "Tejas de paja plástica en un gazebo de casa particular — paneles sintéticos de grado UV para gazebos de jardín y viviendas isleñas",
+      "it": "Tegole in paglia plastica su un gazebo di abitazione privata — pannelli sintetici di grado UV per gazebo da giardino e case isolane",
+      "id": "Panel Atap Jerami Plastik untuk Gazebo Rumah Pribadi di Papua Nugini",
+      "ja": "個人住宅ガゼボ用プラスチック茅葺き屋根パネル（パプアニューギニア向け）",
+      "fr": "Tuiles de toit en chaume plastique pour gazébos de maisons privées en Papouasie-Nouvelle-Guinée",
+      "de": "Kunststoff-Reetdachziegel für private Gartenpavillons in Papua-Neuguinea"
     }
   },
   {
@@ -1837,6 +3035,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Imitation nipa thatch roof panels on a tropical resort building — customizable synthetic nipa panels for eco-lodges",
+      "ru": "Панели имитации соломенной кровли нипа на здании тропического резорта — настраиваемые синтетические панели для эко-лоджей",
+      "es": "Paneles de imitación de paja nipa en un edificio de resort tropical — paneles sintéticos personalizables para eco-lodges",
+      "it": "Pannelli di imitazione in paglia nipa su un edificio di resort tropicale — pannelli sintetici personalizzabili per eco-lodge",
+      "id": "Panel Atap Jerami Nipa Imitasi yang Dapat Disesuaikan",
+      "ja": "カスタマイズ可能な模造ニパ茅葺き屋根パネル",
+      "fr": "Panneaux de toiture en chaume nipa imitation personnalisables",
+      "de": "Anpassbare Imitat-Nipa-Reetdachpaneele"
     }
   },
   {
@@ -2205,11 +3413,21 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Artificial palm leaf thatch roof with a natural frond look — synthetic palm-leaf panels for villas and resorts",
+      "ru": "Искусственная соломенная кровля из пальмовых листьев с естественным видом — синтетические панели для вилл и резортов",
+      "es": "Cubierta de paja de hojas de palmera artificiales con aspecto natural de fronda — paneles sintéticos para villas y resorts",
+      "it": "Copertura in paglia di foglie di palma artificiali dall'aspetto naturale — pannelli sintetici per ville e resort",
+      "id": "Panel Jerami Daun Palem Artifisial",
+      "ja": "人工パームリーフ茅葺きパネル",
+      "fr": "Panneaux de chaume en feuille de palmier artificielle",
+      "de": "Künstliche Palmblatt-Reetpaneele"
     }
   },
   {
     "id": "p-007",
-    "slug": "plastic-coconut-thatch-roof-products-be-customized-for-your-",
+    "slug": "custom-plastic-coconut-thatch-roof-resort-seaview-villa",
     "sku": "PG-TCH-007",
     "name": {
       "en": "Plastic Coconut Thatch Roof Products Be Customized for Your Resort Seaview Villa",
@@ -2573,11 +3791,21 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Custom plastic coconut thatch roof on a resort seaview villa — synthetic coconut thatch panels for coastal villas",
+      "ru": "Пластиковая соломенная кровля из кокоса на приморской вилле резорта — синтетические панели из кокосовой соломы для вилл у моря",
+      "es": "Cubierta sintética de paja de coco a medida en una villa con vista al mar — paneles sintéticos de coco para villas costeras",
+      "it": "Copertura su misura in paglia di cocco su una villa vista mare — pannelli sintetici di cocco per ville costiere",
+      "id": "Produk Atap Jerami Kelapa Plastik yang Dapat Dikustomisasi untuk Vila Pemandangan Laut Resor",
+      "ja": "リゾートのオーシャンビュー別荘向けカスタマイズ可能なプラスチックココナッツ茅葺き屋根製品",
+      "fr": "Produits de toiture en chaume de coco plastique personnalisables pour villas avec vue mer de resort",
+      "de": "Anpassbare Kunststoff-Kokosreeth-Dachprodukte für Resort-Villen mit Meerblick"
     }
   },
   {
     "id": "p-008",
-    "slug": "resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t",
+    "slug": "resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
     "sku": "PG-TCH-008",
     "name": {
       "en": "Resort Hotel Villa Tiki Hut Fire Retardant Artificial Palm Thatch Roofing Panels",
@@ -2590,7 +3818,7 @@
       "de": "Feuerhemmende künstliche Palmreeth-Dachpaneele für Resorthotels, Villen und Tiki-Hütten"
     },
     "shortDescription": {
-      "en": "Fire-retardant artificial palm thatch roofing panels for resort hotels, villas and tiki huts. Class B1 flame retardant, UV-grade PE/nylon, 500x500mm, OEM",
+      "en": "Fire-retardant artificial palm thatch tiki hut roof panels for resort hotels, villas and tiki bars. Class B1 flame retardant, UV-grade PE/nylon, 500x500mm, OEM",
       "ru": "Огнезащитная соломенная кровля для тики-хат, отелей и вилл. Класс B1, УФ-стойкий PE/нейлон, панели 500x500 мм, размеры OEM, цена с завода.",
       "es": "Cubierta de paja ignífuga para tiki hut, hoteles y villas. Clase B1, PE/nylon resistente a UV, paneles 500x500 mm, tallas OEM, precio mayorista.",
       "it": "Pannelli ignifughi in paglia di palma artificiale per resort, hotel, ville e capanne tiki. Classe B1, PE/nylon grado UV.",
@@ -2610,7 +3838,7 @@
       "de": "PalmGrass Pro fertigt diese feuerhemmenden künstlichen Palmreeth-Dachpaneele für Resorthotels, Villen und Tiki-Hütten, die ein zertifiziertes Dach benötigen. Die Klasse B1 (DIN 4102) ist im Material integriert, nicht nachträglich aufgesprüht. UV-stabilisierte PE/Nylon-Mischung, OEM-Größen, exportfertige Verpackung mit CBM-Daten."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,resort hotel villa tiki hut fire retardant artificial palm t,B2B wholesale,fire retardant",
+      "en": "tiki hut roof,tiki hut roof panels,tiki bar roof,synthetic thatch,resort hotel tiki hut fire retardant palm thatch panels,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t",
       "es": "techo sintético,mayorista,resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t",
       "it": "paglia sintetica, capanna tiki ignifuga, all'ingrosso B2B, ignifuga",
@@ -2713,7 +3941,7 @@
       "de": "Feuerhemmendes Tiki-Hut-Reetdach | PalmGrass Pro"
     },
     "answer_lead": {
-      "en": "PalmGrass Pro's fire-retardant artificial palm thatch panels carry a B1 (DIN 4102) rating built into the material, for resort hotels and tiki huts that need a certified roof.",
+      "en": "PalmGrass Pro tiki hut roof panels (PG-TCH-008) are fire-retardant artificial palm thatch tiles, 500 × 500 mm, made from UV-grade PE/nylon. Each panel carries an optional Class B1 flame-retardant treatment with a DIN 4102-1 Class B1 test report available, and an 8–15+ year outdoor service life — a low-maintenance alternative to natural palm thatch that needs re-thatching every 2–4 years.",
       "ru": "Огнезащитные панели PalmGrass Pro из пальмовой соломы имеют рейтинг B1 (DIN 4102) внутри материала — для отелей и тики-хижин с сертифицированной кровлей.",
       "es": "Los paneles de paja de palma ignífugos de PalmGrass Pro llevan B1 (DIN 4102) integrado, para hoteles y chozas tiki que necesitan techo certificado.",
       "it": "I pannelli in paglia di palma ignifughi di PalmGrass Pro hanno B1 (DIN 4102) integrato, per hotel e tiki hut che richiedono un tetto certificato.",
@@ -2941,6 +4169,53 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Fire-retardant artificial palm thatch roof on a resort tiki hut — Class B1 synthetic palm panels for hotels and villas",
+      "ru": "Огнезащитная искусственная кровля из пальмы на тики-хат резорта — синтетические панели класса B1 для отелей и вилл",
+      "es": "Cubierta de paja de palma artificial ignífuga en un tiki hut de resort — paneles sintéticos clase B1 para hoteles y villas",
+      "it": "Copertura ignifuga in paglia di palma artificiale su una capanna tiki — pannelli sintetici classe B1 per hotel e ville",
+      "id": "Panel Atap Jerami Palem Artifisial Tahan Api untuk Hotel Resor, Vila dan Tiki Hut",
+      "ja": "リゾート・ホテル・別荘・ティキハット向け難燃性人工パーム茅葺き屋根パネル",
+      "fr": "Panneaux de toiture en chaume de palmier artificiel ignifuge pour hôtels de resort, villas et tiki huts",
+      "de": "Feuerhemmende künstliche Palmreeth-Dachpaneele für Resorthotels, Villen und Tiki-Hütten"
+    },
+    "seo": {
+      "en": {
+        "title": "Tiki Hut Roof Panels — Fire Retardant Artificial Palm Thatch",
+        "h1": "Tiki Hut Roof — Fire Retardant Artificial Palm Thatch Panels for Resorts and Hotels",
+        "metaDescription": "Tiki hut roof panels in fire-retardant artificial palm thatch for resort hotels, villas and tiki bars. Class B1 flame retardant, UV-grade PE/nylon, 500×500 mm, OEM.",
+        "blocks": [
+          {
+            "heading": "Tiki Hut Roof Materials: Artificial Palm Thatch vs. Natural Thatch",
+            "paragraphs": [
+              "A tiki hut roof is traditionally covered with natural palm thatch, which looks authentic but typically needs replacing every 2–4 years. This tiki hut roof uses UV-grade PE/nylon palm thatch panels that hold their color and structure for 8–15+ years outdoors, so a resort replaces a natural thatch roof several times over the life of one synthetic installation.",
+              "Each panel is a 500 × 500 mm module with a uniform palm-leaf profile. That makes panel counts and freight volumes predictable for resort developers, hospitality contractors and wholesale importers — especially on multi-hut projects such as beach bars, poolside palapas and overwater villa roofs."
+            ]
+          },
+          {
+            "heading": "What Class B1 Fire Rating Means for a Tiki Bar or Resort Roof",
+            "paragraphs": [
+              "Fire safety is the main reason hotels, tiki bars and public venues move away from natural thatch. This tiki hut roof can be supplied with Class B1 flame-retardant treatment, with a DIN 4102-1 Class B1 test report available; Class A options with additional fire-retardant coating are available for hotel and public venue projects.",
+              "For a tiki bar or resort building, the fire rating is the first thing a project safety review asks about: it documents how the roof material reacts to fire. Request the Class B1 DIN 4102-1 test report with your quotation and confirm it against the fire requirements for your project type before ordering."
+            ]
+          },
+          {
+            "heading": "Tiki Hut Roof Panel Size, Roof Pitch and Fixing",
+            "paragraphs": [
+              "Panels measure 500 × 500 mm (custom OEM sizes available) and are packed 10 per carton. Each carton measures 52 × 42 × 38 cm, weighs 12 kg and occupies 0.083 m³ — enter your panel quantity in the CBM calculator above to estimate container volume.",
+              "For a durable tiki hut roof, set the roof pitch at 25°–45° and install battens at 30 cm centers perpendicular to the rafters. Fix the panels with stainless steel screws at 25–30 cm intervals on purlins, overlap rows by 10–15 cm, and seal ridge caps with UV-resistant adhesive. When installed to this guide, the system is rated for sustained winds up to 120 km/h; coastal projects should add the reinforced fixing kit with extra anchor points. Full PDF installation drawings are supplied with each order."
+            ]
+          },
+          {
+            "heading": "Tiki Hut Roof Cost, MOQ and OEM Options",
+            "paragraphs": [
+              "Tiki hut roof panels are priced from $14 to $23 per panel, factory-direct from PalmGrass Pro. Standard MOQ is 200 m² (approx. 800–1,000 tiles depending on profile); mixed-color orders from 100 m² may be accepted for first-time partners, and sample boxes are available before a bulk commitment.",
+              "OEM panel sizes, colors and profiles are available for resort developers, hotel contractors and wholesale thatch importers. Send your roof drawings or panel quantity for a quotation within 24 hours."
+            ]
+          }
+        ]
+      }
     }
   },
   {
@@ -3309,6 +4584,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Artificial nipa hut thatch roof in a zoo park — synthetic nipa thatch panels for zoo and theme-park buildings",
+      "ru": "Искусственная соломенная кровля нипа на хижине в зоопарке — синтетические панели нипа для зоопарков и тематических парков",
+      "es": "Cubierta de paja nipa artificial en una choza de zoológico — paneles sintéticos nipa para zoológicos y parques temáticos",
+      "it": "Copertura in paglia nipa artificiale su una capanna in parco zoologico — pannelli sintetici nipa per zoo e parchi a tema",
+      "id": "Produsen Atap Jerami Pondok Nipa Artifisial untuk Kebun Binatang",
+      "ja": "動物園・公園向け人工ニパハット茅葺き屋根メーカー",
+      "fr": "Fabricant de toiture en chaume pour huttes nipa artificielles de parcs zoologiques",
+      "de": "Hersteller von künstlichen Nipa-Hütten-Reetdächern für Zoos und Parks"
     }
   },
   {
@@ -3677,6 +4962,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Fireproof synthetic safari thatch roof covering on a shed — Class B1 reed-look thatch panels for sheds and safari lodges",
+      "ru": "Огнестойкое синтетическое покрытие соломенной кровли сафари на навесе — панели класса B1 с видом камыша для навесов и сафари-лоджей",
+      "es": "Cubierta sintética de paja safari resistente al fuego en un cobertizo — paneles ignífugos clase B1 con aspecto de junco para cobertizos y lodges",
+      "it": "Copertura sintetica in paglia safari ignifuga su un capanno — pannelli ignifughi classe B1 effetto canna per capanni e lodge safari",
+      "id": "Penutup Atap Jerami Safari Sintetis Tahan Api untuk Gudang",
+      "ja": "小屋用防火合成サファリ茅葺き屋根材",
+      "fr": "Couverture de toit de chaume safari synthétique ignifuge pour abris",
+      "de": "Feuerfeste synthetische Safari-Reetdachdeckung für Schuppen"
     }
   },
   {
@@ -4045,6 +5340,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Modern-looking garden gazebo thatch roofing — contemporary synthetic thatch panels for residential garden gazebos",
+      "ru": "Соломенная кровля садовой беседки в современном стиле — синтетические панели для беседок в частных садах",
+      "es": "Cubierta de paja moderna para gazebo de jardín — paneles sintéticos contemporáneos para gazebos residenciales",
+      "it": "Copertura in paglia per gazebo da giardino dal look moderno — pannelli sintetici contemporanei per gazebo residenziali",
+      "id": "Atap Jerami Gazebo Taman Bergaya Modern",
+      "ja": "モダンな庭園ガゼボ茅葺き屋根",
+      "fr": "Toiture en chaume pour gazébo de jardin au look moderne",
+      "de": "Modernes Reetdach für Gartenpavillons"
     }
   },
   {
@@ -4413,6 +5718,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Long-lifespan synthetic patio thatch roof — weather-resistant artificial thatch panels for outdoor patios",
+      "ru": "Долговечная синтетическая соломенная кровля для патио — погодостойкие искусственные панели для открытых патио",
+      "es": "Cubierta de paja sintética de larga vida para patio — paneles artificiales resistentes al clima para patios exteriores",
+      "it": "Copertura in paglia sintetica a lunga durata per patio — pannelli artificiali resistenti agli agenti atmosferici per patii esterni",
+      "id": "Desain Atap Jerami Teras Sintetis Berumur Panjang",
+      "ja": "長寿命の合成テラス茅葺き屋根デザイン",
+      "fr": "Modèles de toiture en chaume synthétique longue durée pour terrasses",
+      "de": "Langlebige synthetische Terrassen-Reetdach-Designs"
     }
   },
   {
@@ -4791,6 +6106,17 @@
           }
         }
       ]
+    },
+    "imageBackdrop": "white",
+    "imageAlt": {
+      "en": "Tropical Palm Thatch Roof Tile Overlay for Tiki Bars and Resorts — 100Tiki PalmGrass Pro",
+      "ru": "Тропическая пальмовая соломенная плитка для кровли тики-баров и резортов — 100Tiki PalmGrass Pro",
+      "es": "Teja sintética de palma tropical para bares tiki y resorts — 100Tiki PalmGrass Pro",
+      "it": "Copertura in paglia di palma tropicale per tiki bar e resort — 100Tiki PalmGrass Pro",
+      "id": "Overlay Ubin Atap Jerami Palem Tropis untuk Bar Tiki dan Resor — 100Tiki PalmGrass Pro",
+      "ja": "ティキバー・リゾート向け熱帯パーム茅葺き屋根タイル オーバーレイ — 100Tiki PalmGrass Pro",
+      "fr": "Recouvrement de tuiles en chaume de palmier tropical pour bars tiki et resorts — 100Tiki PalmGrass Pro",
+      "de": "Tropische Palmreeth-Dachziegel-Überdeckung für Tiki-Bars und Resorts — 100Tiki PalmGrass Pro"
     }
   },
   {
@@ -5172,6 +6498,17 @@
           }
         }
       ]
+    },
+    "imageBackdrop": "white",
+    "imageAlt": {
+      "en": "Synthetic Thatch Strip Panel for Hut and Pavilion Roofs — 100Tiki PalmGrass Pro",
+      "ru": "Панель из искусственной соломы для кровли хижин и павильонов — 100Tiki PalmGrass Pro",
+      "es": "Panel de paja sintética para cubiertas de cabañas y pabellones — 100Tiki PalmGrass Pro",
+      "it": "Pannello in paglia sintetica per tetti di capanne e padiglioni — 100Tiki PalmGrass Pro",
+      "id": "Panel Strip Jerami Sintetis untuk Atap Pondok dan Paviliun — 100Tiki PalmGrass Pro",
+      "ja": "小屋とパビリオンの屋根向け合成茅葺きストリップパネル — 100Tiki PalmGrass Pro",
+      "fr": "Panneaux à bandes de chaume synthétique pour toits de huttes et pavillons — 100Tiki PalmGrass Pro",
+      "de": "Synthetische Reetstreifenpaneele für Hütten- und Pavillondächer — 100Tiki PalmGrass Pro"
     }
   },
   {
@@ -5546,6 +6883,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Woven Thatch Mat Roll for Ceiling and Canopy Finishes — 100Tiki PalmGrass Pro",
+      "ru": "Плетёный рулон соломы для потолков и навесов — 100Tiki PalmGrass Pro",
+      "es": "Rollo de paja tejida para techos y marquesinas — 100Tiki PalmGrass Pro",
+      "it": "Rotolo di paglia tessuta per soffitti e pensiline — 100Tiki PalmGrass Pro",
+      "id": "Rol Tikar Jerami Anyaman untuk Finishing Plafon dan Kanopi — 100Tiki PalmGrass Pro",
+      "ja": "天井とキャノピー仕上げ用の織り茅葺きマットロール — 100Tiki PalmGrass Pro",
+      "fr": "Rouleau de natte de chaume tissée pour finitions de plafonds et canopées — 100Tiki PalmGrass Pro",
+      "de": "Gewebte Reetmattenrolle für Decken- und Canopy-Ausführungen — 100Tiki PalmGrass Pro"
     }
   },
   {
@@ -5919,6 +7266,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Reed Thatch for Makuti and Alang-Alang Roof Finishes — 100Tiki PalmGrass Pro",
+      "ru": "Солома для кровли макути и аланг-аланг — 100Tiki PalmGrass Pro",
+      "es": "Paja de caña para cubiertas makuti y alang-alang — 100Tiki PalmGrass Pro",
+      "it": "Paglia di canna per coperture makuti e alang-alang — 100Tiki PalmGrass Pro",
+      "id": "Jerami Reed untuk Finishing Atap Makuti dan Alang-Alang — 100Tiki PalmGrass Pro",
+      "ja": "マクティ・アランアラン屋根仕上げ用リード茅葺き — 100Tiki PalmGrass Pro",
+      "fr": "Chaume de roseau pour finitions de toits makuti et alang-alang — 100Tiki PalmGrass Pro",
+      "de": "Schilfreet für Makuti- und Alang-Alang-Dachausführungen — 100Tiki PalmGrass Pro"
     }
   },
   {
@@ -6296,6 +7653,16 @@
           }
         }
       ]
+    },
+    "imageAlt": {
+      "en": "Cadjan Thatch Roofing for Indonesian-Style Pavilions — 100Tiki PalmGrass Pro",
+      "ru": "Кровля каджан для павильонов в индонезийском стиле — 100Tiki PalmGrass Pro",
+      "es": "Cubierta de cadjan para pabellones de estilo indonesio — 100Tiki PalmGrass Pro",
+      "it": "Copertura in cadjan per padiglioni in stile indonesiano — 100Tiki PalmGrass Pro",
+      "id": "Atap Jerami Cadjan untuk Paviliun Bergaya Indonesia — 100Tiki PalmGrass Pro",
+      "ja": "インドネシア様式パビリオン向けカジャン茅葺き屋根 — 100Tiki PalmGrass Pro",
+      "fr": "Toiture en chaume cadjan pour pavillons de style indonésien — 100Tiki PalmGrass Pro",
+      "de": "Cadjan-Reetdach für indonesische Pavillons — 100Tiki PalmGrass Pro"
     }
   },
   {
@@ -6671,6 +8038,17 @@
           }
         }
       ]
+    },
+    "imageBackdrop": "white",
+    "imageAlt": {
+      "en": "Coconut Makuti Thatch Overlap Tile for Tropical Structures — 100Tiki PalmGrass Pro",
+      "ru": "Плитка кровли макути из кокосового волокна для тропических построек — 100Tiki PalmGrass Pro",
+      "es": "Baldosa de paja makuti de coco para estructuras tropicales — 100Tiki PalmGrass Pro",
+      "it": "Tessera in paglia makuti di cocco per strutture tropicali — 100Tiki PalmGrass Pro",
+      "id": "Ubin Overlap Jerami Makuti Kelapa untuk Bangunan Tropis — 100Tiki PalmGrass Pro",
+      "ja": "熱帯構造物向けココナッツマクティ茅葺き重ね式タイル — 100Tiki PalmGrass Pro",
+      "fr": "Tuile à recouvrement en chaume makuti de coco pour structures tropicales — 100Tiki PalmGrass Pro",
+      "de": "Kokos-Makuti-Reetüberdeckungsziegel für tropische Bauten — 100Tiki PalmGrass Pro"
     }
   }
 ]

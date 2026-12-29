@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Hersteller von synthetischen Reetdächern",
-    "description": "Hersteller von synthetischen Reetdächern ab Werk — Palmen-, Nipa-, Cadjan-, Reet- und Strohpaneele für Resorts, Hotels und Villen. Großhandel und OEM.",
+    "title": "100Tiki | Sturm- & Klasse-A HDPE-Reetdach Hersteller",
+    "description": "Hersteller für synthetische Reetdächer ab Werk: Sturm-HDPE Klasse A (140 mph), Palm-, Nipa- & Cadjan-Systeme für Resorts & Hotels.",
     "keywords": "synthetisches Reet, künstliches Palmenhaar, Nipa-Dach, Cadjan-Dach, B2B-Großhandel, feuerhemmendes Reet, Resort-Dach"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Reet-Produktlinien",
-    "categoriesSubtitle": "Sechs Regionalprofile für Resorts, Palapas, Tiki-Hütten und Ecolodges",
+    "categoriesSubtitle": "Sieben technische & regionale Profile – inkl. Sturm-HDPE Klasse A (140 mph)",
     "viewCategory": "Linie ansehen",
     "statsTitle": "Warum PalmGrass Pro",
     "featuredTitle": "Ausgewählte Reetpaneele",
@@ -34,12 +34,12 @@
     "aboutText": "Guangzhou-basierter Hersteller, spezialisiert auf synthetische Reetdächer für Hotels, Resorts, Freizeitparks und Ökotourismus. Wir liefern feuerhemmende Palmen-, Nipa-, Cadjan-, Reet- und Strohprofile an Bauunternehmen in über 50 Ländern — mit OEM-Maßen, technischem Support und Angebot innerhalb von 24 Stunden.",
     "learnMore": "Mehr erfahren",
     "viewAllProducts": "Alle Produkte ansehen",
-    "aboutLink": "About Link"
+    "aboutLink": "Unser Werk entdecken"
   },
   "products": {
-    "title": "Synthetische Reetpaneele & Dächer | PalmGrass Pro",
-    "h1": "Synthetische Reetpaneele & Dächer",
-    "description": "Synthetische Reetpaneele ab Werk — Palme, Nipa, Cadjan, Reet, Stroh und Makuti. Feuerschutzoptionen, OEM-Maße, Großhandelspreise.",
+    "title": "Synthetische Reetdächer & Klasse-A HDPE | 100Tiki",
+    "h1": "Synthetische Reetpaneele & Küsten-HDPE-Dachsysteme Klasse A",
+    "description": "Synthetische Reetdächer direkt ab Werk: 140-mph-HDPE Klasse A, Palm-, Nipa-, Cadjan-, Schilf- & Makuti-Profile. OEM & FOB-Preise.",
     "filterCategory": "Kategorie",
     "filterBrand": "Marke",
     "filterPrice": "Preisspanne",
@@ -67,18 +67,18 @@
     "noSpecs": "Keine Spezifikationen hinterlegt.",
     "heading": "Synthetische Reetpaneele & Dächer",
     "listHeading": "Sortiment synthetischer Reetpaneele",
-    "buyerGuides": "Einkaufsführer",
+    "buyerGuides": "Technische Einkaufsleitfäden",
     "specCartonSize": "Kartongröße",
     "specCartonWeight": "Kartonggewicht",
     "specPanelsPerCarton": "Paneele pro Karton",
     "specCartonVolume": "Kartonvolumen",
     "specPriceBand": "Preisspanne",
-    "priceUnit": "pro m²",
+    "priceUnit": "pro Paneel",
     "breadcrumbHome": "Start",
     "breadcrumbProducts": "Produkte",
-    "faqWhereUsed": "Wo wird dieses Produkt eingesetzt?",
-    "faqLifespan": "Wie lange hält es?",
-    "faqFireRating": "Welche Brandschutzklasse gilt?",
+    "faqWhereUsed": "Wo lässt sich {name} einsetzen?",
+    "faqLifespan": "Wie lange hält {name} im Außenbereich?",
+    "faqFireRating": "Welche Brandschutzklasse erfüllt {name}?",
     "faqMoq": "Wie hoch ist die Mindestbestellmenge?",
     "faqInstall": "Wie wird es montiert?",
     "faqSample": "Kann ich ein Muster bestellen?",
@@ -92,17 +92,51 @@
     "certTitle": "Zertifizierungen",
     "compareTitle": "Synthetisches vs natürliches Reet",
     "useCasesTitle": "Typische Anwendungen",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Einleitung",
-    "comparisonTitle": "Comparison Titel",
-    "containerTitle": "Container Titel",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Titel",
-    "environmentsLead": "Für Küsten-, Hoch-UV- und Feuchtklima-Umgebungen.",
-    "faqMaintenance": "Wie viel Wartung ist nötig?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
+    "browseCategory": "Alle {category} ansehen",
+    "comparisonLead": "Technischer Vergleich zwischen {ours} und {alternative}:",
+    "comparisonTitle": "Synthetisches vs. natürliches Reet",
+    "containerTitle": "Verpackung & Containerbeladung (CBM)",
+    "coreParameters": "Technische Kernparameter",
+    "descriptionTitle": "Produktdetails & Montage",
+    "environmentsLead": "Empfohlene Einsatzbereiche im Resort- und Küstenbau für {name}:",
+    "faqMaintenance": "Welchen Wartungsaufwand erfordert {name}?",
+    "guide": {
+      "title": "Ausschreibungskriterien für gewerbliche Synthetikreetdächer",
+      "body": "Architekten und Bauunternehmen prüfen synthetisches Reet anhand von Brandschutz, Windsogsicherheit, UV-Beständigkeit und Containerlogistik.",
+      "items": [
+        {
+          "term": "Brandschutz (Klasse A & B1)",
+          "detail": "Wählen Sie integrales Virgin-HDPE nach ASTM E84 Klasse A / UL 94 V-0 oder DIN 4102-1 Klasse B1 für behördliche Hotelabnahmen."
+        },
+        {
+          "term": "Windsogsicherung bis 140 mph",
+          "detail": "In Küsten- und Sturmzonen sichern durchgehende 316L-Edelstahl-Klemmleisten und verriegelte First-/Traufmodule das Dach zuverlässig."
+        },
+        {
+          "term": "Salzsprühnebel- & UV-Schutz",
+          "detail": "HALS-UV-stabilisiertes Virgin-HDPE widersteht ASTM B117 Salzsprühnebel und 3.000 Std. ASTM G154 Bewitterung (ΔE < 3)."
+        },
+        {
+          "term": "Exportverpackung & Container",
+          "detail": "Palettierte Kartons ab FOB Guangzhou; ein 20-Fuß-Container fasst je nach Profil ca. 1.500–2.000 m² Dachfläche."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Regionale Profile für Ihre Resort-Architektur",
+      "body": "Fordern Sie vor der Serienfertigung farblich abgestimmte Musterboxen für Ihre Bauherrenfreigabe an.",
+      "items": [
+        {
+          "term": "Sturm-HDPE-Systeme Klasse A",
+          "detail": "Speziell für Strandresorts, Tiki-Bars und Wasservillen mit hohen Anforderungen an Brandschutz und Windlast."
+        },
+        {
+          "term": "Palm-, Nipa- & Cadjan-Profile",
+          "detail": "Authentische Tropenoptik für Freizeitparks, Pool-Cabanas und Öko-Lodges bei 15–20+ Jahren Lebensdauer."
+        }
+      ]
+    },
+    "relatedInCategory": "Weitere Systeme aus {category}",
     "whereUsed": "Einsatzbereiche"
   },
   "cbm": {
@@ -136,23 +170,75 @@
     "dragHint": "Regler ziehen zum Vergleichen"
   },
   "projects": {
-    "title": "Synthetische Reetdach-Projekte | PalmGrass Pro",
-    "description": "Synthetische Reetdach-Installationen weltweit — Resorts, Hotels, Wasservillen und Freizeitparks. Echte Fallstudien zu Reetdächern.",
+    "title": "Internationale Resort-Reetdach-Projekte | 100Tiki",
+    "description": "Realisierte Synthetikreet-Projekte für Wasservillen, Strandbars, Tauchclubs und Resorts in über 50 Ländern.",
     "region": "Region",
     "heading": "Synthetische Reetdach-Projekte",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Projektabwicklung in anspruchsvollen Küstenklimaten",
+      "body": "Jede Lieferung umfasst Chargenrückverfolgbarkeit, Montagezeichnungen und Container-Staupläne.",
+      "items": [
+        {
+          "term": "Wasservillen & Lagunenresorts",
+          "detail": "Leichte Virgin-HDPE-Paneele schonen marine Holzunterkonstruktionen und korrodieren nicht in salzhaltiger Luft."
+        },
+        {
+          "term": "Strandgastronomie & Beach-Clubs",
+          "detail": "Integrierter Flammschutz unterstützt reibungslose Sicherheits- und Versicherungsabnahmen."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Muster & Projektunterlagen anfordern",
+      "body": "Senden Sie uns Dachneigung, Windzone und Wunschfarbton – Sie erhalten innerhalb von 24 Stunden ein Angebot.",
+      "items": [
+        {
+          "term": "Musterversand per Kurier",
+          "detail": "Farb- und Profilproben weltweit zur Bemusterung durch Architekten und Betreiber."
+        },
+        {
+          "term": "Ausschreibungspaket",
+          "detail": "Datenblätter, CBM-Kalkulation, Befestigungsabstände und Chargenprüfberichte auf Anfrage."
+        }
+      ]
+    },
+    "h1": "Weltweite Synthetikreet-Referenzprojekte"
   },
   "blog": {
-    "title": "Kunstreet-Blog | PalmGrass Pro",
-    "description": "Kunstreet-Blog — Brancheneinblicke, Einkaufsführer, UV-Beständigkeit und Tipps zur Großhandelsbestellung von PalmGrass Pro.",
+    "title": "Fachblog für Synthetikreet-Dächer | 100Tiki",
+    "description": "Praxiswissen zu sturmgeprüftem Klasse-A-HDPE-Reet, ASTM-G154-UV-Prüfung, Brandschutz und Container-Import.",
     "readMore": "Weiterlesen",
     "backToList": "Zurück zum Blog",
     "heading": "Kunstreet-Blog & News",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Fachwissen für Projektentwickler",
+      "body": "Unsere Ingenieure teilen praxiserprobte Empfehlungen aus internationalen Hotel- und Resortprojekten.",
+      "items": [
+        {
+          "term": "Materialkunde & UV-Prüfung",
+          "detail": "Warum Virgin-HDPE mit HALS-Stabilisatoren Recyclingkunststoffe und Naturreet dauerhaft übertrifft."
+        },
+        {
+          "term": "Fracht- & Terminplanung",
+          "detail": "Kartonzahlen, Container-Auslastung und Produktionszeiten sicher vor Baustart kalkulieren."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Individuelle Projektberatung gewünscht?",
+      "body": "Kontaktieren Sie uns unter sales@100tiki.com oder per WhatsApp +1 (786) 408-2951 für Ihre Mengenermittlung.",
+      "items": [
+        {
+          "term": "Mengenermittlung nach Plan",
+          "detail": "Senden Sie uns Ihre Dachpläne als PDF/CAD für eine präzise Stückliste innerhalb von 24 Stunden."
+        },
+        {
+          "term": "OEM-Farbabstimmung",
+          "detail": "Individuelle Farbmischungen für Neubauten oder die Erweiterung bestehender Resorts."
+        }
+      ]
+    },
+    "h1": "Fachbeiträge & Leitfäden zu synthetischem Reet"
   },
   "about": {
     "title": "Über den Synthetik-Reet Hersteller | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "Über den Hersteller von synthetischem Reet"
   },
   "contact": {
-    "title": "Kontakt Reetdach-Hersteller | PalmGrass Pro",
-    "description": "Kontaktieren Sie den Reetdach-Hersteller PalmGrass Pro für Großhandelsanfragen zu Synthetik-Reet, Sonderanfertigungen und Angebote ab Werk. Antwort in 24 Stunden.",
+    "title": "Kontakt zum Synthetikreet-Hersteller | 100Tiki",
+    "description": "Kontaktieren Sie 100Tiki unter sales@100tiki.com oder WhatsApp +1 (786) 408-2951 für Klasse-A-HDPE-Angebote und Muster.",
     "formTitle": "Anfrage senden",
     "name": "Vollständiger Name",
     "email": "E-Mail-Adresse",
@@ -228,9 +314,35 @@
     "addressLabel": "Adresse",
     "chatWhatsApp": "Per WhatsApp chatten",
     "heading": "Kontakt Reetdach-Hersteller",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Welche Angaben Ihre Anfrage beschleunigen",
+      "body": "Mit vier Eckdaten erstellt unser Exportteam innerhalb von 24 Stunden ein verbindliches FOB-Richtangebot.",
+      "items": [
+        {
+          "term": "Dachfläche & Neigung",
+          "detail": "Geschätzte Dachfläche in m², Dachneigung sowie First- und Gratmeter für die Zubehörberechnung."
+        },
+        {
+          "term": "Brandschutz- & Windanforderungen",
+          "detail": "Geben Sie ASTM E84 Klasse A / UL 94 V-0, DIN 4102-1 B1 sowie die Küsten-Windzone an."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Direkte Exportkontakte",
+      "body": "Sprechen Sie direkt mit unserem Werksteam – ohne Zwischenhändleraufschläge.",
+      "items": [
+        {
+          "term": "Vertriebs-E-Mail",
+          "detail": "sales@100tiki.com – für Pläne, Leistungsverzeichnisse und Ausschreibungen."
+        },
+        {
+          "term": "WhatsApp Export-Desk",
+          "detail": "+1 (786) 408-2951 – für schnelle Musterabstimmung und Liefertermine."
+        }
+      ]
+    },
+    "h1": "Direktangebot für Synthetikreet-Projekte anfordern"
   },
   "footer": {
     "quickLinks": "Schnelllinks",
@@ -240,13 +352,19 @@
     "tagline": "Synthetische Reetdächer direkt ab Werk für Resorts, Hotels und Villen.",
     "readyTitle": "Bereit, Ihr Projekt zu starten?",
     "readyBody": "Senden Sie uns Dachfläche und Zeitplan — wir antworten innerhalb von 24 Stunden mit einem FOB-Angebot.",
-    "blurb": "Blurb",
+    "blurb": "Direkthersteller für sturmgeprüfte Klasse-A-HDPE- und regionale Synthetikreet-Dachsysteme für Resorts, Hotels und Bauunternehmen weltweit.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Mit uns auf WhatsApp chatten",
-    "defaultMessage": "Hallo, ich interessiere mich für Ihre künstlichen Palmengras-Produkte. Bitte senden Sie mir ein Angebot."
+    "tooltip": "Schnellanfrage per WhatsApp oder E-Mail",
+    "defaultMessage": "Guten Tag 100Tiki-Team, bitte senden Sie mir ein Angebot für synthetische Reetdach-Systeme.",
+    "quickTitle": "Schnellanfrage",
+    "quickSubtitle": "Direkter Export-Desk für Resorts & Bauunternehmen. FOB-Angebot in 24 Std.",
+    "emailDirect": "E-Mail an Export-Desk",
+    "openRfq": "Zum vollständigen RFQ-Formular",
+    "responseSla": "Antwort meist in 2–24 Std. · sales@100tiki.com",
+    "closeLabel": "Schnellanfrage schließen"
   },
   "validation": {
     "required": "Dieses Feld ist erforderlich",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Browser-Übersetzung erkannt",
-    "message": "Die Chrome-Übersetzung kann interaktive Seiten beschädigen. Für ein stabiles Erlebnis nutzen Sie bitte den EN / RU / ES / DE-Umschalter in der Navigation.",
+    "message": "Automatische Browser-Übersetzung kann Rechner beeinträchtigen. Bitte nutzen Sie den 8-Sprachen-Umschalter oben rechts.",
     "dismiss": "Schließen"
   }
 }

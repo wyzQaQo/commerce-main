@@ -53,14 +53,14 @@ function enrichProduct(p: Partial<Product> & Pick<Product, 'id' | 'slug' | 'sku'
 
 function defaultInstallationGuide(): Product['installationGuide'] {
   return {
-    en: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
-    ru: `## Монтаж\n\n1. Уклон кровли 25°–45°\n2. Обрешётка с шагом 30 см.\n3. Крепление нержавеющими саморезами, нахлёст 12 см.\n4. Конёк с UV-клеем.\n\nPDF-чертежи после подтверждения заказа.`,
-    es: `## Instalación\n\n1. Pendiente 25°–45°\n2. Rastreles cada 30 cm.\n3. Fijar con tornillos inox, solape 12 cm.\n4. Cumbrera con adhesivo UV.\n\nPlanos PDF tras confirmar pedido.`,
-    it: `## Panoramica dell\'installazione\n\n1. Pendenza 25°–45°\n2. Rastreles ogni 30 cm.\n3. Fissare con viti inox.\n\nPDF su richiesta.`,
-    id: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
-    ja: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
-    fr: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
-    de: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
+    en: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with marine-grade stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive and stainless clips.\n\nFull PDF drawings available upon order confirmation.`,
+    ru: `## Обзор монтажа\n\n1. Обеспечьте уклон кровли 25°–45° для эффективного водоотвода.\n2. Установите обрешётку с шагом 30 см перпендикулярно стропилам.\n3. Крепите панели саморезами из нержавеющей стали с нахлёстом 12 см.\n4. Герметизируйте коньковые элементы UV-стойким клеем и клипсами.\n\nПолные PDF-чертежи предоставляются после подтверждения заказа.`,
+    es: `## Resumen de instalación\n\n1. Asegure una pendiente de cubierta de 25°–45° para un drenaje óptimo.\n2. Instale rastreles cada 30 cm perpendiculares a las vigas.\n3. Fije los paneles con tornillos de acero inoxidable con solape de 12 cm.\n4. Selle las cumbreras con adhesivo resistente a los rayos UV.\n\nPlanos técnicos en PDF disponibles al confirmar el pedido.`,
+    it: `## Panoramica dell'installazione\n\n1. Assicurare una pendenza del tetto di 25°–45° per un drenaggio ottimale.\n2. Installare listelli ogni 30 cm perpendicolarmente alle travi.\n3. Fissare i pannelli con viti in acciaio inox e sovrapposizione di 12 cm.\n4. Sigillare i colmi con adesivo resistente ai raggi UV.\n\nDisegni tecnici in PDF disponibili alla conferma d'ordine.`,
+    id: `## Ringkasan Pemasangan\n\n1. Pastikan kemiringan atap 25°–45° untuk drainase optimal.\n2. Pasang reng dengan jarak 30 cm tegak lurus terhadap kaso.\n3. Kencangkan panel dengan sekrup baja tahan karat dan tumpang tindih 12 cm.\n4. Rapatkan bubungan dengan perekat tahan UV dan klip baja tahan karat.\n\nGambar kerja PDF lengkap disediakan setelah konfirmasi pesanan.`,
+    ja: `## 施工概要\n\n1. 排水性を確保するため、屋根勾配は25°〜45°に設定します。\n2. 垂木に直交する形で30cm間隔に胴縁を設置します。\n3. ステンレス製ビスでパネルを固定し、上下12cm重ねて施工します。\n4. 棟カバーは耐UV接着剤とステンレスクリップで確実に固定します。\n\nご注文確定後、詳細なPDF施工図面をご提供いたします。`,
+    fr: `## Aperçu de la pose\n\n1. Prévoir une pente de toiture de 25° à 45° pour un drainage optimal.\n2. Poser des liteaux tous les 30 cm perpendiculairement aux chevrons.\n3. Fixer les panneaux avec des vis en acier inoxydable (recouvrement de 12 cm).\n4. Étanchéifier le faîtage avec une colle résistante aux UV.\n\nPlans PDF complets fournis dès la confirmation de commande.`,
+    de: `## Montageübersicht\n\n1. Sorgen Sie für eine Dachneigung von 25°–45° für optimalen Wasserablauf.\n2. Montieren Sie Dachlatten im Abstand von 30 cm quer zu den Sparren.\n3. Befestigen Sie die Paneele mit Edelstahlschrauben bei 12 cm Überlappung.\n4. Dichten Sie Firstelemente mit UV-beständigem Kleber und Edelstahlclips ab.\n\nVollständige PDF-Montagezeichnungen erhalten Sie mit der Auftragsbestätigung.`
   };
 }
 
@@ -69,71 +69,80 @@ function defaultCertifications(): Product['certifications'] {
     {
       id: 'cert-b1',
       title: {
-        en: 'Fire-Retardant Class B1',
-        ru: 'Огнестойкость B1',
-        es: 'Ignífugo Clase B1',
-        it: 'Ignifugo Classe B1',
-        id: 'Fire-Retardant Class B1',
-        ja: 'Fire-Retardant Class B1',
-        fr: 'Fire-Retardant Class B1',
-        de: 'Fire-Retardant Class B1',
+        en: 'Fire-Retardant Class B1 / Class A Options',
+        ru: 'Огнестойкость класса B1 / опция Class A',
+        es: 'Ignífugo Clase B1 / opción Clase A',
+        it: 'Ignifugo Classe B1 / opzione Classe A',
+        id: 'Tahan Api Kelas B1 / Opsi Kelas A',
+        ja: '難燃グレード B1 / クラスA仕様対応',
+        fr: 'Ignifugé Classe B1 / option Classe A',
+        de: 'Brandschutzklasse B1 / Option Klasse A'
       },
       description: {
-        en: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
-        ru: 'Протокол DIN 4102-1 B1. Для коммерческих курортов.',
-        es: 'Informe DIN 4102-1 B1. Para resorts comerciales.',
-        it: 'Rapporto di prova DIN 4102-1 Classe B1 disponibile. Adatto per resort commerciali.',
-        id: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
-        ja: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
-        fr: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
-        de: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
+        en: 'DIN 4102-1 Class B1 and ASTM E84 Class A / UL 94 V-0 batch test reports available for commercial resort approvals.',
+        ru: 'Протоколы испытаний DIN 4102-1 B1 и ASTM E84 Class A / UL 94 V-0 доступны для коммерческих курортных проектов.',
+        es: 'Informes de ensayo DIN 4102-1 B1 y ASTM E84 Clase A / UL 94 V-0 disponibles para proyectos hoteleros.',
+        it: 'Rapporti di prova DIN 4102-1 Classe B1 e ASTM E84 Classe A / UL 94 V-0 disponibili per resort commerciali.',
+        id: 'Laporan uji DIN 4102-1 Kelas B1 serta ASTM E84 Kelas A / UL 94 V-0 tersedia untuk proyek resor komersial.',
+        ja: '商業リゾート案件向けに DIN 4102-1 クラスB1 および ASTM E84 クラスA / UL 94 V-0 のバッチ試験報告書をご用意しています。',
+        fr: 'Rapports d’essai DIN 4102-1 Classe B1 et ASTM E84 Classe A / UL 94 V-0 disponibles pour les projets hôteliers.',
+        de: 'Prüfberichte nach DIN 4102-1 Klasse B1 sowie ASTM E84 Klasse A / UL 94 V-0 stehen für kommerzielle Resortprojekte bereit.'
       }
     },
     {
       id: 'cert-uv',
       title: {
-        en: 'UV Resistance Certificate',
-        ru: 'Сертификат UV-стойкости',
-        es: 'Certificado resistencia UV',
-        it: 'Certificato di Resistenza UV',
-        id: 'UV Resistance Certificate',
-        ja: 'UV Resistance Certificate',
-        fr: 'UV Resistance Certificate',
-        de: 'UV Resistance Certificate',
+        en: 'UV & Coastal Salt-Spray Testing',
+        ru: 'Испытания на УФ и солевой туман',
+        es: 'Ensayos UV y niebla salina costera',
+        it: 'Test UV e nebbia salina costiera',
+        id: 'Uji UV & Semprotan Garam Pesisir',
+        ja: '耐UV・沿岸塩水噴霧試験',
+        fr: 'Essais UV et brouillard salin côtier',
+        de: 'UV- & Salzsprühnebel-Prüfung'
       },
       description: {
-        en: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
-        ru: 'Ускоренное UV-старение 5+ лет (ASTM G154). ΔE < 3 после 3000 ч.',
-        es: 'Envejecimiento UV 5+ años (ASTM G154). ΔE < 3 tras 3000h.',
-        it: 'Test di invecchiamento UV accelerato 5+ anni (ASTM G154). Colore ΔE < 3 dopo 3000h.',
-        id: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
-        ja: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
-        fr: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
-        de: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
+        en: 'Accelerated UV aging tested to ASTM G154 (ΔE < 3 after 3,000h) with coastal salt-spray resistance.',
+        ru: 'Ускоренное УФ-старение по ASTM G154 (ΔE < 3 после 3 000 ч) и стойкость к морскому солевому туману.',
+        es: 'Envejecimiento UV acelerado según ASTM G154 (ΔE < 3 tras 3.000 h) y resistencia a niebla salina.',
+        it: 'Invecchiamento UV accelerato secondo ASTM G154 (ΔE < 3 dopo 3.000 h) con resistenza alla salsedine.',
+        id: 'Uji penuaan UV dipercepat sesuai ASTM G154 (ΔE < 3 setelah 3.000 jam) dan tahan semprotan garam pesisir.',
+        ja: 'ASTM G154 に準拠した促進耐候性試験（3,000時間後 ΔE < 3）および沿岸塩水噴霧耐性を確認しています。',
+        fr: 'Vieillissement UV accéléré selon ASTM G154 (ΔE < 3 après 3 000 h) et résistance aux embruns salins.',
+        de: 'Beschleunigte UV-Alterung nach ASTM G154 (ΔE < 3 nach 3.000 Std.) und Küsten-Salzsprühnebelbeständigkeit.'
       }
     },
     {
       id: 'cert-iso',
       title: { en: 'ISO 9001:2015', ru: 'ISO 9001:2015', es: 'ISO 9001:2015', it: 'ISO 9001:2015', id: 'ISO 9001:2015', ja: 'ISO 9001:2015', fr: 'ISO 9001:2015', de: 'ISO 9001:2015' },
       description: {
-        en: 'Factory quality management system certified.',
-        ru: 'Сертифицированная система менеджмента качества.',
-        es: 'Sistema de gestión de calidad certificado.',
-        it: 'Sistema di gestione della qualità certificato.',
-        id: 'Factory quality management system certified.',
-        ja: 'Factory quality management system certified.',
-        fr: 'Factory quality management system certified.',
-        de: 'Factory quality management system certified.',
+        en: 'Documented factory quality management system covering resin batching, extrusion and export packing.',
+        ru: 'Сертифицированная система менеджмента качества: от контроля сырья до экспортной упаковки.',
+        es: 'Sistema de gestión de calidad certificado desde la formulación del polímero hasta el embalaje de exportación.',
+        it: 'Sistema di gestione qualità certificato dalla formulazione della resina fino all’imballaggio export.',
+        id: 'Sistem manajemen mutu pabrik tersertifikasi mulai dari pencampuran resin hingga pengemasan ekspor.',
+        ja: '原料配合から押出成形、輸出梱包までを管理する ISO 9001:2015 品質マネジメント体制を採用しています。',
+        fr: 'Système de management de la qualité certifié, de la formulation résine à l’emballage export.',
+        de: 'Zertifiziertes Qualitätsmanagementsystem von der Rohstoffcharge über die Extrusion bis zur Exportverpackung.'
       }
     }
   ];
 }
 
-export function getLocalized<T extends Record<Locale, string>>(
+export function getLocalized<T extends Partial<Record<Locale, string>>>(
   obj: T,
   locale: Locale
 ): string {
-  return obj[locale] || obj.en;
+  return obj[locale] || obj.en || '';
+}
+
+/** Return the active locale's string only (no English fallback for locale-specific SEO copy). */
+export function pickLocalized<T extends Partial<Record<Locale, string>>>(
+  obj: T | undefined,
+  locale: Locale
+): string | undefined {
+  const val = obj?.[locale];
+  return val && val.trim().length > 0 ? val : undefined;
 }
 
 export function getCategoryBySlug(slug: string) {

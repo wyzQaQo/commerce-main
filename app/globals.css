@@ -2,8 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Modern Web Guidance: cross-document view transitions */
+@view-transition {
+  navigation: auto;
+}
+
 @layer base {
   :root {
+    interpolate-size: allow-keywords;
     --background: 0 0% 100%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
@@ -37,6 +43,35 @@
   h4 {
     @apply font-bold tracking-tight text-brand-navy;
   }
+
+  /* Modern typography wrapping */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Auto-sizing textarea */
+  textarea {
+    field-sizing: content;
+    min-block-size: 5.5rem;
+  }
+
+  /* Delayed form validation feedback (:user-invalid) */
+  input:user-invalid,
+  textarea:user-invalid,
+  select:user-invalid {
+    border-color: hsl(var(--destructive));
+    box-shadow: 0 0 0 2px hsl(var(--destructive) / 0.14);
+  }
+
+  form:has(:user-invalid) .form-validation-hint {
+    color: hsl(var(--destructive));
+  }
 }
 
 @layer utilities {
@@ -44,8 +79,107 @@
     @apply py-16 md:py-24;
   }
 
+  /* Below-the-fold rendering optimization */
+  .cv-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+  }
+
+  /* Container query wrapper for responsive cards */
+  .card-cq {
+    container-type: inline-size;
+  }
+
   .product-card-hover {
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover;
+  }
+}
+
+@container (max-width: 260px) {
+  .card-cq-body {
+    padding: 0.75rem;
+  }
+}
+
+/* Smooth native <details> disclosure animation via interpolate-size */
+details.mwg-details::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition: block-size 0.3s ease, content-visibility 0.3s allow-discrete;
+}
+
+details.mwg-details[open]::details-content {
+  block-size: auto;
+}
+
+/* Pure CSS scroll-driven progress indicator with compositor animation */
+@keyframes mwg-scroll-scale {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .mwg-scroll-progress {
+    width: 100% !important;
+    transform-origin: left center;
+    transform: scaleX(0);
+    animation: mwg-scroll-scale linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* Native popover="auto" quick inquiry floating card transitions */
+.mwg-inquiry-popover {
+  inset: auto 1.5rem 5.5rem auto;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    overlay 0.2s allow-discrete,
+    display 0.2s allow-discrete;
+}
+
+.mwg-inquiry-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .mwg-inquiry-popover:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+@media (max-width: 640px) {
+  .mwg-inquiry-popover {
+    inset: auto 1rem 5.25rem 1rem;
+    max-width: calc(100vw - 2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+  }
+
+  .animate-coast-glow,
+  .animate-coast-glow-delayed,
+  .coast-wave {
+    animation: none !important;
+  }
+
+  details.mwg-details::details-content,
+  .mwg-inquiry-popover {
+    transition: none !important;
   }
 }
 

@@ -40,19 +40,32 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const loc = locale as Locale;
+  const tProducts = await getTranslations('products');
 
   return (
     <>
       <HeroCarousel locale={loc} />
       <CompareScrollNarrative />
-      <CategoryGrid locale={loc} />
-      <StatsSection locale={loc} />
-      <FeaturedProducts locale={loc} />
-      <ProjectsSection locale={loc} />
-      <AboutSectionClient />
-      <FaqSectionServer locale={loc} />
-      <section className="container mt-16">
-        <h2 className="mb-4 text-2xl font-bold">Buyer guides</h2>
+      <div className="cv-section">
+        <CategoryGrid locale={loc} />
+      </div>
+      <div className="cv-section">
+        <StatsSection locale={loc} />
+      </div>
+      <div className="cv-section">
+        <FeaturedProducts locale={loc} />
+      </div>
+      <div className="cv-section">
+        <ProjectsSection locale={loc} />
+      </div>
+      <div className="cv-section">
+        <AboutSectionClient />
+      </div>
+      <div className="cv-section">
+        <FaqSectionServer locale={loc} />
+      </div>
+      <section className="cv-section container my-16">
+        <h2 className="mb-4 text-2xl font-bold">{tProducts('buyerGuides')}</h2>
         <PillarLinks locale={loc} />
       </section>
     </>

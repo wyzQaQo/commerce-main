@@ -50,6 +50,18 @@ export interface ProductComparison {
   rows: ProductComparisonRow[];
 }
 
+export interface ProductSeoBlock {
+  heading: string;
+  paragraphs: string[];
+}
+
+export interface ProductSeoLocale {
+  title?: string;
+  h1?: string;
+  metaDescription?: string;
+  blocks?: ProductSeoBlock[];
+}
+
 export interface Product {
   id: string;
   slug: string;
@@ -61,6 +73,12 @@ export interface Product {
   seoKeywords?: LocalizedString;
   /** 可选精简 SEO 标题（用于 <title>，H1 仍用 name） */
   seoTitle?: LocalizedString;
+  /** 描述产品与应用场景的多语 alt 文案 */
+  imageAlt?: LocalizedString;
+  /** 纯白底产品图标记，前端使用 mix-blend-multiply 融入页面主题底色 */
+  imageBackdrop?: 'white';
+  /** 按语种配置的深度 SEO 落地文案块 */
+  seo?: Partial<Record<Locale, ProductSeoLocale>>;
   categoryId: string;
   brand: string;
   priceMin: number;

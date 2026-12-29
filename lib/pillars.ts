@@ -103,8 +103,68 @@ export const PILLARS: PillarPage[] = [
       ]
     },
     productSlugs: [
-      'resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t',
+      'coastal-hurricane-class-a-hdpe-palm-thatch-roof-system',
+      'resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels',
       'fireproof-synthetic-safari-thatched-roof-covering-for-shed'
+    ],
+    cta: { labelKey: 'getFireQuote', href: '/contact' }
+  },
+  {
+    slug: 'coastal-hurricane-class-a-hdpe-thatch-guide',
+    title:
+      'Coastal Hurricane-Rated Class-A HDPE Synthetic Thatch Guide',
+    h1: 'Coastal Hurricane-Rated Class-A Fire-Retardant HDPE Synthetic Thatch Systems',
+    description:
+      'Engineering guide to ASTM E84 Class-A / UL 94 V-0 fire-retardant HDPE thatch engineered for 140 mph coastal winds, marine salt spray and UV stability.',
+    body: [
+      'Coastal resorts in hurricane and typhoon corridors — Florida, the Caribbean, Maldives, Pacific islands and coastal Southeast Asia — face three failure modes on traditional thatched structures: wind-uplift tear-off, ember ignition risk and rapid UV/salt-spray embrittlement.',
+      'PalmGrass Pro hurricane-rated HDPE synthetic thatch systems compound flame-retardant additives (formulated for ASTM E84 Class A and UL 94 V-0 performance) and HALS UV stabilizers directly into virgin high-density polyethylene resin prior to extrusion. Because protection is integral to the polymer, it cannot leach out during tropical downpours or marine mist exposure.',
+      'For 140 mph (225 km/h) gust-zone roofs, panels lock into continuous 316L marine-grade stainless steel fixing rails with dual-row concealed fasteners and interlocking ridge/eave flashing modules. Project submittals include batch fire test documentation, ASTM G154 UV aging reports, ASTM B117 salt-spray resistance data and fastening spacing drawings.'
+    ],
+    tables: [
+      {
+        caption: 'Coastal Hurricane-Rated HDPE vs. Standard Thatch',
+        head: ['Engineering Criterion', 'Hurricane Class-A HDPE System', 'Natural Coastal Palm Thatch'],
+        rows: [
+          ['Flame-retardant grade', 'ASTM E84 Class A / UL 94 V-0 integral FR', 'Combustible; requires yearly spray'],
+          ['Wind-uplift rating', 'Engineered up to 140 mph (225 km/h) with 316L rail lock', 'Severe blow-off above 60–75 mph'],
+          ['Salt-spray & UV durability', 'ASTM B117 marine salt-spray & ASTM G154 UV stabilized', 'Rots & fades in 2–4 coastal seasons'],
+          ['Fastening hardware', 'Concealed 316L marine stainless clips & battens', 'Natural twine / galvanized wire (corrodes)'],
+          ['Expected service life', '15–20+ years low maintenance', '2–4 years before full re-thatching']
+        ]
+      }
+    ],
+    faqs: [
+      {
+        q: 'How do synthetic thatch roofs achieve 140 mph hurricane wind resistance?',
+        a: 'Wind uplift is resisted at the perimeter and fastening plane: thickened reinforced HDPE backing strips clamp under 316L stainless wind-lock rails fixed to structural purlins at 20–25 cm centers, paired with interlocked ridge, hip and eave modules.'
+      },
+      {
+        q: 'What is the difference between DIN 4102 B1 and ASTM E84 Class A / UL 94 V-0?',
+        a: 'DIN 4102 B1 is the German/European flame-retardant benchmark, whereas ASTM E84 Class A and UL 94 V-0 are North American and international hospitality specifications measuring flame spread, smoke development and vertical self-extinguishing behavior.'
+      },
+      {
+        q: 'Does marine salt spray corrode the thatch blades or fasteners?',
+        a: 'Virgin HDPE is chemically inert to saltwater and marine humidity. Specifying 316L marine-grade stainless fasteners and wind-lock rails prevents rust staining and structural loosening on overwater villas and beachfront palapas.'
+      },
+      {
+        q: 'What documentation ships with commercial resort quotes?',
+        a: 'Quotations include SKU specification sheets, carton CBM container-loading schedules, recommended batten/fastener spacing drawings and applicable batch fire/UV test reports for local authority review.'
+      }
+    ],
+    howTo: {
+      name: 'How to specify a 140 mph coastal Class-A synthetic thatch roof',
+      steps: [
+        'Confirm local fire authority code (ASTM E84 Class A / UL 94 V-0 or DIN 4102-1 B1) and design wind speed.',
+        'Select virgin HDPE hurricane-rated primary shingles (PG-HUR-201 or PG-HUR-202) and matching ridge/eave wind-lock system (PG-HUR-203).',
+        'Space structural purlins at 20–25 cm centers and fasten using 316L stainless steel screws with neoprene washers.',
+        'Order color-matched sample panels for architect approval before container production.'
+      ]
+    },
+    productSlugs: [
+      'coastal-hurricane-class-a-hdpe-palm-thatch-roof-system',
+      'overwater-villa-salt-spray-ul94-v0-hdpe-tiki-thatch-shingle',
+      'commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system'
     ],
     cta: { labelKey: 'getFireQuote', href: '/contact' }
   },

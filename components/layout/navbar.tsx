@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/routing';
 import { Button } from '@/components/ui/button';
@@ -18,10 +18,20 @@ const NAV_LINKS = [
   { href: '/contact', key: 'contact' }
 ] as const;
 
-const LOCALES = ['en', 'ru', 'es', 'it', 'id', 'ja', 'fr', 'de'] as const;
+const LOCALE_OPTIONS = [
+  { code: 'en', label: 'EN' },
+  { code: 'es', label: 'ES' },
+  { code: 'fr', label: 'FR' },
+  { code: 'de', label: 'DE' },
+  { code: 'it', label: 'IT' },
+  { code: 'ja', label: '日本語' },
+  { code: 'id', label: 'ID' },
+  { code: 'ru', label: 'RU' }
+] as const;
 
 export function Navbar() {
   const t = useTranslations('nav');
+  const activeLocale = useLocale();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
@@ -32,7 +42,7 @@ export function Navbar() {
           <span className="text-lg text-brand-ocean">{SITE_NAME}</span>
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-6 lg:flex" aria-label="Main navigation">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
@@ -48,18 +58,25 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <div className="flex gap-1 text-xs uppercase">
-            {LOCALES.map((loc) => (
+          <nav aria-label="Language switcher" className="flex items-center gap-0.5 rounded-md border border-white/15 bg-white/5 p-0.5 text-xs">
+            {LOCALE_OPTIONS.map((loc) => (
               <Link
-                key={loc}
+                key={loc.code}
                 href={pathname}
-                locale={loc}
-                className="rounded px-2 py-1 hover:bg-white/10"
+                locale={loc.code}
+                hrefLang={loc.code}
+                aria-current={activeLocale === loc.code ? 'true' : undefined}
+                className={cn(
+                  'rounded px-2 py-1 font-medium transition-colors',
+                  activeLocale === loc.code
+                    ? 'bg-brand-ocean text-white'
+                    : 'text-white/80 hover:bg-white/10 hover:text-white'
+                )}
               >
-                {loc}
+                {loc.label}
               </Link>
             ))}
-          </div>
+          </nav>
           <QuoteButton variant="gold" size="sm" label={t('getQuote')} />
         </div>
 
@@ -69,6 +86,7 @@ export function Navbar() {
           className="text-white lg:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Menu"
+          aria-expanded={open}
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </Button>
@@ -76,17 +94,39 @@ export function Navbar() {
 
       {open && (
         <div className="border-t border-white/10 bg-brand-navy px-4 py-4 lg:hidden">
-          <nav className="flex flex-col gap-3">
+          <nav className="flex flex-col gap-3" aria-label="Mobile navigation">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="text-sm font-medium"
+                className={cn(
+                  'text-sm font-medium',
+                  pathname === link.href && 'text-brand-ocean'
+                )}
               >
                 {t(link.key)}
               </Link>
             ))}
+            <div className="mt-1 flex flex-wrap gap-1.5 border-t border-white/10 pt-3 text-xs">
+              {LOCALE_OPTIONS.map((loc) => (
+                <Link
+                  key={loc.code}
+                  href={pathname}
+                  locale={loc.code}
+                  hrefLang={loc.code}
+                  onClick={() => setOpen(false)}
+                  className={cn(
+                    'rounded border px-2.5 py-1 font-medium',
+                    activeLocale === loc.code
+                      ? 'border-brand-ocean bg-brand-ocean text-white'
+                      : 'border-white/20 text-white/80 hover:bg-white/10'
+                  )}
+                >
+                  {loc.label}
+                </Link>
+              ))}
+            </div>
             <QuoteButton variant="gold" size="sm" label={t('getQuote')} className="mt-2 w-full" />
           </nav>
         </div>

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Produsen Atap Jerami Sintetis",
-    "description": "Produsen atap jerami sintetis langsung dari pabrik — panel jerami palem, nipa, cadjan, reed dan straw untuk resor, hotel dan vila. Grosir dan OEM.",
+    "title": "100Tiki | Atap Jerami Sintetis HDPE Tahan Badai Kelas A",
+    "description": "Produsen atap jerami sintetis HDPE tahan api Kelas A (140 mph), palem, nipa & cadjan langsung dari pabrik untuk resor & hotel. OEM & FOB.",
     "keywords": "atap jerami sintetis, jerami palem artifisial, atap nipa, atap cadjan, grosir B2B, jerami tahan api, atap resor"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Lini Produk Jerami",
-    "categoriesSubtitle": "Enam profil regional untuk resor, palapa, tiki hut dan eco-lodge",
+    "categoriesSubtitle": "Tujuh profil teknis & regional — termasuk HDPE pesisir tahan badai Kelas A 140 mph",
     "viewCategory": "Lihat Lini",
     "statsTitle": "Mengapa Memilih PalmGrass Pro",
     "featuredTitle": "Panel Jerami Unggulan",
@@ -34,12 +34,12 @@
     "aboutText": "Produsen berbasis di Guangzhou yang berspesialisasi dalam atap jerami sintetis untuk hotel, resor, taman tema dan ekowisata. Kami memasok profil palm, nipa, cadjan, reed dan straw tahan api kepada kontraktor di 50+ negara dengan ukuran OEM, dukungan teknis dan penawaran 24 jam.",
     "learnMore": "Pelajari Lebih Lanjut",
     "viewAllProducts": "Lihat Semua Produk",
-    "aboutLink": "About Link"
+    "aboutLink": "Lihat Pabrik Kami"
   },
   "products": {
-    "title": "Panel & Atap Jerami Sintetis | PalmGrass Pro",
-    "h1": "Panel & Atap Jerami Sintetis",
-    "description": "Jelajahi panel jerami sintetis langsung dari pabrik — palm, nipa, cadjan, reed, straw dan makuti. Opsi tahan api, ukuran OEM, harga grosir.",
+    "title": "Atap Jerami Sintetis & HDPE Kelas A | 100Tiki",
+    "h1": "Panel Atap Jerami Sintetis & Sistem HDPE Pesisir Kelas A",
+    "description": "Atap jerami sintetis langsung pabrik: HDPE tahan badai 140 mph Kelas A, palem, nipa, cadjan, reed & makuti. Ukuran OEM & harga FOB.",
     "filterCategory": "Kategori",
     "filterBrand": "Merek",
     "filterPrice": "Rentang Harga",
@@ -67,18 +67,18 @@
     "noSpecs": "Tidak ada spesifikasi.",
     "heading": "Panel & Atap Jerami Sintetis",
     "listHeading": "Rangkaian Panel Jerami Sintetis",
-    "buyerGuides": "Panduan pembeli",
+    "buyerGuides": "Panduan Teknis Pembeli",
     "specCartonSize": "Ukuran Karton",
     "specCartonWeight": "Berat Karton",
     "specPanelsPerCarton": "Panel per Karton",
     "specCartonVolume": "Volume Karton",
     "specPriceBand": "Kisaran Harga",
-    "priceUnit": "per m²",
+    "priceUnit": "per panel",
     "breadcrumbHome": "Beranda",
     "breadcrumbProducts": "Produk",
-    "faqWhereUsed": "Di mana produk ini digunakan?",
-    "faqLifespan": "Berapa lama masa pakainya?",
-    "faqFireRating": "Berating api apa yang berlaku?",
+    "faqWhereUsed": "Di mana {name} dapat dipasang?",
+    "faqLifespan": "Berapa lama masa pakai {name}?",
+    "faqFireRating": "Apa standar tahan api untuk {name}?",
     "faqMoq": "Berapa jumlah pesanan minimum?",
     "faqInstall": "Bagaimana cara pemasangannya?",
     "faqSample": "Bisakah saya memesan sampel?",
@@ -92,18 +92,52 @@
     "certTitle": "Sertifikasi",
     "compareTitle": "Jerami sintetis vs alami",
     "useCasesTitle": "Aplikasi umum",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Pengantar",
-    "comparisonTitle": "Comparison Judul",
-    "containerTitle": "Container Judul",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Judul",
-    "environmentsLead": "Dirancang untuk lingkungan pesisir, UV tinggi, dan lembap.",
-    "faqMaintenance": "Berapa banyak perawatan yang dibutuhkan?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "Di mana digunakan"
+    "browseCategory": "Lihat semua {category}",
+    "comparisonLead": "Perbandingan teknis antara {ours} dan {alternative}:",
+    "comparisonTitle": "Jerami Sintetis vs Jerami Alami",
+    "containerTitle": "Pengemasan & Muatan Kontainer (CBM)",
+    "coreParameters": "Parameter Teknis Utama",
+    "descriptionTitle": "Detail Teknis & Pemasangan",
+    "environmentsLead": "Lingkungan resor dan pesisir yang direkomendasikan untuk {name}:",
+    "faqMaintenance": "Bagaimana perawatan {name}?",
+    "guide": {
+      "title": "Cara Memilih Atap Jerami Sintetis Komersial",
+      "body": "Arsitek resor dan kontraktor menilai atap jerami sintetis berdasarkan empat kriteria utama: ketahanan api, beban angin pesisir, stabilitas UV, dan efisiensi kontainer.",
+      "items": [
+        {
+          "term": "Standar Tahan Api (Kelas A & B1)",
+          "detail": "Pilih HDPE murni tahan api integral ASTM E84 Kelas A / UL 94 V-0 atau DIN 4102-1 Kelas B1 sesuai audit keselamatan proyek."
+        },
+        {
+          "term": "Penguncian Badai 140 mph",
+          "detail": "Untuk zona pesisir, padukan panel HDPE dengan rel pengunci baja tahan karat 316L dan sistem bubungan PG-HUR-203."
+        },
+        {
+          "term": "Tahan Garam Laut & UV",
+          "detail": "HDPE murni berstabilisator UV HALS lulus uji semprotan garam ASTM B117 dan UV ASTM G154 3.000 jam (ΔE < 3)."
+        },
+        {
+          "term": "Pengemasan Ekspor & MOQ",
+          "detail": "Karton berpalet FOB Guangzhou dengan data CBM akurat; kontainer 20ft memuat sekitar 1.500–2.000 m²."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Menyesuaikan Profil dengan Arsitektur Resor",
+      "body": "Minta kotak sampel warna sebelum produksi massal untuk persetujuan arsitek dan pemilik proyek.",
+      "items": [
+        {
+          "term": "HDPE Pesisir Tahan Badai Kelas A",
+          "detail": "Dirancang bagi bar tiki pantai, palapa, dan vila overwater yang menuntut ketahanan angin 140 mph dan api Kelas A."
+        },
+        {
+          "term": "Profil Palem, Nipa & Cadjan",
+          "detail": "Tampilan tropis alami dengan masa pakai 15–20+ tahun tanpa penggantian atap berkala."
+        }
+      ]
+    },
+    "relatedInCategory": "Sistem {category} Lainnya",
+    "whereUsed": "Area Penggunaan"
   },
   "cbm": {
     "title": "Kalkulator CBM & Pengiriman",
@@ -136,23 +170,75 @@
     "dragHint": "Geser tuas untuk membandingkan"
   },
   "projects": {
-    "title": "Proyek Instalasi Jerami Sintetis | PalmGrass Pro",
-    "description": "Jelajahi proyek instalasi jerami sintetis di seluruh dunia — resor, hotel, vila air dan taman tema. Lihat studi kasus atap jerami nyata.",
+    "title": "Proyek Atap Jerami Sintetis Global | 100Tiki",
+    "description": "Studi kasus pemasangan atap jerami sintetis pada vila overwater, klub pantai, restoran resor, dan hotel di 50+ negara.",
     "region": "Wilayah",
     "heading": "Proyek Instalasi Jerami Sintetis",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Pengalaman di Iklim Pesisir Tropis",
+      "body": "Setiap pengiriman dilengkapi pelacakan batch warna, gambar pemasangan, dan jadwal pemuatan kontainer.",
+      "items": [
+        {
+          "term": "Vila Overwater & Resor Pulau",
+          "detail": "Modul HDPE ringan mengurangi beban struktur dermaga kayu sekaligus kebal terhadap korosi air laut."
+        },
+        {
+          "term": "Restoran & Beach Club",
+          "detail": "Formula tahan api menyatu dalam polimer memudahkan persetujuan inspeksi keselamatan hotel."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Minta Sampel & Referensi Proyek",
+      "body": "Kirimkan luas atap, kemiringan, dan zona angin proyek Anda untuk penawaran dalam 24 jam.",
+      "items": [
+        {
+          "term": "Pengiriman Sampel Ekspres",
+          "detail": "Kotak sampel warna dikirim ke seluruh dunia untuk evaluasi arsitek sebelum pemesanan."
+        },
+        {
+          "term": "Paket Dokumen Tender",
+          "detail": "Mencakup lembar spesifikasi SKU, estimasi CBM, gambar pemasangan, dan laporan uji api/UV."
+        }
+      ]
+    },
+    "h1": "Proyek Pemasangan Atap Jerami Sintetis Global"
   },
   "blog": {
-    "title": "Blog Jerami Artifisial | PalmGrass Pro",
-    "description": "Blog jerami artifisial — wawasan industri, panduan pembelian, ketahanan UV dan tips pemesanan grosir dari PalmGrass Pro.",
+    "title": "Blog Teknis Atap Jerami Sintetis | 100Tiki",
+    "description": "Wawasan teknis atap HDPE tahan badai Kelas A, uji UV ASTM G154, sertifikasi tahan api, dan tips impor kontainer grosir.",
     "readMore": "Baca Selengkapnya",
     "backToList": "Kembali ke Blog",
     "heading": "Blog & Berita Jerami Artifisial",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Topik Penting bagi Kontraktor Resor",
+      "body": "Tim teknik kami membagikan panduan pengadaan dan pemasangan berdasarkan proyek perhotelan nyata.",
+      "items": [
+        {
+          "term": "Material & Pengujian UV",
+          "detail": "Mengapa HDPE murni berstabilisator HALS jauh lebih awet dibandingkan plastik daur ulang maupun jerami alami."
+        },
+        {
+          "term": "Perencanaan Kontainer & CBM",
+          "detail": "Hitung jumlah karton, kapasitas kontainer 20ft/40HC, dan waktu produksi sebelum jadwal proyek."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Butuh Konsultasi Proyek Spesifik?",
+      "body": "Hubungi sales@100tiki.com atau WhatsApp +1 (786) 408-2951 untuk perhitungan kebutuhan panel.",
+      "items": [
+        {
+          "term": "Hitung Volume dari Gambar",
+          "detail": "Kirim denah atap PDF/CAD untuk estimasi panel, bubungan, dan jurai dalam 24 jam."
+        },
+        {
+          "term": "Penyesuaian Warna OEM",
+          "detail": "Pencocokan warna khusus agar selaras dengan bangunan resor yang sudah ada."
+        }
+      ]
+    },
+    "h1": "Blog Teknis & Panduan Pembelian Atap Jerami Sintetis"
   },
   "about": {
     "title": "Tentang Produsen Jerami Sintetis | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "Tentang Produsen Jerami Sintetis"
   },
   "contact": {
-    "title": "Kontak Produsen Atap Jerami | PalmGrass Pro",
-    "description": "Hubungi produsen atap jerami PalmGrass Pro untuk pertanyaan jerami sintetis grosir, pesanan kustom dan penawaran langsung pabrik. Respons dalam 24 jam.",
+    "title": "Hubungi Produsen Atap Jerami Sintetis | 100Tiki",
+    "description": "Hubungi 100Tiki di sales@100tiki.com atau WhatsApp +1 (786) 408-2951 untuk penawaran FOB dan sampel HDPE Kelas A dalam 24 jam.",
     "formTitle": "Kirim Pertanyaan",
     "name": "Nama Lengkap",
     "email": "Alamat Email",
@@ -228,9 +314,35 @@
     "addressLabel": "Alamat",
     "chatWhatsApp": "Chat via WhatsApp",
     "heading": "Kontak Produsen Atap Jerami",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Data yang Mempercepat Penawaran RFQ Anda",
+      "body": "Empat detail proyek berikut membantu tim ekspor menyiapkan harga FOB dan estimasi kontainer dalam 24 jam.",
+      "items": [
+        {
+          "term": "Luas & Kemiringan Atap",
+          "detail": "Perkiraan luas m², sudut kemiringan, dan panjang bubungan/jurai untuk hitungan akurat."
+        },
+        {
+          "term": "Standar Api & Angin",
+          "detail": "Sebutkan ASTM E84 Kelas A / UL 94 V-0, DIN 4102-1 B1, serta kecepatan angin pesisir (hingga 140 mph)."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Saluran Langsung Tim Ekspor",
+      "body": "Terhubung langsung dengan pabrik kami di Guangzhou tanpa perantara.",
+      "items": [
+        {
+          "term": "Email Penjualan",
+          "detail": "sales@100tiki.com — kirim gambar kerja dan BOQ untuk balasan teknis 24 jam."
+        },
+        {
+          "term": "WhatsApp Export Desk",
+          "detail": "+1 (786) 408-2951 — koordinasi sampel cepat dan jadwal pengapalan."
+        }
+      ]
+    },
+    "h1": "Minta Penawaran Langsung Pabrik Atap Jerami Sintetis"
   },
   "footer": {
     "quickLinks": "Tautan Cepat",
@@ -240,13 +352,19 @@
     "tagline": "Atap jerami sintetis langsung dari pabrik untuk resor, hotel, dan vila.",
     "readyTitle": "Siap memulai proyek Anda?",
     "readyBody": "Kirimkan luas atap dan jadwal Anda — kami balas dengan penawaran FOB dalam 24 jam.",
-    "blurb": "Blurb",
+    "blurb": "Produsen langsung sistem atap jerami sintetis HDPE tahan badai Kelas A dan profil regional untuk resor, hotel, dan kontraktor global.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Chat dengan kami di WhatsApp",
-    "defaultMessage": "Halo, saya tertarik dengan produk rumput palem artifisial Anda. Mohon kirimkan penawaran."
+    "tooltip": "Tanya cepat via WhatsApp atau Email",
+    "defaultMessage": "Halo tim 100Tiki, saya ingin meminta penawaran pabrik untuk atap jerami sintetis.",
+    "quickTitle": "Tanya Cepat",
+    "quickSubtitle": "Tim ekspor langsung untuk resor & kontraktor. Penawaran FOB dalam 24 jam.",
+    "emailDirect": "Email Tim Ekspor",
+    "openRfq": "Buka Formulir RFQ Lengkap",
+    "responseSla": "Respon rata-rata 2–24 jam · sales@100tiki.com",
+    "closeLabel": "Tutup kartu kontak cepat"
   },
   "validation": {
     "required": "Kolom ini wajib diisi",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Terjemahan browser terdeteksi",
-    "message": "Terjemahan Chrome dapat merusak halaman interaktif. Untuk pengalaman stabil, gunakan pengalih EN / RU / ES / ID di navigasi atas.",
+    "message": "Terjemahan otomatis browser dapat mengganggu kalkulator interaktif. Silakan gunakan pemilih 8 bahasa di navigasi atas.",
     "dismiss": "Tutup"
   }
 }

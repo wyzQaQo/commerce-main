@@ -104,7 +104,7 @@ export function InquiryForm({
           <Label htmlFor="name">
             {t('name')} <span className="text-red-500">*</span>
           </Label>
-          <Input id="name" {...register('name')} />
+          <Input id="name" required autoComplete="name" {...register('name')} />
           {errors.name && (
             <p className="text-xs text-red-500">
               {fieldError(errors, 'name', tVal)}
@@ -115,7 +115,7 @@ export function InquiryForm({
           <Label htmlFor="email">
             {t('email')} <span className="text-red-500">*</span>
           </Label>
-          <Input id="email" type="email" {...register('email')} />
+          <Input id="email" type="email" required autoComplete="email" {...register('email')} />
           {errors.email && (
             <p className="text-xs text-red-500">
               {fieldError(errors, 'email', tVal)}
@@ -129,7 +129,14 @@ export function InquiryForm({
           <Label htmlFor="whatsapp">
             {t('whatsapp')} <span className="text-red-500">*</span>
           </Label>
-          <Input id="whatsapp" placeholder="+1 234 567 8900" {...register('whatsapp')} />
+          <Input
+            id="whatsapp"
+            type="tel"
+            required
+            autoComplete="tel"
+            placeholder="+1 (786) 408-2951"
+            {...register('whatsapp')}
+          />
           {errors.whatsapp && (
             <p className="text-xs text-red-500">
               {fieldError(errors, 'whatsapp', tVal)}

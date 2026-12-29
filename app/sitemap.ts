@@ -5,21 +5,20 @@ import { getAllPillarSlugs } from '@/lib/pillars';
 
 const locales = ['en', 'ru', 'es', 'it', 'id', 'ja', 'fr', 'de'] as const;
 
-const staticPages = ['', '/products', '/projects', '/blog', '/about', '/contact'];
+const staticPages = ['', '/products', '/projects', '/guides', '/blog', '/about', '/contact'];
 
 /**
- * Build the `alternates.languages` map for one path.
+ * Build the `alternates.languages` map for one path including `x-default`.
  *
- * Next renders this as xhtml:link hreflang pairs in sitemap.xml, which is the
- * canonical hreflang source for crawlers. The locale list is the routing list
- * (i18n/routing.ts); routes here are not pathname-localised, so every locale
- * shares the same segment and only the prefix changes.
+ * Next renders this as xhtml:link hreflang pairs in sitemap.xml, mirroring the
+ * HTML <link rel="alternate" hreflang="..."> tags 1:1 with absolute HTTPS URLs.
  */
 function languageAlternates(path: string) {
   return {
-    languages: Object.fromEntries(
-      locales.map((locale) => [locale, `${SITE_URL}/${locale}${path}`])
-    ) as Record<(typeof locales)[number], string>
+    languages: Object.fromEntries([
+      ...locales.map((locale) => [locale, `${SITE_URL}/${locale}${path}`]),
+      ['x-default', `${SITE_URL}/en${path}`]
+    ]) as Record<(typeof locales)[number] | 'x-default', string>
   };
 }
 

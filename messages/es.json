@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Fabricante de Cubiertas Sintéticas de Paja",
-    "description": "Fabricante de cubiertas sintéticas de paja directo de fábrica — paneles de palma, nipa, cadjan y cañizo para resorts, hoteles y villas. Mayorista y OEM.",
+    "title": "100Tiki | Paja Sintética HDPE Clase A Antihuracán",
+    "description": "Fabricante directo de paja sintética HDPE Clase A (140 mph), palma, nipa y cadjan para resorts, hoteles y villas costeras. OEM y FOB.",
     "keywords": "césped artificial, paja sintética, mayorista B2B, paisajismo resort, palmeras artificiales"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Categorías",
-    "categoriesSubtitle": "Explore nuestra gama completa de palmas artificiales",
+    "categoriesSubtitle": "Siete perfiles técnicos y regionales — incluido HDPE costero Clase A 140 mph",
     "viewCategory": "Ver productos",
     "statsTitle": "Por qué elegirnos",
     "featuredTitle": "Productos destacados",
@@ -34,12 +34,12 @@
     "aboutText": "Más de 10 años fabricando palmeras artificiales premium. Servimos mayoristas y minoristas en más de 50 países con soporte OEM/ODM, MOQ competitivo y envío global rápido.",
     "learnMore": "Saber más",
     "viewAllProducts": "Ver todos",
-    "aboutLink": "About Link"
+    "aboutLink": "Conocer nuestra fábrica"
   },
   "products": {
-    "title": "Paneles Sintéticos de Paja | PalmGrass Pro",
-    "h1": "Paneles y cubiertas de paja sintética",
-    "description": "Paneles sintéticos de paja directo de fábrica — palmera, nipa, cadjan, cañizo y makuti. Opciones ignífugas, tallas OEM y precios mayoristas.",
+    "title": "Paja Sintética y Sistemas HDPE Clase A | 100Tiki",
+    "h1": "Paneles de Paja Sintética y Sistemas HDPE Costeros Clase A",
+    "description": "Paja sintética directa de fábrica: HDPE antihuracán 140 mph Clase A, palma, nipa, cadjan, junco y makuti. Medidas OEM y precios FOB.",
     "filterCategory": "Categoría",
     "filterBrand": "Marca",
     "filterPrice": "Rango de precio",
@@ -67,18 +67,18 @@
     "noSpecs": "Sin especificaciones.",
     "heading": "Paneles Sintéticos de Paja",
     "listHeading": "Catálogo de Paneles de Paja Sintética",
-    "buyerGuides": "Guías para compradores",
+    "buyerGuides": "Guías técnicas para compradores",
     "specCartonSize": "Tamaño del cartón",
     "specCartonWeight": "Peso del cartón",
     "specPanelsPerCarton": "Paneles por cartón",
     "specCartonVolume": "Volumen del cartón",
     "specPriceBand": "Rango de precio",
-    "priceUnit": "por m²",
+    "priceUnit": "por panel",
     "breadcrumbHome": "Inicio",
     "breadcrumbProducts": "Productos",
-    "faqWhereUsed": "¿Dónde se usa este producto?",
-    "faqLifespan": "¿Cuánto dura?",
-    "faqFireRating": "¿Qué clasificación ignífuga aplica?",
+    "faqWhereUsed": "¿Dónde se puede instalar {name}?",
+    "faqLifespan": "¿Cuánto dura {name} en exteriores?",
+    "faqFireRating": "¿Qué clasificación ignífuga tiene {name}?",
     "faqMoq": "¿Cuál es el pedido mínimo?",
     "faqInstall": "¿Cómo se instala?",
     "faqSample": "¿Puedo pedir una muestra?",
@@ -92,18 +92,52 @@
     "certTitle": "Certificaciones",
     "compareTitle": "Paja sintética vs natural",
     "useCasesTitle": "Aplicaciones típicas",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Introducción",
-    "comparisonTitle": "Comparison Título",
-    "containerTitle": "Container Título",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Título",
-    "environmentsLead": "Para entornos costeros, alto UV y humedad.",
-    "faqMaintenance": "¿Cuánto mantenimiento requiere?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "Dónde se usa"
+    "browseCategory": "Ver toda la línea {category}",
+    "comparisonLead": "Comparativa técnica entre {ours} y {alternative}:",
+    "comparisonTitle": "Paja sintética vs. paja natural",
+    "containerTitle": "Embalaje y carga en contenedor (CBM)",
+    "coreParameters": "Parámetros técnicos principales",
+    "descriptionTitle": "Detalles técnicos e instalación",
+    "environmentsLead": "Aplicaciones hoteleras y costeras recomendadas para {name}:",
+    "faqMaintenance": "¿Qué mantenimiento requiere {name}?",
+    "guide": {
+      "title": "Cómo especificar cubiertas comerciales de paja sintética",
+      "body": "Arquitectos y contratistas evalúan la paja sintética según cuatro criterios verificables: resistencia al fuego, carga de viento, estabilidad UV y logística en contenedor.",
+      "items": [
+        {
+          "term": "Normativa ignífuga (Clase A y B1)",
+          "detail": "Elija HDPE virgen con retardante integral ASTM E84 Clase A / UL 94 V-0 o DIN 4102-1 Clase B1 según el código local."
+        },
+        {
+          "term": "Fijación antihuracán 140 mph",
+          "detail": "Combine paneles HDPE reforzados con rieles de acero inoxidable marino 316L cada 20–25 cm y kits de cumbrera y alero."
+        },
+        {
+          "term": "Niebla salina y durabilidad UV",
+          "detail": "El HDPE virgen con estabilizadores HALS supera ensayos ASTM B117 y ASTM G154 3.000 h con ΔE < 3."
+        },
+        {
+          "term": "Embalaje de exportación y MOQ",
+          "detail": "Cartones paletizados FOB Guangzhou con volumen CBM verificado; un contenedor de 20 pies carga aprox. 1.500–2.000 m²."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Selección de perfiles por estilo arquitectónico",
+      "body": "Solicite cajas de muestras igualadas en color para aprobación del proyecto antes de fabricar.",
+      "items": [
+        {
+          "term": "HDPE Costero Antihuracán Clase A",
+          "detail": "Diseñado para bares tiki en playa, palapas caribeñas y villas sobre el agua sometidas a tormentas."
+        },
+        {
+          "term": "Perfiles Palma, Nipa y Cadjan",
+          "detail": "Estética tropical auténtica con 15–20+ años de vida útil y mantenimiento mínimo."
+        }
+      ]
+    },
+    "relatedInCategory": "Más sistemas de {category}",
+    "whereUsed": "Dónde se utiliza"
   },
   "cbm": {
     "title": "Calculadora CBM y envío",
@@ -136,23 +170,75 @@
     "dragHint": "Arrastre para comparar"
   },
   "projects": {
-    "title": "Proyectos de Instalación de Paja | PalmGrass Pro",
-    "description": "Proyectos de instalación de paja en todo el mundo — resorts, hoteles, villas sobre el agua y parques temáticos. Casos reales de cubiertas de paja.",
+    "title": "Proyectos de Paja Sintética en Resorts | 100Tiki",
+    "description": "Casos reales de techos de paja sintética en villas sobre el agua, clubes de playa, restaurantes y hoteles en más de 50 países.",
     "region": "Región",
     "heading": "Proyectos de Instalación de Paja",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Entregas en entornos costeros exigentes",
+      "body": "Cada envío incluye trazabilidad de lote de color, planos de montaje y cronograma de carga en contenedor.",
+      "items": [
+        {
+          "term": "Villas sobre el agua",
+          "detail": "Módulos HDPE ligeros que reducen la carga estructural en muelles y resisten la corrosión marina."
+        },
+        {
+          "term": "Restaurantes y bares frente al mar",
+          "detail": "Retardante de llama integrado en el polímero para superar inspecciones de seguridad hotelera."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Solicite muestras y fichas de referencia",
+      "body": "Indíquenos pendiente, velocidad de viento y tono deseado para recibir presupuesto en 24 horas.",
+      "items": [
+        {
+          "term": "Envío rápido de muestras",
+          "detail": "Cajas de muestras enviadas por mensajería internacional para aprobación de arquitectura."
+        },
+        {
+          "term": "Dossier de licitación",
+          "detail": "Fichas técnicas, cálculo CBM, planos de fijación e informes de ensayo de fuego y UV."
+        }
+      ]
+    },
+    "h1": "Instalaciones globales de cubiertas de paja sintética"
   },
   "blog": {
-    "title": "Blog sobre Paja Artificial | PalmGrass Pro",
-    "description": "Blog sobre paja artificial — noticias, guías y consejos sobre cubiertas de paja sintética y palmeras artificiales de PalmGrass Pro.",
+    "title": "Blog Técnico de Paja Sintética | 100Tiki",
+    "description": "Artículos técnicos sobre paja HDPE antihuracán Clase A, resistencia UV ASTM G154, normativa ignífuga e importación mayorista.",
     "readMore": "Leer más",
     "backToList": "Volver al blog",
     "heading": "Blog sobre Paja Artificial",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Temas clave para compradores de resorts",
+      "body": "Nuestro equipo de ingeniería comparte criterios prácticos basados en licitaciones reales del sector hotelero.",
+      "items": [
+        {
+          "term": "Ciencia de materiales y UV",
+          "detail": "Por qué el HDPE virgen con HALS supera a los plásticos reciclados y a la palma natural."
+        },
+        {
+          "term": "Planificación marítima y CBM",
+          "detail": "Calcule cartones, ocupación de contenedores 20’/40’HC y plazos antes del montaje."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "¿Necesita asesoramiento para su proyecto?",
+      "body": "Escriba a sales@100tiki.com o contáctenos por WhatsApp al +1 (786) 408-2951.",
+      "items": [
+        {
+          "term": "Cálculo sobre planos",
+          "detail": "Envíe planos PDF o CAD para recibir el despiece exacto de paneles y cumbreras en 24 horas."
+        },
+        {
+          "term": "Igualación de color OEM",
+          "detail": "Tonos personalizados para integrarse con edificios existentes en ampliaciones de resorts."
+        }
+      ]
+    },
+    "h1": "Blog técnico y guías de compra de paja sintética"
   },
   "about": {
     "title": "Sobre el Fabricante de Paja Sintética | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "Sobre el fabricante de paja sintética"
   },
   "contact": {
-    "title": "Contactar Fabricante de Cubiertas de Paja | PalmGrass Pro",
-    "description": "Contacte al fabricante de cubiertas de paja PalmGrass Pro para consultas mayoristas, pedidos personalizados y cotizaciones directas de fábrica.",
+    "title": "Contactar Fabricante de Paja Sintética | 100Tiki",
+    "description": "Contacte a 100Tiki en sales@100tiki.com o WhatsApp +1 (786) 408-2951 para presupuestos FOB y muestras de paja HDPE Clase A.",
     "formTitle": "Enviar consulta",
     "name": "Nombre",
     "email": "Correo",
@@ -228,9 +314,35 @@
     "addressLabel": "Dirección",
     "chatWhatsApp": "WhatsApp",
     "heading": "Contactar Fabricante de Cubiertas de Paja",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Qué incluir en su solicitud de cotización",
+      "body": "Con cuatro datos clave preparamos una cotización FOB precisa y un plan de carga en 24 horas.",
+      "items": [
+        {
+          "term": "Área y pendiente de cubierta",
+          "detail": "Superficie aproximada en m², pendiente y metros lineales de cumbreras y limatesas."
+        },
+        {
+          "term": "Requisitos de fuego y viento",
+          "detail": "Indique ASTM E84 Clase A / UL 94 V-0, DIN 4102-1 B1 y ráfagas costeras de diseño (hasta 140 mph)."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Canales directos de exportación",
+      "body": "Atención directa desde fábrica sin márgenes de intermediarios.",
+      "items": [
+        {
+          "term": "Correo comercial",
+          "detail": "sales@100tiki.com — envíe planos, mediciones y pliegos para respuesta técnica en 24 h."
+        },
+        {
+          "term": "WhatsApp Exportación",
+          "detail": "+1 (786) 408-2951 — coordinación rápida de muestras y embarques."
+        }
+      ]
+    },
+    "h1": "Solicite cotización directa de fábrica en paja sintética"
   },
   "footer": {
     "quickLinks": "Enlaces",
@@ -240,13 +352,19 @@
     "tagline": "Cubiertas de paja sintética directas de fábrica para resorts, hoteles y villas.",
     "readyTitle": "¿Listo para empezar tu proyecto?",
     "readyBody": "Envíenos el área de cubierta y el calendario: respondemos con presupuesto FOB en 24 horas.",
-    "blurb": "Blurb",
+    "blurb": "Fabricante directo de sistemas de cubierta en paja sintética HDPE antihuracán Clase A y perfiles regionales para resorts, hoteles y contratistas en todo el mundo.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Chatear por WhatsApp",
-    "defaultMessage": "Hola, me interesan sus palmas artificiales. Por favor envíenme una cotización."
+    "tooltip": "Consulta rápida por WhatsApp o correo",
+    "defaultMessage": "Hola equipo de 100Tiki, deseo solicitar una cotización directa de fábrica de paja sintética.",
+    "quickTitle": "Consulta rápida",
+    "quickSubtitle": "Exportación directa para hoteles y contratistas. Cotización FOB en 24 h.",
+    "emailDirect": "Correo de exportación",
+    "openRfq": "Abrir formulario RFQ completo",
+    "responseSla": "Respuesta habitual en 2–24 h · sales@100tiki.com",
+    "closeLabel": "Cerrar tarjeta de consulta rápida"
   },
   "validation": {
     "required": "Campo obligatorio",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Traducción del navegador detectada",
-    "message": "La traducción de Chrome puede romper páginas interactivas. Use el selector EN / RU / ES en la barra superior.",
+    "message": "La traducción automática del navegador puede alterar las calculadoras. Utilice nuestro selector de 8 idiomas en la barra superior.",
     "dismiss": "Cerrar"
   }
 }

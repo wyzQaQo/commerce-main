@@ -18,6 +18,7 @@ import {
 import {
   getProductBySlug,
   getLocalized,
+  pickLocalized,
   getCategoryById,
   getSiblingProducts,
   getRelatedProducts,
@@ -50,17 +51,20 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return {};
-  const name = getLocalized(product.name, locale as Locale);
-  const description = getLocalized(product.shortDescription, locale as Locale);
+  const loc = locale as Locale;
+  const name = getLocalized(product.name, loc);
+  const seo = product.seo?.[loc];
+  const description =
+    seo?.metaDescription ?? getLocalized(product.shortDescription, loc);
   const keywordsRaw = product.seoKeywords
-    ? getLocalized(product.seoKeywords, locale as Locale)
+    ? getLocalized(product.seoKeywords, loc)
     : '';
   const keywords = keywordsRaw
     ? keywordsRaw.split(',').map((k) => k.trim()).filter(Boolean)
     : undefined;
 
   return buildMetadata({
-    title: name,
+    title: seo?.title ?? name,
     description,
     path: `/products/${slug}`,
     locale,
@@ -116,10 +120,12 @@ export default async function ProductDetailPage({
     description: getLocalized(c.description, loc)
   }));
 
-  // GEO fields — every product carries all three (see _audit/enrich_palmgrass_products.py).
-  const answerLead = product.answer_lead
-    ? getLocalized(product.answer_lead, loc)
-    : description;
+  const seo = product.seo?.[loc];
+  const imageAlt = product.imageAlt ? getLocalized(product.imageAlt, loc) : name;
+
+  // GEO fields — localized copy per product.
+  const answerLead = pickLocalized(product.answer_lead, loc)
+    ?? (product.answer_lead ? getLocalized(product.answer_lead, loc) : description);
   const useCases = (product.use_cases ?? []).map((uc) => ({
     scenario: getLocalized(uc.scenario, loc),
     detail: getLocalized(uc.detail, loc)
@@ -136,19 +142,20 @@ export default async function ProductDetailPage({
       }
     : null;
 
-  // H1 = product name + core category word, unless the name already carries it.
+  // H1 = seo.h1 override, or product name + core category word.
   const categoryInName =
     categoryName.length > 0 &&
     name.toLowerCase().includes(categoryName.toLowerCase());
-  const h1 = categoryName && !categoryInName ? `${name} — ${categoryName}` : name;
+  const h1 =
+    seo?.h1 ??
+    (categoryName && !categoryInName ? `${name} — ${categoryName}` : name);
 
-  // The spec table mirrors the specs field and adds the packaging data the
-  // page already computes for the CBM calculator.
+  // The spec table mirrors the specs field and adds packaging data in cm (fixed from mm).
   const specRows = [
     ...specs,
     {
       label: t('specCartonSize'),
-      value: `${product.packaging.lengthCm} × ${product.packaging.widthCm} × ${product.packaging.heightCm} mm`
+      value: `${product.packaging.lengthCm} × ${product.packaging.widthCm} × ${product.packaging.heightCm} cm`
     },
     { label: t('specCartonWeight'), value: `${product.packaging.weightKg} kg` },
     {
@@ -274,7 +281,11 @@ export default async function ProductDetailPage({
 
         <div className="grid gap-10 lg:grid-cols-2">
           <div className="space-y-8">
-            <ProductGallery images={product.images} alt={name} />
+            <ProductGallery
+              images={product.images}
+              alt={imageAlt}
+              backdrop={product.imageBackdrop}
+            />
           </div>
 
           <div>
@@ -337,7 +348,7 @@ export default async function ProductDetailPage({
         </section>
 
         {comparison && (
-          <section className="mt-14">
+          <section className="cv-section mt-14">
             <h2 className="mb-2 text-2xl font-bold">{t('comparisonTitle')}</h2>
             <p className="mb-4 max-w-3xl text-sm text-muted-foreground">
               {t('comparisonLead', {
@@ -354,7 +365,22 @@ export default async function ProductDetailPage({
           </section>
         )}
 
-        <section className="mt-14">
+        {seo?.blocks && seo.blocks.length > 0 && (
+          <div className="cv-section mt-14 space-y-10">
+            {seo.blocks.map((block) => (
+              <section key={block.heading} className="max-w-3xl space-y-3">
+                <h2 className="text-2xl font-bold">{block.heading}</h2>
+                {block.paragraphs.map((para, idx) => (
+                  <p key={idx} className="text-sm leading-relaxed text-muted-foreground">
+                    {para}
+                  </p>
+                ))}
+              </section>
+            ))}
+          </div>
+        )}
+
+        <section className="cv-section mt-14">
           <h2 className="mb-6 text-2xl font-bold">{t('descriptionTitle')}</h2>
           <ProductDetailTabs
             description={description}
@@ -362,15 +388,24 @@ export default async function ProductDetailPage({
             installationGuide={installationGuide}
             certifications={certifications}
           />
+          <details className="mwg-details mt-6 rounded-xl border border-sky-200/80 bg-sky-50/40 px-5 py-4">
+            <summary className="cursor-pointer font-semibold text-brand-navy">
+              {t('installTitle')} &amp; {t('packagingTitle')}
+            </summary>
+            <div className="mt-3 space-y-2 text-sm text-muted-foreground">
+              <p>{t('specCartonSize')}: {product.packaging.lengthCm} × {product.packaging.widthCm} × {product.packaging.heightCm} cm ({cartonCbm(product.packaging).toFixed(3)} m³ · {product.packaging.weightKg} kg)</p>
+              <p>{t('specPanelsPerCarton')}: {product.packaging.piecesPerCarton}</p>
+            </div>
+          </details>
         </section>
 
-        <section className="mt-14">
+        <section className="cv-section mt-14">
           <h2 className="mb-6 text-2xl font-bold">{t('containerTitle')}</h2>
           <CbmCalculator packaging={product.packaging} />
         </section>
 
         {related.length > 0 && (
-          <section className="mt-16">
+          <section className="cv-section mt-16">
             <h2 className="mb-6 text-2xl font-bold">{t('related')}</h2>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {related.map((p) => (
@@ -381,7 +416,7 @@ export default async function ProductDetailPage({
         )}
 
         {siblings.length > 0 && (
-          <section className="mt-12">
+          <section className="cv-section mt-12">
             <h2 className="mb-3 text-2xl font-bold">
               {t('relatedInCategory', {
                 category: categoryName || t('breadcrumbProducts')
@@ -423,12 +458,12 @@ export default async function ProductDetailPage({
         )}
       </div>
 
-      <section className="mt-12">
-        <h2 className="mb-3 text-2xl font-bold">Buyer guides</h2>
+      <section className="cv-section container mt-12">
+        <h2 className="mb-3 text-2xl font-bold">{t('buyerGuides')}</h2>
         <PillarLinks locale={loc} />
       </section>
 
-      <div className="mt-16">
+      <div className="cv-section mt-16">
         <FaqSectionServer locale={loc} />
       </div>
     </div>

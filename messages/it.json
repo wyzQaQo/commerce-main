@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Produttore di coperture in paglia sintetica",
-    "description": "Produttore di coperture in paglia sintetica direct dalla fabbrica: pannelli in palma, nipa, cadjan, canna e paglia per resort, hotel e ville. All'ingrosso e OEM.",
+    "title": "100Tiki | Paglia Sintetica HDPE Classe A Anti-Uragano",
+    "description": "Produttore diretto di paglia sintetica HDPE Classe A (140 mph), palma, nipa e cadjan per resort, hotel e ville costiere. OEM e FOB.",
     "keywords": "paglia sintetica, paglia artificiale palma, paglia nipa, tetto cadjan, B2B all'ingrosso, paglia ignifuga, roofing resort"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Linee di prodotti in paglia",
-    "categoriesSubtitle": "Sei profili regionali per resort, palapa, capanne tiki ed eco-lodge",
+    "categoriesSubtitle": "Sette profili tecnici e regionali — incluso HDPE costiero Classe A 140 mph",
     "viewCategory": "Vedi linea",
     "statsTitle": "Perché scegliere PalmGrass Pro",
     "featuredTitle": "Pannelli in paglia in evidenza",
@@ -34,12 +34,12 @@
     "aboutText": "Produttore con sede a Guangzhou specializzato in coperture in paglia sintetica per hotel, resort, parchi a tema ed eco-turismo. Forniamo profili ignifughi in palma, nipa, cadjan, canna e paglia ad appaltatori in oltre 50 paesi con dimensioni OEM, supporto tecnico e preventivi in 24 ore.",
     "learnMore": "Scopri di più",
     "viewAllProducts": "Vedi tutti i prodotti",
-    "aboutLink": "About Link"
+    "aboutLink": "Scopri il nostro stabilimento"
   },
   "products": {
-    "title": "Pannelli e coperture in paglia sintetica | PalmGrass Pro",
-    "h1": "Coperture e pannelli in paglia sintetica",
-    "description": "Sfoglia pannelli in paglia sintetica direct dalla fabbrica — palma, nipa, cadjan, canna, paglia e makuti. Opzioni ignifughe, dimensioni OEM, prezzi all'ingrosso.",
+    "title": "Paglia Sintetica e Sistemi HDPE Classe A | 100Tiki",
+    "h1": "Pannelli in Paglia Sintetica e Sistemi HDPE Costieri Classe A",
+    "description": "Paglia sintetica diretta dalla fabbrica: HDPE anti-uragano 140 mph Classe A, palma, nipa, cadjan, canna e makuti. OEM e prezzi FOB.",
     "filterCategory": "Categoria",
     "filterBrand": "Marchio",
     "filterPrice": "Fascia di prezzo",
@@ -67,18 +67,18 @@
     "noSpecs": "Nessuna specifica elencata.",
     "heading": "Pannelli e coperture in paglia sintetica",
     "listHeading": "Gamma di pannelli in paglia sintetica",
-    "buyerGuides": "Guide per gli acquirenti",
+    "buyerGuides": "Guide tecniche per acquirenti",
     "specCartonSize": "Dimensione cartone",
     "specCartonWeight": "Peso cartone",
     "specPanelsPerCarton": "Pannelli per cartone",
     "specCartonVolume": "Volume cartone",
     "specPriceBand": "Fascia di prezzo",
-    "priceUnit": "per m²",
+    "priceUnit": "a pannello",
     "breadcrumbHome": "Home",
     "breadcrumbProducts": "Prodotti",
-    "faqWhereUsed": "Dove si usa questo prodotto?",
-    "faqLifespan": "Quanto dura?",
-    "faqFireRating": "Quale classe di resistenza al fuoco?",
+    "faqWhereUsed": "Dove può essere installato {name}?",
+    "faqLifespan": "Quanto dura {name} all’esterno?",
+    "faqFireRating": "Quale classe di reazione al fuoco ha {name}?",
     "faqMoq": "Qual è l'ordine minimo?",
     "faqInstall": "Come si installa?",
     "faqSample": "Posso ordinare un campione?",
@@ -92,18 +92,52 @@
     "certTitle": "Certificazioni",
     "compareTitle": "Paglia sintetica vs naturale",
     "useCasesTitle": "Applicazioni tipiche",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Introduzione",
-    "comparisonTitle": "Comparison Titolo",
-    "containerTitle": "Container Titolo",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Titolo",
-    "environmentsLead": "Per ambienti costieri, alto UV e umidità.",
-    "faqMaintenance": "Quanta manutenzione richiede?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "Dove si usa"
+    "browseCategory": "Esplora tutta la linea {category}",
+    "comparisonLead": "Confronto tecnico tra {ours} e {alternative}:",
+    "comparisonTitle": "Paglia sintetica vs naturale",
+    "containerTitle": "Imballaggio e carico container (CBM)",
+    "coreParameters": "Parametri tecnici principali",
+    "descriptionTitle": "Dettagli tecnici e installazione",
+    "environmentsLead": "Ambienti alberghieri e costieri consigliati per {name}:",
+    "faqMaintenance": "Quale manutenzione richiede {name}?",
+    "guide": {
+      "title": "Come specificare coperture commerciali in paglia sintetica",
+      "body": "Architetti e general contractor valutano la paglia sintetica su quattro parametri misurabili: reazione al fuoco, resistenza al vento, stabilità UV e logistica container.",
+      "items": [
+        {
+          "term": "Conformità antincendio (Classe A e B1)",
+          "detail": "Scelga HDPE vergine ignifugo integrale ASTM E84 Classe A / UL 94 V-0 oppure DIN 4102-1 Classe B1."
+        },
+        {
+          "term": "Ancoraggio anti-uragano 140 mph",
+          "detail": "Nelle aree costiere esposte abbini i pannelli HDPE ai profili in acciaio inox 316L e ai kit colmo/gronda."
+        },
+        {
+          "term": "Salsedine e resistenza UV",
+          "detail": "L’HDPE vergine con stabilizzatori HALS supera ASTM B117 e ASTM G154 3.000 h con ΔE < 3."
+        },
+        {
+          "term": "Imballaggio export e MOQ",
+          "detail": "Cartoni pallettizzati FOB Guangzhou con volume CBM verificato; un container da 20 piedi carica ca. 1.500–2.000 m²."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Abbinare i profili all’architettura del resort",
+      "body": "Richieda cofanetti campione prima della produzione in serie per l’approvazione progettuale.",
+      "items": [
+        {
+          "term": "HDPE Costiero Anti-Uragano Classe A",
+          "detail": "Ideale per tiki bar fronte mare, palapa e ville sull’acqua esposte a raffiche intense."
+        },
+        {
+          "term": "Profili Palma, Nipa e Cadjan",
+          "detail": "Estetica tropicale autentica con durata di 15–20+ anni e manutenzione minima."
+        }
+      ]
+    },
+    "relatedInCategory": "Altri sistemi {category}",
+    "whereUsed": "Ambiti di applicazione"
   },
   "cbm": {
     "title": "Calcolatore CBM e spedizione",
@@ -136,23 +170,75 @@
     "dragHint": "Trascina il cursore per confrontare"
   },
   "projects": {
-    "title": "Progetti di installazione in paglia sintetica | PalmGrass Pro",
-    "description": "Esplora progetti di installazione in paglia sintetica in tutto il mondo: resort, hotel, ville sull'acqua e parchi a tema. Vedi casi reali di coperture in paglia.",
+    "title": "Progetti di Paglia Sintetica per Resort | 100Tiki",
+    "description": "Progetti realizzati in paglia sintetica per ville sull’acqua, beach club, ristoranti costieri e hotel in oltre 50 paesi.",
     "region": "Regione",
     "heading": "Progetti di installazione in paglia sintetica",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Forniture in climi costieri impegnativi",
+      "body": "Ogni spedizione include tracciabilità del lotto colore, disegni di posa e piano di carico container.",
+      "items": [
+        {
+          "term": "Ville sull’acqua",
+          "detail": "Moduli HDPE leggeri che riducono i carichi sui pontili resistendo agli spruzzi marini continui."
+        },
+        {
+          "term": "Ristoranti e locali sul mare",
+          "detail": "Formulazioni ignifughe integrate nella massa per superare le verifiche di sicurezza."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Richieda campioni e schede progetto",
+      "body": "Ci invii pendenza del tetto, zona di vento e tonalità desiderata per ricevere un preventivo entro 24 ore.",
+      "items": [
+        {
+          "term": "Spedizione rapida campioni",
+          "detail": "Cofanetti campionari spediti via corriere internazionale per l’approvazione architettonica."
+        },
+        {
+          "term": "Documentazione gara d’appalto",
+          "detail": "Schede SKU, calcolo CBM, schemi di fissaggio e rapporti di prova fuoco/UV."
+        }
+      ]
+    },
+    "h1": "Installazioni globali di coperture in paglia sintetica"
   },
   "blog": {
-    "title": "Blog sulla paglia artificiale | PalmGrass Pro",
-    "description": "Blog sulla paglia artificiale: approfondimenti sul settore della paglia sintetica, guide all'acquisto, resistenza ai raggi UV e suggerimenti per ordini all'ingrosso da PalmGrass Pro.",
+    "title": "Blog Tecnico Paglia Sintetica | 100Tiki",
+    "description": "Approfondimenti tecnici su paglia HDPE anti-uragano Classe A, test UV ASTM G154, certificazioni antincendio e ordini container.",
     "readMore": "Leggi di più",
     "backToList": "Torna al blog",
     "heading": "Blog e news sulla paglia artificiale",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Temi chiave per progettisti di resort",
+      "body": "Il nostro team tecnico condivide indicazioni pratiche tratte da gare alberghiere internazionali.",
+      "items": [
+        {
+          "term": "Scienza dei materiali e UV",
+          "detail": "Perché l’HDPE vergine con HALS supera le plastiche riciclate e la paglia naturale."
+        },
+        {
+          "term": "Pianificazione marittima e CBM",
+          "detail": "Calcoli in anticipo cartoni, riempimento container 20’/40’HC e tempi di cantiere."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Desidera una consulenza dedicata?",
+      "body": "Scriva a sales@100tiki.com o ci contatti su WhatsApp al +1 (786) 408-2951.",
+      "items": [
+        {
+          "term": "Computo metrico da disegni",
+          "detail": "Invii file PDF o CAD per il calcolo di pannelli, colmi e gronde entro 24 ore."
+        },
+        {
+          "term": "Abbinamento colore OEM",
+          "detail": "Tonalità personalizzate per integrarsi con le strutture esistenti del resort."
+        }
+      ]
+    },
+    "h1": "Blog tecnico e guide all’acquisto per paglia sintetica"
   },
   "about": {
     "title": "Informazioni sul produttore di paglia sintetica | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "Informazioni sul produttore di paglia sintetica"
   },
   "contact": {
-    "title": "Contatta il produttore di coperture in paglia | PalmGrass Pro",
-    "description": "Contatta il produttore di coperture in paglia PalmGrass Pro per richieste all'ingrosso di paglia sintetica, ordini personalizzati e preventivi direct dalla fabbrica. Risposta entro 24 ore.",
+    "title": "Contatta il Produttore Paglia Sintetica | 100Tiki",
+    "description": "Contatti 100Tiki a sales@100tiki.com o WhatsApp +1 (786) 408-2951 per preventivi FOB e campioni di paglia HDPE Classe A.",
     "formTitle": "Invia richiesta",
     "name": "Nome e cognome",
     "email": "Indirizzo email",
@@ -228,9 +314,35 @@
     "addressLabel": "Indirizzo",
     "chatWhatsApp": "Chatta su WhatsApp",
     "heading": "Contatta il produttore di coperture in paglia",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Dati utili per il suo preventivo",
+      "body": "Quattro informazioni chiave consentono al nostro ufficio export di inviare una quotazione FOB entro 24 ore.",
+      "items": [
+        {
+          "term": "Superficie e pendenza del tetto",
+          "detail": "Area stimata in m², inclinazione e metri lineari di colmi e displuvi."
+        },
+        {
+          "term": "Requisiti antincendio e vento",
+          "detail": "Specifichi ASTM E84 Classe A / UL 94 V-0, DIN 4102-1 B1 e velocità del vento costiero (fino a 140 mph)."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Canali diretti export",
+      "body": "Contatto diretto con lo stabilimento senza intermediari.",
+      "items": [
+        {
+          "term": "Email vendite",
+          "detail": "sales@100tiki.com — per disegni tecnici, computi e gare d’appalto."
+        },
+        {
+          "term": "WhatsApp Export Desk",
+          "detail": "+1 (786) 408-2951 — coordinamento rapido campioni e spedizioni."
+        }
+      ]
+    },
+    "h1": "Richieda un preventivo diretto dalla fabbrica"
   },
   "footer": {
     "quickLinks": "Collegamenti rapidi",
@@ -240,13 +352,19 @@
     "tagline": "Coperture in paglia sintetica direttamente dalla fabbrica per resort, hotel e ville.",
     "readyTitle": "Pronto per avviare il tuo progetto?",
     "readyBody": "Inviaci superficie del tetto e tempistiche: rispondiamo con un preventivo FOB entro 24 ore.",
-    "blurb": "Blurb",
+    "blurb": "Produttore diretto di sistemi di copertura in paglia sintetica HDPE anti-uragano Classe A e profili regionali per resort, hotel e contractor nel mondo.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Chatta con noi su WhatsApp",
-    "defaultMessage": "Ciao, sono interessato ai vostri prodotti in paglia artificiale. Inviatemi un preventivo."
+    "tooltip": "Richiesta rapida via WhatsApp o email",
+    "defaultMessage": "Buongiorno team 100Tiki, vorrei richiedere un preventivo diretto per coperture in paglia sintetica.",
+    "quickTitle": "Preventivo rapido",
+    "quickSubtitle": "Ufficio export diretto per resort e contractor. Preventivo FOB in 24 h.",
+    "emailDirect": "Email ufficio export",
+    "openRfq": "Apri modulo RFQ completo",
+    "responseSla": "Risposta media in 2–24 h · sales@100tiki.com",
+    "closeLabel": "Chiudi scheda contatto rapido"
   },
   "validation": {
     "required": "Questo campo è obbligatorio",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Rilevata traduzione del browser",
-    "message": "La traduzione di Chrome può danneggiare le pagine interattive. Per un'esperienza stabile, usa il selettore EN / RU / ES / IT nella navigazione superiore.",
+    "message": "La traduzione automatica del browser può interferire con i calcolatori. Utilizzi il selettore a 8 lingue in alto.",
     "dismiss": "Ignora"
   }
 }

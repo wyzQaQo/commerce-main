@@ -12,8 +12,8 @@ export async function AboutSection() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <div className="relative aspect-[4/3] overflow-hidden rounded-lg shadow-card">
             <Image
-              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"
-              alt="PalmGrass factory"
+              src="/images/factory/factory-01.jpg"
+              alt="PalmGrass Pro synthetic thatch manufacturing workshop"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"

@@ -65,6 +65,13 @@ export function calculateShipping(
 
 /** Default packaging by category for B2B synthetic thatch panels */
 export const PACKAGING_BY_CATEGORY: Record<string, PackagingSpec> = {
+  'cat-hurricane': {
+    lengthCm: 54,
+    widthCm: 44,
+    heightCm: 40,
+    weightKg: 14.5,
+    piecesPerCarton: 10
+  },
   'cat-palm': {
     lengthCm: 52,
     widthCm: 42,

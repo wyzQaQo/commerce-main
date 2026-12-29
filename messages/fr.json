@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Fabricant de toitures en chaume synthétique",
-    "description": "Fabricant de toitures en chaume synthétique en direct usine — panneaux palmier, nipa, cadjan, roseau et paille pour resorts, hôtels et villas. Gros et OEM.",
+    "title": "100Tiki | Chaume Synthétique HDPE Classe A Anti-Ouragan",
+    "description": "Fabricant direct de chaume synthétique HDPE Classe A (140 mph), palmier, nipa et cadjan pour resorts, hôtels et villas côtières.",
     "keywords": "chaume synthétique, chaume de palme artificiel, toiture nipa, toit cadjan, gros B2B, chaume ignifuge, toiture de resort"
   },
   "nav": {
@@ -21,7 +21,7 @@
   },
   "home": {
     "categoriesTitle": "Gammes de chaume",
-    "categoriesSubtitle": "Six profils régionaux pour resorts, palapas, tiki huts et écolodges",
+    "categoriesSubtitle": "Sept profils techniques et régionaux — dont le HDPE côtier Classe A 140 mph",
     "viewCategory": "Voir la gamme",
     "statsTitle": "Pourquoi choisir PalmGrass Pro",
     "featuredTitle": "Panneaux de chaume en vedette",
@@ -34,12 +34,12 @@
     "aboutText": "Fabricant basé à Guangzhou, spécialisé dans les toitures en chaume synthétique pour hôtels, resorts, parcs à thème et écotourisme. Nous fournissons des profils palmier, nipa, cadjan, roseau et paille ignifuges aux contractors de plus de 50 pays, avec tailles OEM, support technique et devis sous 24 h.",
     "learnMore": "En savoir plus",
     "viewAllProducts": "Voir tous les produits",
-    "aboutLink": "About Link"
+    "aboutLink": "Découvrir notre usine"
   },
   "products": {
-    "title": "Panneaux & toitures en chaume synthétique | PalmGrass Pro",
-    "h1": "Panneaux et toitures en chaume synthétique",
-    "description": "Découvrez les panneaux de chaume synthétique en direct usine — palmier, nipa, cadjan, roseau, paille et makuti. Options ignifuges, tailles OEM, prix de gros.",
+    "title": "Chaume Synthétique & HDPE Classe A | 100Tiki",
+    "h1": "Panneaux de Chaume Synthétique & Systèmes HDPE Classe A",
+    "description": "Chaume synthétique direct usine : HDPE anti-ouragan 140 mph Classe A, palmier, nipa, cadjan, roseau et makuti. OEM et prix FOB.",
     "filterCategory": "Catégorie",
     "filterBrand": "Marque",
     "filterPrice": "Fourchette de prix",
@@ -67,18 +67,18 @@
     "noSpecs": "Aucune spécification répertoriée.",
     "heading": "Panneaux & toitures en chaume synthétique",
     "listHeading": "Gamme de panneaux en chaume synthétique",
-    "buyerGuides": "Guides d'achat",
+    "buyerGuides": "Guides techniques acheteurs",
     "specCartonSize": "Taille du carton",
     "specCartonWeight": "Poids du carton",
     "specPanelsPerCarton": "Panneaux par carton",
     "specCartonVolume": "Volume du carton",
     "specPriceBand": "Fourchette de prix",
-    "priceUnit": "par m²",
+    "priceUnit": "par panneau",
     "breadcrumbHome": "Accueil",
     "breadcrumbProducts": "Produits",
-    "faqWhereUsed": "Où ce produit est-il utilisé ?",
-    "faqLifespan": "Quelle est sa durée de vie ?",
-    "faqFireRating": "Quel classement au feu s'applique ?",
+    "faqWhereUsed": "Où installer {name} ?",
+    "faqLifespan": "Quelle est la durée de vie de {name} ?",
+    "faqFireRating": "Quel classement feu s’applique à {name} ?",
     "faqMoq": "Quelle est la quantité minimale de commande ?",
     "faqInstall": "Comment s'installe-t-il ?",
     "faqSample": "Puis-je commander un échantillon ?",
@@ -92,18 +92,52 @@
     "certTitle": "Certifications",
     "compareTitle": "Chaume synthétique vs naturel",
     "useCasesTitle": "Applications courantes",
-    "browseCategory": "Browse Category",
-    "comparisonLead": "Comparison Introduction",
-    "comparisonTitle": "Comparison Titre",
-    "containerTitle": "Container Titre",
-    "coreParameters": "Core Parameters",
-    "descriptionTitle": "Description Titre",
-    "environmentsLead": "Conçu pour les environnements côtiers, à fort UV et humides.",
-    "faqMaintenance": "Quel entretien nécessite-t-il ?",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "relatedInCategory": "Related In Category",
-    "whereUsed": "Où il est utilisé"
+    "browseCategory": "Parcourir toute la gamme {category}",
+    "comparisonLead": "Comparaison technique entre {ours} et {alternative} :",
+    "comparisonTitle": "Chaume synthétique vs naturel",
+    "containerTitle": "Conditionnement et chargement conteneur (CBM)",
+    "coreParameters": "Paramètres techniques clés",
+    "descriptionTitle": "Détails techniques et pose",
+    "environmentsLead": "Environnements hôteliers et côtiers recommandés pour {name} :",
+    "faqMaintenance": "Quel entretien nécessite {name} ?",
+    "guide": {
+      "title": "Comment spécifier une toiture en chaume synthétique",
+      "body": "Les architectes et maîtres d’œuvre évaluent le chaume synthétique sur quatre critères mesurables : classement feu, tenue au vent côtier, résistance UV et logistique conteneur.",
+      "items": [
+        {
+          "term": "Conformité incendie (Classe A & B1)",
+          "detail": "Choisissez le HDPE vierge ignifugé intégral ASTM E84 Classe A / UL 94 V-0 ou DIN 4102-1 Classe B1 selon votre réglementation."
+        },
+        {
+          "term": "Résistance cyclonique 140 mph",
+          "detail": "En zone exposée, associez les panneaux HDPE aux rails inox marin 316L et kits de faîtage/rive anti-arrachement."
+        },
+        {
+          "term": "Embruns salins et stabilité UV",
+          "detail": "Le HDPE vierge stabilisé HALS résiste aux essais ASTM B117 (brouillard salin) et ASTM G154 3 000 h (ΔE < 3)."
+        },
+        {
+          "term": "Logistique export et MOQ",
+          "detail": "Cartons palettisés FOB Guangzhou avec volume CBM vérifié ; un conteneur 20 pieds charge env. 1 500 à 2 000 m²."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Adapter le profil à l’architecture du resort",
+      "body": "Commandez des coffrets d’échantillons teintés avant lancement de production pour validation architecturale.",
+      "items": [
+        {
+          "term": "Chaume HDPE Anti-Ouragan Classe A",
+          "detail": "Conçu pour bars tiki en front de mer, palapas caribéennes et villas sur pilotis exposées aux tempêtes."
+        },
+        {
+          "term": "Profils Palmier, Nipa et Cadjan",
+          "detail": "Esthétique tropicale authentique et durée de vie de 15 à 20+ ans sans rechaumage."
+        }
+      ]
+    },
+    "relatedInCategory": "Autres systèmes {category}",
+    "whereUsed": "Domaines d’application"
   },
   "cbm": {
     "title": "Calculateur CBM & expédition",
@@ -136,23 +170,75 @@
     "dragHint": "Glissez la poignée pour comparer"
   },
   "projects": {
-    "title": "Projets d'installation en chaume synthétique | PalmGrass Pro",
-    "description": "Explorez les projets d'installation en chaume synthétique dans le monde — resorts, hôtels, villas sur l'eau et parcs à thème. Études de cas réelles.",
+    "title": "Projets de Toitures en Chaume Synthétique | 100Tiki",
+    "description": "Installations de chaume synthétique pour villas sur pilotis, clubs de plage, restaurants côtiers et resorts dans plus de 50 pays.",
     "region": "Région",
     "heading": "Projets d'installation en chaume synthétique",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Livraison sur projets côtiers exigeants",
+      "body": "Chaque expédition inclut la traçabilité des lots couleur, les plans de pose et le plan de chargement conteneur.",
+      "items": [
+        {
+          "term": "Villas sur pilotis",
+          "detail": "Modules HDPE légers réduisant la charge sur les pilotis tout en résistant aux embruns marins permanents."
+        },
+        {
+          "term": "Restaurants et bars de plage",
+          "detail": "Formulations ignifugées dans la masse facilitant la conformité aux contrôles de sécurité."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Demander des échantillons et fiches références",
+      "body": "Transmettez votre pente de toit, zone de vent et teinte souhaitée pour recevoir un devis sous 24 heures.",
+      "items": [
+        {
+          "term": "Envoi express d’échantillons",
+          "detail": "Coffrets de nuanciers expédiés dans le monde entier pour validation par vos équipes."
+        },
+        {
+          "term": "Dossier technique appel d’offres",
+          "detail": "Fiches SKU, volumes CBM, schémas de fixation et rapports d’essais feu/UV sur demande."
+        }
+      ]
+    },
+    "h1": "Réalisations mondiales en chaume synthétique"
   },
   "blog": {
-    "title": "Blog du chaume artificiel | PalmGrass Pro",
-    "description": "Blog chaume artificiel — actualités du secteur, guides d'achat, résistance UV et conseils de commande en gros par PalmGrass Pro.",
+    "title": "Blog Technique Chaume Synthétique | 100Tiki",
+    "description": "Guides d’ingénierie sur le chaume HDPE anti-ouragan Classe A, les essais UV ASTM G154, le classement feu et l’import en gros.",
     "readMore": "Lire la suite",
     "backToList": "Retour au blog",
     "heading": "Blog & actualités du chaume artificiel",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Thématiques clés pour prescripteurs",
+      "body": "Nos ingénieurs partagent des conseils pratiques issus de projets hôteliers internationaux.",
+      "items": [
+        {
+          "term": "Matériaux et vieillissement UV",
+          "detail": "Comprendre l’avantage du HDPE vierge stabilisé HALS face aux plastiques recyclés et au chaume naturel."
+        },
+        {
+          "term": "Planification maritime et CBM",
+          "detail": "Anticiper les quantités de cartons, le taux de remplissage 20’/40’HC et les délais de chantier."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Besoin d’un chiffrage personnalisé ?",
+      "body": "Écrivez à sales@100tiki.com ou contactez-nous sur WhatsApp au +1 (786) 408-2951.",
+      "items": [
+        {
+          "term": "Métré sur plans",
+          "detail": "Envoyez vos plans PDF ou CAD pour obtenir le quantitatif panneaux, faîtages et rives sous 24 h."
+        },
+        {
+          "term": "Teintes OEM sur mesure",
+          "detail": "Reproduction des nuances vieillies ou dorées pour une intégration architecturale homogène."
+        }
+      ]
+    },
+    "h1": "Blog technique et conseils d’achat chaume synthétique"
   },
   "about": {
     "title": "À propos du fabricant de chaume synthétique | PalmGrass Pro",
@@ -202,8 +288,8 @@
     "h1": "À propos du fabricant de chaume synthétique"
   },
   "contact": {
-    "title": "Contact fabricant de toitures en chaume | PalmGrass Pro",
-    "description": "Contactez le fabricant PalmGrass Pro pour vos demandes de chaume synthétique en gros, commandes sur mesure et devis direct usine. Réponse sous 24 h.",
+    "title": "Contacter le Fabricant Chaume Synthétique | 100Tiki",
+    "description": "Contactez 100Tiki à sales@100tiki.com ou sur WhatsApp +1 (786) 408-2951 pour devis FOB, échantillons et systèmes HDPE Classe A.",
     "formTitle": "Envoyer la demande",
     "name": "Nom complet",
     "email": "Adresse e-mail",
@@ -228,9 +314,35 @@
     "addressLabel": "Adresse",
     "chatWhatsApp": "Discuter sur WhatsApp",
     "heading": "Contact fabricant de toitures en chaume",
-    "guide": "Guide",
-    "guide2": "Guide2",
-    "h1": "H1"
+    "guide": {
+      "title": "Informations utiles pour votre demande de devis",
+      "body": "Quatre éléments clés permettent à notre service export d’établir un devis FOB précis sous 24 heures.",
+      "items": [
+        {
+          "term": "Surface et pente de toiture",
+          "detail": "Surface estimée en m², angle de pente et longueurs de faîtages et arêtiers."
+        },
+        {
+          "term": "Exigences feu et vent",
+          "detail": "Indiquez ASTM E84 Classe A / UL 94 V-0, DIN 4102-1 B1 et vitesse de vent côtière (jusqu’à 140 mph)."
+        }
+      ]
+    },
+    "guide2": {
+      "title": "Accès direct au bureau export",
+      "body": "Échangez directement avec notre équipe usine sans intermédiaire.",
+      "items": [
+        {
+          "term": "E-mail commercial",
+          "detail": "sales@100tiki.com — envoyez plans, DPGF et cahiers des charges pour une réponse sous 24 h."
+        },
+        {
+          "term": "WhatsApp Export",
+          "detail": "+1 (786) 408-2951 — coordination rapide des échantillons et plannings conteneurs."
+        }
+      ]
+    },
+    "h1": "Demander un devis direct usine en chaume synthétique"
   },
   "footer": {
     "quickLinks": "Liens rapides",
@@ -240,13 +352,19 @@
     "tagline": "Toitures en chaume synthétique en direct usine pour resorts, hôtels et villas.",
     "readyTitle": "Prêt à démarrer votre projet ?",
     "readyBody": "Envoyez-nous la surface de toiture et le calendrier : nous répondons avec un devis FOB sous 24 heures.",
-    "blurb": "Blurb",
+    "blurb": "Fabricant direct de systèmes de toiture en chaume synthétique HDPE Classe A anti-ouragan et profils régionaux pour resorts et hôtels dans le monde entier.",
     "explore": "Explore",
     "exportDesk": "Export Desk"
   },
   "whatsapp": {
-    "tooltip": "Discutez avec nous sur WhatsApp",
-    "defaultMessage": "Bonjour, je suis intéressé par vos produits de gazon de palme artificiel. Merci de m'envoyer un devis."
+    "tooltip": "Demande rapide par WhatsApp ou e-mail",
+    "defaultMessage": "Bonjour l’équipe 100Tiki, je souhaite recevoir un devis direct usine pour du chaume synthétique.",
+    "quickTitle": "Devis rapide",
+    "quickSubtitle": "Bureau export direct pour hôtels et promoteurs. Devis FOB sous 24 h.",
+    "emailDirect": "Écrire au bureau export",
+    "openRfq": "Ouvrir le formulaire complet",
+    "responseSla": "Réponse habituelle sous 2 à 24 h · sales@100tiki.com",
+    "closeLabel": "Fermer la carte de contact rapide"
   },
   "validation": {
     "required": "Ce champ est obligatoire",
@@ -261,7 +379,7 @@
   },
   "translateGuard": {
     "title": "Traduction du navigateur détectée",
-    "message": "La traduction Chrome peut casser les pages interactives. Pour une expérience stable, utilisez le sélecteur EN / RU / ES / FR dans la navigation.",
+    "message": "La traduction automatique du navigateur peut perturber nos calculateurs. Veuillez utiliser le sélecteur 8 langues en haut de page.",
     "dismiss": "Fermer"
   }
 }
