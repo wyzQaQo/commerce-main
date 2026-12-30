@@ -20,7 +20,6 @@ export function ProductCard({ product, locale }: ProductCardProps) {
   const name = getLocalized(product.name, locale);
   const alt = product.imageAlt ? getLocalized(product.imageAlt, locale) : name;
   const image = product.images[0] ?? '/images/hero/hero-1.jpg';
-  const isWhiteBackdrop = product.imageBackdrop === 'white';
 
   return (
     <SpotlightCard className="product-card-hover flex h-full flex-col">
@@ -32,11 +31,7 @@ export function ProductCard({ product, locale }: ProductCardProps) {
           src={image}
           alt={alt}
           fill
-          className={
-            isWhiteBackdrop
-              ? 'object-contain p-3 mix-blend-multiply transition-transform duration-500 group-hover:scale-105'
-              : 'object-cover transition-transform duration-500 group-hover:scale-105'
-          }
+          className="object-cover transition-transform duration-500 group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 33vw, 25vw"
         />
         {product.featured && (

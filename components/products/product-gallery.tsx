@@ -10,9 +10,8 @@ interface ProductGalleryProps {
   backdrop?: 'white';
 }
 
-export function ProductGallery({ images, alt, backdrop }: ProductGalleryProps) {
+export function ProductGallery({ images, alt }: ProductGalleryProps) {
   const [active, setActive] = useState(0);
-  const isWhite = backdrop === 'white';
 
   return (
     <div className="space-y-4">
@@ -21,7 +20,7 @@ export function ProductGallery({ images, alt, backdrop }: ProductGalleryProps) {
           src={images[active]!}
           alt={alt}
           fill
-          className={isWhite ? 'object-contain p-4 mix-blend-multiply' : 'object-cover'}
+          className="object-cover"
           sizes="(max-width: 1024px) 100vw, 50vw"
           priority
         />
@@ -42,7 +41,7 @@ export function ProductGallery({ images, alt, backdrop }: ProductGalleryProps) {
                 src={img}
                 alt={`${alt} ${i + 1}`}
                 fill
-                className={isWhite ? 'object-contain p-1 mix-blend-multiply' : 'object-cover'}
+                className="object-cover"
                 sizes="80px"
               />
             </button>
