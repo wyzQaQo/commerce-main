@@ -54,30 +54,22 @@ function PillarBody({ pillar, loc }: { pillar: PillarPage; loc: Locale }) {
     if (!slugs || slugs.length === 0) return null;
     const targets = slugs
       .map((sl) => getProductBySlug(sl))
-      .filter(Boolean) as NonNullable<ReturnType<typeof getProductBySlug>>[];
+      .filter((t): t is NonNullable<typeof t> => Boolean(t));
     if (targets.length === 0) return null;
-    const names = targets.map((t) => getLocalized(t.name, loc));
-    const links = names.map(
-      (n, idx) => (
-        <Link
-          key={targets[idx].id}
-          href={`/products/${targets[idx].slug}`}
-          className="font-medium text-brand-ocean hover:underline"
-        >
-          {n}
-        </Link>
-      )
-    );
     return (
       <>
         {lead}{' '}
-        {links.map((l, idx) => (
-          <span key={idx}>
-            {l}
-            {idx < links.length - 1 ? ', ' : ''}
+        {targets.map((t, idx) => (
+          <span key={t.id}>
+            <Link
+              href={`/products/${t.slug}`}
+              className="font-medium text-brand-ocean hover:underline"
+            >
+              {getLocalized(t.name, loc)}
+            </Link>
+            {idx < targets.length - 1 ? ', ' : '.'}
           </span>
         ))}
-        .
       </>
     );
   }
