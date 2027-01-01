@@ -418,7 +418,6 @@ export function buildOrganizationJsonLd() {
     ],
     address: {
       '@type': 'PostalAddress',
-      streetAddress: CONTACT_ADDRESS,
       addressLocality: 'Guangzhou',
       addressRegion: 'Guangdong',
       addressCountry: 'CN'

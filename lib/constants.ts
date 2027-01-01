@@ -12,7 +12,7 @@ export const WHATSAPP_DISPLAY = '+1 (786) 408-2951';
 // without explicit env vars still match footer, contact page and JSON-LD.
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'sales@100tiki.com';
 export const CONTACT_PHONE = '+1 (786) 408-2951';
-export const CONTACT_ADDRESS = 'No. 88 Industrial Park Road, Guangzhou, Guangdong, China';
+export const CONTACT_ADDRESS = 'Guangzhou, Guangdong, China — Global OEM & Export Dispatch';
 export const PRODUCTS_PER_PAGE = 12;
 
 export function getWhatsAppUrl(message?: string) {
