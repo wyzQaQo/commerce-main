@@ -3,11 +3,11 @@ La industria hotelera recurre cada vez más a las palmeras artificiales para el 
 See also [Baldosa de paja makuti de coco para estructuras tropicales](/es/products/coconut-makuti-thatch-overlap-tile).
 
 ## Cero costos de mantenimiento
-Las palmeras reales requieren riego, poda, control de plagas y reemplazo, costos que se acumulan rápidamente en propiedades grandes. Una palmera de interior madura necesita riego, drenaje, fertilizante y un calendario de visitas de jardinero; un espécimen exterior en una posición expuesta al viento necesita tutores y retiro de frondas después de cada tormenta. Las palmeras artificiales solo necesitan un desempolvado ocasional. [Cubierta de Paja Ignífuga para Tiki Hut](/es/products/resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels). [Baldosa de paja makuti de coco para estructuras tropicales](/es/products/coconut-makuti-thatch-overlap-tile).
+Las palmeras reales requieren riego, poda, control de plagas y reemplazo, costos que se acumulan rápidamente en propiedades grandes. Una palmera de interior madura necesita riego, drenaje, fertilizante y un calendario de visitas de jardinero; un espécimen exterior en una posición expuesta al viento necesita tutores y retiro de frondas después de cada tormenta. Las palmeras artificiales solo necesitan un desempolvado ocasional.
 Para un complejo de 200 habitaciones con 60 palmeras entre lobby, terraza de piscina y entrada vehicular, solo la línea de mantenimiento suele ascender a cinco cifras al año antes de contar cualquier reemplazo.
 
 ## Apariencia perfecta todo el año
-Independientemente de la temporada o el clima, las palmeras artificiales mantienen su apariencia frondosa y verde. Sin frondas amarillentas, sin muerte estacional y sin brecha entre el día en que se planta una palmera y el día en que luce consolidada. [Baldosa de paja makuti de coco para estructuras tropicales](/es/products/coconut-makuti-thatch-overlap-tile).
+Independientemente de la temporada o el clima, las palmeras artificiales mantienen su apariencia frondosa y verde. Sin frondas amarillentas, sin muerte estacional y sin brecha entre el día en que se planta una palmera y el día en que luce consolidada.
 Esto importa sobre todo en el primer impacto. Un huésped que llega fuera de temporada ve el mismo dosel que uno que llega en temporada alta, algo que no ocurre con la plantación viva en la mayoría de los climas.
 
 ## Entorno libre de alergias
