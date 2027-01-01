@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="100tiki Synthetic Thatch Logo">
+  <polygon points="32,3 59,19 59,45 32,61 5,45 5,19" fill="#0F2942" stroke="#D97706" stroke-width="2.4"/>
+  <path d="M12 34 L32 16 L52 34" fill="none" stroke="#F59E0B" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 40 L32 25 L48 40" fill="none" stroke="#FDE68A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 40 L20 48 M28 36 L28 48 M36 36 L36 48 M44 40 L44 48" stroke="#D97706" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="15" y1="48" x2="49" y2="48" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

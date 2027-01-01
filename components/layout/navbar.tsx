@@ -38,7 +38,14 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-brand-navy/95 text-white backdrop-blur-md">
       <div className="container flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2 font-bold">
+        <Link href="/" className="flex items-center gap-2.5 font-bold">
+          <img
+            src="/logo.svg"
+            alt="100Tiki synthetic thatch logo"
+            width={34}
+            height={34}
+            className="h-8 w-8 shrink-0"
+          />
           <span className="text-lg text-brand-ocean">{SITE_NAME}</span>
         </Link>
 
