@@ -42,6 +42,21 @@ const CONTENT_BY_LOCALE: Record<string, Record<string, string>> = {
  * starts at the first paragraph. The localised bodies omit the title line
  * entirely, which the same regex tolerates.
  */
+/**
+ * Rewrite the product links that the markdown bodies carry so they resolve
+ * against the active locale. The ru/es bodies embed `/ru/products/…` and
+ * `/es/products/…`; locales that fall back to the English body (it/id/ja/
+ * fr/de) embed `/en/products/…`. Without this rewrite a fallback page would
+ * link to the English product page from a non-English URL.
+ */
+function rewriteLinks(raw: string, locale: string): string {
+  const prefix = locale === 'en' ? '/en' : `/${locale}`;
+  return raw.replace(
+    /\[(?:[^\]]*?)\]\(\/en\/products\/(\S+?)\)/g,
+    (match, slug) => match.replace('/en/products/', `${prefix}/products/`)
+  );
+}
+
 export function getBlogContent(slug: string, locale = 'en'): string {
   const post = getBlogPostBySlug(slug);
   if (!post) return '';
@@ -49,5 +64,8 @@ export function getBlogContent(slug: string, locale = 'en'): string {
   // locale that has no body for this post falls back to the English text.
   const byLocale: Record<string, string> = CONTENT_BY_LOCALE[locale] ?? EN_CONTENT;
   const raw = byLocale[post.contentFile] ?? EN_CONTENT[post.contentFile] ?? '';
-  return raw.replace(/^\s*#\s+.*(?:\r?\n)+/, '');
+  return rewriteLinks(
+    raw.replace(/^\s*#\s+.*(?:\r?\n)+/, ''),
+    locale
+  );
 }

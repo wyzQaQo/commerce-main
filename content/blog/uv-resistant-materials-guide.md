@@ -1,10 +1,10 @@
 # UV-Resistant Materials: A Buyer's Guide
 
-When sourcing artificial palm trees for outdoor use, understanding UV resistance is critical for product longevity. Two products that look identical in a showroom can diverge completely after eighteen months on a pool deck.
+When sourcing artificial palm trees for outdoor use, understanding UV resistance is critical for product longevity. Two products that look identical in a showroom can diverge completely after eighteen months on a pool deck. [Coastal Hurricane-Rated Class-A Fire-Retardant HDPE Palm Thatch Roof System](/en/products/coastal-hurricane-class-a-hdpe-palm-thatch-roof-system).
 
 ## What Is UV Rating?
 
-UV rating indicates how long a product maintains its color and structural integrity under direct sunlight. It is usually expressed as hours of accelerated weathering (QUV or Xenon-arc testing), not as a calendar warranty — a "5 year" claim and "2,000 test hours" are not the same statement, and only one of them is measurable.
+UV rating indicates how long a product maintains its color and structural integrity under direct sunlight. It is usually expressed as hours of accelerated weathering (QUV or Xenon-arc testing), not as a calendar warranty — a "5 year" claim and "2,000 test hours" are not the same statement, and only one of them is measurable. [Cadjan Thatch Roofing for Indonesian-Style Pavilions](/en/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
 
 Our standard outdoor products carry a **5+ year UV guarantee**, backed by accelerated weathering test data available on request.
 

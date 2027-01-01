@@ -1,10 +1,10 @@
 # 5 Tips for Your First Wholesale Palm Order
 
-Placing your first bulk order for artificial palm trees? Follow these tips for a smooth experience. Most first-order problems are not manufacturing problems — they are specification, timing or documentation problems that were avoidable before the PO was signed.
+Placing your first bulk order for artificial palm trees? Follow these tips for a smooth experience. Most first-order problems are not manufacturing problems — they are specification, timing or documentation problems that were avoidable before the PO was signed. [Synthetic Thatch Strip Panel for Hut and Pavilion Roofs](/en/products/thatch-strip-panel-for-hut-and-pavilion-roofs).
 
 ## 1. Request Samples First
 
-Always order 1–2 samples before committing to a large quantity. We ship samples within 7 business days.
+Always order 1–2 samples before committing to a large quantity. We ship samples within 7 business days. [Island Country Tropical Style Artificial Thatch Roofing Material](/en/products/island-country-tropical-artificial-thatch-roofing-material).
 
 Look at three things when the sample arrives, in this order: the colour under your own lighting (not the showroom's), the fold where the frond meets the stem, and the weight of the trunk. The fold is where cheap fronds crack first; the trunk weight tells you whether the internal core is the gauge that was quoted.
 

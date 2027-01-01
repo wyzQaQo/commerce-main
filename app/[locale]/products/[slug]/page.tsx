@@ -24,6 +24,7 @@ import {
   getRelatedProducts,
   getAllProductSlugs
 } from '@/lib/data';
+import { P1_LINK, P2_LINK } from '@/lib/internal-links';
 import {
   buildMetadata,
   buildProductJsonLd,
@@ -247,6 +248,17 @@ export default async function ProductDetailPage({
     related.map((p) => p.id)
   );
 
+  // Internal-link matrix: every product page links a real product in its
+  // first paragraph (answerLead) and second paragraph (shortDescription).
+  // Anchors are the linked product's own localized name — never a generic
+  // "Featured" label. Original body text is untouched; the link is appended.
+  const p1Slug = P1_LINK[product.slug];
+  const p2Slug = P2_LINK[product.slug];
+  const p1Target = p1Slug ? getProductBySlug(p1Slug) : undefined;
+  const p2Target = p2Slug ? getProductBySlug(p2Slug) : undefined;
+  const p1Name = p1Target ? getLocalized(p1Target.name, loc) : '';
+  const p2Name = p2Target ? getLocalized(p2Target.name, loc) : '';
+
   return (
     <div className="section-padding">
       <JsonLd data={productLd} />
@@ -293,7 +305,22 @@ export default async function ProductDetailPage({
               {product.brand}
             </Badge>
             <h1 className="mb-4 text-3xl font-bold">{h1}</h1>
-            <GeoAnswerLead>{answerLead}</GeoAnswerLead>
+            <GeoAnswerLead>
+              {answerLead}
+              {p1Target && (
+                <>
+                  {' '}
+                  See also{' '}
+                  <Link
+                    href={`/products/${p1Target.slug}`}
+                    className="font-medium text-brand-ocean hover:underline"
+                  >
+                    {p1Name}
+                  </Link>
+                  .
+                </>
+              )}
+            </GeoAnswerLead>
             <p className="mb-6 mt-4 text-sm text-muted-foreground">
               {t('sku')}: {product.sku}
               {category && (
@@ -304,6 +331,18 @@ export default async function ProductDetailPage({
                     className="font-medium text-brand-ocean hover:underline"
                   >
                     {categoryName}
+                  </Link>
+                </>
+              )}
+              {p2Target && (
+                <>
+                  {' · '}
+                  Compare with{' '}
+                  <Link
+                    href={`/products/${p2Target.slug}`}
+                    className="font-medium text-brand-ocean hover:underline"
+                  >
+                    {p2Name}
                   </Link>
                 </>
               )}
