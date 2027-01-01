@@ -4,7 +4,7 @@ When sourcing artificial palm trees for outdoor use, understanding UV resistance
 
 ## What Is UV Rating?
 
-UV rating indicates how long a product maintains its color and structural integrity under direct sunlight. It is usually expressed as hours of accelerated weathering (QUV or Xenon-arc testing), not as a calendar warranty — a "5 year" claim and "2,000 test hours" are not the same statement, and only one of them is measurable. [Cadjan Thatch Roofing for Indonesian-Style Pavilions](/en/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
+UV rating indicates how long a product maintains its color and structural integrity under direct sunlight. It is usually expressed as hours of accelerated weathering (QUV or Xenon-arc testing), not as a calendar warranty — a "5 year" claim and "2,000 test hours" are not the same statement, and only one of them is measurable. [Long Lifespan Synthetic Patio Thatch Roof Designs](/en/products/long-lifespan-synthetic-patio-thatch-roof-designs).
 
 Our standard outdoor products carry a **5+ year UV guarantee**, backed by accelerated weathering test data available on request.
 
