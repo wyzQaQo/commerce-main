@@ -1,10 +1,10 @@
 # Why Hotels Choose Artificial Palms Over Real Ones
 
-The hospitality industry is increasingly turning to artificial palm trees for lobby, pool, and outdoor landscaping. Here's why:
+The hospitality industry is increasingly turning to artificial palm trees for lobby, pool, and outdoor landscaping. Here's why: [Resort Hotel Villa Tiki Hut Fire Retardant Artificial Palm Thatch Roofing Panels](/en/products/resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels).
 
 ## Zero Maintenance Costs
 
-Real palms require watering, pruning, pest control, and replacement — costs that add up quickly across large properties. A mature indoor palm needs irrigation, drainage, fertiliser, and a gardener visit schedule; an outdoor specimen in a wind-exposed position needs staking and frond removal after every storm. Artificial palms need only occasional dusting.
+Real palms require watering, pruning, pest control, and replacement — costs that add up quickly across large properties. A mature indoor palm needs irrigation, drainage, fertiliser, and a gardener visit schedule; an outdoor specimen in a wind-exposed position needs staking and frond removal after every storm. Artificial palms need only occasional dusting. [Coconut Makuti Thatch Overlap Tile for Tropical Structures](/en/products/coconut-makuti-thatch-overlap-tile).
 
 For a 200-room resort with 60 palms across lobby, pool deck and driveway, the maintenance line alone typically runs to five figures a year before any replacement is counted.
 

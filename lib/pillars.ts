@@ -46,6 +46,13 @@ export interface PillarPage {
   productSlugs: string[];
   /** CTA label key + href. */
   cta: PillarLink;
+  /**
+   * Internal-link matrix (seo/internal-links-fix-20270102): product slugs to
+   * link inside the description (paragraph 1) and body[0] (paragraph 2).
+   * Anchors are the products' own localized names, rendered at runtime.
+   */
+  p1Slugs?: string[];
+  p2Slugs?: string[];
 }
 
 export const PILLARS: PillarPage[] = [
@@ -107,6 +114,14 @@ export const PILLARS: PillarPage[] = [
       'resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels',
       'fireproof-synthetic-safari-thatched-roof-covering-for-shed'
     ],
+    p1Slugs: [
+      'coastal-hurricane-class-a-hdpe-palm-thatch-roof-system',
+      'resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels'
+    ],
+    p2Slugs: [
+      'fireproof-synthetic-safari-thatched-roof-covering-for-shed',
+      'commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system'
+    ],
     cta: { labelKey: 'getFireQuote', href: '/contact' }
   },
   {
@@ -166,6 +181,14 @@ export const PILLARS: PillarPage[] = [
       'overwater-villa-salt-spray-ul94-v0-hdpe-tiki-thatch-shingle',
       'commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system'
     ],
+    p1Slugs: [
+      'coastal-hurricane-class-a-hdpe-palm-thatch-roof-system',
+      'overwater-villa-salt-spray-ul94-v0-hdpe-tiki-thatch-shingle'
+    ],
+    p2Slugs: [
+      'commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system',
+      'overwater-villa-artificial-kajan-thatch-roof'
+    ],
     cta: { labelKey: 'getFireQuote', href: '/contact' }
   },
   {
@@ -213,6 +236,14 @@ export const PILLARS: PillarPage[] = [
     productSlugs: [
       'reed-thatch-for-makuti-and-alang-alang-roofs',
       'overwater-villa-artificial-kajan-thatch-roof'
+    ],
+    p1Slugs: [
+      'reed-thatch-for-makuti-and-alang-alang-roofs',
+      'coconut-makuti-thatch-overlap-tile'
+    ],
+    p2Slugs: [
+      'cadjan-thatch-roofing-for-indonesian-style-pavilions',
+      'thatch-strip-panel-for-hut-and-pavilion-roofs'
     ],
     cta: { labelKey: 'getSaQuote', href: '/contact' }
   }

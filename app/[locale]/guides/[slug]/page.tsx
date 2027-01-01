@@ -46,6 +46,42 @@ function PillarBody({ pillar, loc }: { pillar: PillarPage; loc: Locale }) {
     de: 'Angebot anfordern'
   };
 
+  // Internal-link matrix: render product links inside the description
+  // (paragraph 1) and body[0] (paragraph 2). Anchors are the products' own
+  // localized names — never a generic "Featured" label. Original text is
+  // untouched; the link sentence is appended.
+  function linkSentence(slugs: string[] | undefined, lead: string) {
+    if (!slugs || slugs.length === 0) return null;
+    const targets = slugs
+      .map((sl) => getProductBySlug(sl))
+      .filter(Boolean) as NonNullable<ReturnType<typeof getProductBySlug>>[];
+    if (targets.length === 0) return null;
+    const names = targets.map((t) => getLocalized(t.name, loc));
+    const links = names.map(
+      (n, idx) => (
+        <Link
+          key={targets[idx].id}
+          href={`/products/${targets[idx].slug}`}
+          className="font-medium text-brand-ocean hover:underline"
+        >
+          {n}
+        </Link>
+      )
+    );
+    return (
+      <>
+        {lead}{' '}
+        {links.map((l, idx) => (
+          <span key={idx}>
+            {l}
+            {idx < links.length - 1 ? ', ' : ''}
+          </span>
+        ))}
+        .
+      </>
+    );
+  }
+
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -104,11 +140,17 @@ function PillarBody({ pillar, loc }: { pillar: PillarPage; loc: Locale }) {
           </nav>
 
           <h1 className="mb-4 text-3xl font-bold md:text-4xl">{pillar.h1}</h1>
-          <p className="mb-8 text-lg text-muted-foreground">{pillar.description}</p>
+          <p className="mb-8 text-lg text-muted-foreground">
+            {pillar.description}
+            {linkSentence(pillar.p1Slugs, 'See also')}
+          </p>
 
           <article className="space-y-4 text-sm leading-relaxed text-muted-foreground">
             {pillar.body.map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}>
+                {p}
+                {i === 0 && linkSentence(pillar.p2Slugs, 'Related products')}
+              </p>
             ))}
           </article>
 
