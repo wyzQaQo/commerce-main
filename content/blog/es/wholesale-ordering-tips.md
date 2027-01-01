@@ -3,11 +3,11 @@
 See also [Cubierta Sintética de Paja para Islas Tropicales](/es/products/island-country-tropical-artificial-thatch-roofing-material).
 
 ## 1. Solicite muestras primero
-Siempre pida 1–2 muestras antes de comprometerse con una cantidad grande. Enviamos muestras en un plazo de 7 días hábiles. [Panel de paja sintética para cubiertas de cabañas y pabellones](/es/products/thatch-strip-panel-for-hut-and-pavilion-roofs). [Cubierta Sintética de Paja para Islas Tropicales](/es/products/island-country-tropical-artificial-thatch-roofing-material).
+Siempre pida 1–2 muestras antes de comprometerse con una cantidad grande. Enviamos muestras en un plazo de 7 días hábiles.
 Revise tres cosas cuando llegue la muestra, en este orden: el color bajo su propia iluminación (no la de la sala de exhibición), el pliegue donde la fronda se une al tallo y el peso del tronco. El pliegue es donde primero se agrietan las frondas económicas; el peso del tronco le indica si el núcleo interno tiene el calibre que se cotizó.
 
 ## 2. Comprenda el MOQ
-Nuestro MOQ estándar es de 20 unidades por SKU. Los pedidos OEM personalizados comienzan en 50 unidades. Los pedidos con SKU mixtos pueden calificar para un MOQ reducido: consulte con su representante de ventas. [Cubierta Sintética de Paja para Islas Tropicales](/es/products/island-country-tropical-artificial-thatch-roofing-material).
+Nuestro MOQ estándar es de 20 unidades por SKU. Los pedidos OEM personalizados comienzan en 50 unidades. Los pedidos con SKU mixtos pueden calificar para un MOQ reducido: consulte con su representante de ventas.
 El MOQ se define por el montaje de moldeo y ensamblaje, no por el costo del material, y por eso varía con colores y alturas personalizados pero no con la cantidad sola. Si su proyecto necesita 12 unidades de una altura y 30 de otra, dígalo en la etapa de cotización y no después: la mezcla suele ser viable.
 
 ## 3. Planifique el plazo de envío
