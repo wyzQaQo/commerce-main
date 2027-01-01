@@ -1,12 +1,14 @@
 Al abastecerse de palmeras artificiales para uso exterior, comprender la resistencia a los rayos UV es fundamental para la longevidad del producto. Dos productos que se ven idénticos en una sala de exhibición pueden divergir por completo después de dieciocho meses en la terraza de una piscina. [Sistema de Techo de Paja HDPE Antihuracán Clase A para Resorts](/es/products/coastal-hurricane-class-a-hdpe-palm-thatch-roof-system).
 
+See also [Cubierta de cadjan para pabellones de estilo indonesio](/es/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
+
 ## ¿Qué es la clasificación UV?
-La clasificación UV indica cuánto tiempo un producto mantiene su color y su integridad estructural bajo la luz solar directa. Por lo general se expresa en horas de envejecimiento acelerado (ensayos QUV o Xenon-arc), no como una garantía calendario: una afirmación de «5 años» y «2,000 horas de ensayo» no son la misma declaración, y solo una de ellas es medible.
+La clasificación UV indica cuánto tiempo un producto mantiene su color y su integridad estructural bajo la luz solar directa. Por lo general se expresa en horas de envejecimiento acelerado (ensayos QUV o Xenon-arc), no como una garantía calendario: una afirmación de «5 años» y «2,000 horas de ensayo» no son la misma declaración, y solo una de ellas es medible. [Sistema de Techo de Paja HDPE Antihuracán Clase A para Resorts](/es/products/coastal-hurricane-class-a-hdpe-palm-thatch-roof-system). [Cubierta de cadjan para pabellones de estilo indonesio](/es/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
 Nuestros productos exteriores estándar cuentan con una **garantía UV de 5+ años**, respaldada por datos de ensayos de envejecimiento acelerado disponibles a solicitud.
 
 ## Por qué la degradación UV importa comercialmente
-El modo de falla no es dramático. Primero se decoloran las frondas, luego aparece un polvo blanquecino en la superficie, después el polímero se vuelve quebradizo y se agrieta en las líneas de pliegue donde la hoja se une al tallo. Una vez que comienzan las grietas, la carga del viento termina el trabajo.
-Para un hotel, esto se manifiesta como una diferencia de color visible entre palmeras instaladas en distintos años, lo que los huéspedes interpretan como abandono, y es costoso de corregir porque el reemplazo debe hacerse en lotes que coincidan. [Cubierta de cadjan para pabellones de estilo indonesio](/es/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
+El modo de falla no es dramático. Primero se decoloran las frondas, luego aparece un polvo blanquecino en la superficie, después el polímero se vuelve quebradizo y se agrieta en las líneas de pliegue donde la hoja se une al tallo. Una vez que comienzan las grietas, la carga del viento termina el trabajo. [Cubierta de cadjan para pabellones de estilo indonesio](/es/products/cadjan-thatch-roofing-for-indonesian-style-pavilions).
+Para un hotel, esto se manifiesta como una diferencia de color visible entre palmeras instaladas en distintos años, lo que los huéspedes interpretan como abandono, y es costoso de corregir porque el reemplazo debe hacerse en lotes que coincidan.
 
 ## Tipos de material
 ### PE (Polietileno)
