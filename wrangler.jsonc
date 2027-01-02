@@ -1,9 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "palmgrass-b2b",
-  "main": ".open-next/worker.js",
+  "main": "cf-edge-worker.mjs",
   "compatibility_date": "2026-03-01",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -12,6 +15,12 @@
     {
       "binding": "WORKER_SELF_REFERENCE",
       "service": "palmgrass-b2b"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "EDGE_CACHE_KV",
+      "id": "5d3d6f843e3e4a93b35ad4bec59dbcd6"
     }
   ]
 }
