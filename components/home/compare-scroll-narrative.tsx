@@ -6,6 +6,9 @@ import { useTranslations } from 'next-intl';
 import { gsap, ScrollTrigger, registerGsapPlugins } from '@/lib/gsap/register';
 import { CoastalHorizon } from '@/components/effects/coastal-horizon';
 import { ShineBorder } from '@/components/motion/shine-border';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P2_LINK } from '@/lib/internal-links';
+import type { Locale } from '@/lib/types';
 import { Shield, Sun, Waves, Wind } from 'lucide-react';
 
 const NATURAL_IMAGE = '/images/compare/natural-thatch.jpg';
@@ -19,7 +22,11 @@ const FEATURES = [
 ];
 
 /** Apple-style pinned scroll narrative: natural dissolves into synthetic + chips fly in */
-export function CompareScrollNarrative() {
+interface CompareScrollNarrativeProps {
+  locale: Locale;
+}
+
+export function CompareScrollNarrative({ locale }: CompareScrollNarrativeProps) {
   const t = useTranslations('thatchCompare');
   const sectionRef = useRef<HTMLElement>(null);
   const pinRef = useRef<HTMLDivElement>(null);
@@ -115,6 +122,13 @@ export function CompareScrollNarrative() {
             </h2>
             <p ref={subtitleRef} className="mx-auto max-w-2xl text-white/70">
               {t('subtitle')}
+              {" "}
+              <ProductLinkSentence
+                slugs={PAGE_P2_LINK[""]}
+                locale={locale}
+                lead="Compare with"
+                linkClassName="font-medium text-sky-300 underline hover:text-white"
+              />
             </p>
           </div>
 

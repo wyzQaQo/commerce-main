@@ -45,7 +45,7 @@ export default async function HomePage({
   return (
     <>
       <HeroCarousel locale={loc} />
-      <CompareScrollNarrative />
+      <CompareScrollNarrative locale={loc} />
       <div className="cv-section">
         <CategoryGrid locale={loc} />
       </div>

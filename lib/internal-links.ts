@@ -186,3 +186,41 @@ export const BLOG_LINK: Record<string, Record<string, { p1: string; p2: string }
     }
   }
 };
+// ---------------------------------------------------------------------------
+// Page-level internal-link matrix (seo/internal-links-fix-20270102 · phase 2).
+//
+// Phase 1 covered the 216 content pages (blog / guide / product detail). The
+// remaining 56 pages are the 7 route templates (home, about, contact, projects,
+// blog index, guides index, products index) x 8 locales. Each gets a link
+// sentence inside <main>'s first <p> and second <p>; anchors are the linked
+// product's localized name (getLocalized) rendered by <ProductLinkSentence>
+// (components/seo/product-link-sentence.tsx), and every slug is resolved with
+// getProductBySlug so a typo can never emit a dead link.
+//
+// Allocation favours the products with the fewest phase-1 inlinks
+// (long-lifespan 6, artificial-palm-leaf 8, plastic-gazebo 8, seaview-villa 8,
+// then the 16-link group); every one of the 21 products gets at least one
+// route (8 new links).
+// ---------------------------------------------------------------------------
+
+/** route slug (segment after /<locale>/) -> product slugs linked in paragraph 1 */
+export const PAGE_P1_LINK: Record<string, string[]> = {
+  '': ['coastal-hurricane-class-a-hdpe-palm-thatch-roof-system', 'fireproof-synthetic-safari-thatched-roof-covering-for-shed'],
+  about: ['palm-thatch-roof-covering-manufacturer', 'artificial-palm-leaf-thatch-panels'],
+  contact: ['custom-plastic-coconut-thatch-roof-resort-seaview-villa', 'coastal-hurricane-class-a-hdpe-palm-thatch-roof-system'],
+  projects: ['commercial-resort-hurricane-lock-ridge-hip-hdpe-thatch-system', 'overwater-villa-artificial-kajan-thatch-roof'],
+  blog: ['resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels', 'long-lifespan-synthetic-patio-thatch-roof-designs'],
+  guides: ['coastal-hurricane-class-a-hdpe-palm-thatch-roof-system', 'fireproof-synthetic-safari-thatched-roof-covering-for-shed'],
+  products: ['plastic-thatch-roof-tiles-gazebo-construction-png', 'artificial-palm-leaf-thatch-panels']
+};
+
+/** route slug -> product slugs linked in paragraph 2 */
+export const PAGE_P2_LINK: Record<string, string[]> = {
+  '': ['thatch-strip-panel-for-hut-and-pavilion-roofs', 'modern-looking-garden-gazebo-thatch-roofing'],
+  about: ['coconut-makuti-thatch-overlap-tile', 'reed-thatch-for-makuti-and-alang-alang-roofs'],
+  contact: ['resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels', 'custom-plastic-coconut-thatch-roof-resort-seaview-villa'],
+  projects: ['tropical-palm-thatch-roof-tile-overlay', 'customizable-imitation-nipa-thatch-roof-panels'],
+  blog: ['island-country-tropical-artificial-thatch-roofing-material', 'zoo-park-artificial-nipa-hut-thatch-roof-manufacturer'],
+  guides: ['overwater-villa-salt-spray-ul94-v0-hdpe-tiki-thatch-shingle', 'cadjan-thatch-roofing-for-indonesian-style-pavilions'],
+  products: ['long-lifespan-synthetic-patio-thatch-roof-designs', 'woven-thatch-mat-roll-for-ceiling-and-canopy']
+};

@@ -3,6 +3,8 @@ import { ProductsHero } from '@/components/products/products-hero';
 import { ProductsListPanel } from '@/components/products/products-list-panel';
 import { ProductsSidebar } from '@/components/products/products-sidebar';
 import { IndexGuide } from '@/components/sections/index-guide';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P1_LINK, PAGE_P2_LINK } from '@/lib/internal-links';
 import { products } from '@/lib/data';
 import { SITE_URL } from '@/lib/constants';
 import { buildMetadata } from '@/lib/metadata';
@@ -90,7 +92,14 @@ export default async function ProductsPage({
 
       {/* The H1 used to be the bare nav label "Products" ("Productos",
               "Продукция"), which gives a crawler no category signal at all. */}
-      <ProductsHero title={t('h1')} description={t('description')} />
+      <ProductsHero
+        title={t('h1')}
+        description={t('description')}
+        lead={<ProductLinkSentence slugs={PAGE_P2_LINK.products} locale={loc} lead="Related products:" linkClassName="font-medium text-sky-300 underline hover:text-white" />}
+      >
+        {' '}
+        <ProductLinkSentence slugs={PAGE_P1_LINK.products} locale={loc} lead="See also" linkClassName="font-medium text-sky-300 underline hover:text-white" />
+      </ProductsHero>
 
       <div className="container w-full max-w-screen-2xl py-10 md:py-14">
         <div className="flex w-full flex-col gap-8 xl:flex-row xl:items-start">

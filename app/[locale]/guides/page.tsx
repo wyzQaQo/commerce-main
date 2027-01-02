@@ -2,6 +2,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { getPillarBySlug, getAllPillarSlugs } from '@/lib/pillars';
 import { buildMetadata } from '@/lib/metadata';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P1_LINK, PAGE_P2_LINK } from '@/lib/internal-links';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
@@ -32,14 +34,20 @@ export default async function GuidesIndex({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('products');
+  const loc = locale as Locale;
   const slugs = getAllPillarSlugs();
 
   return (
     <div className="section-padding">
       <div className="container max-w-screen-lg">
         <h1 className="mb-4 text-3xl font-bold md:text-4xl">{t('buyerGuides')}</h1>
-        <p className="mb-8 text-lg text-muted-foreground">
+        <p className="mb-3 text-lg text-muted-foreground">
           Technical buyer guides for commercial synthetic thatch roofing — coastal hurricane-rated Class-A HDPE systems, fire-retardant certifications and container import pricing.
+          {' '}
+          <ProductLinkSentence slugs={PAGE_P1_LINK.guides} locale={loc} lead="See also" />
+        </p>
+        <p className="mb-8 text-lg text-muted-foreground">
+          <ProductLinkSentence slugs={PAGE_P2_LINK.guides} locale={loc} lead="Related products:" />
         </p>
         <ul className="space-y-4">
           {slugs.map((slug) => {
