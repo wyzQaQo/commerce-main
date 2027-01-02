@@ -2,6 +2,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ProjectCard } from '@/components/projects/project-card';
 import { projects } from '@/lib/data';
 import { IndexGuide } from '@/components/sections/index-guide';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P1_LINK, PAGE_P2_LINK } from '@/lib/internal-links';
 import { buildMetadata } from '@/lib/metadata';
 import type { Locale } from '@/lib/types';
 import { routing } from '@/i18n/routing';
@@ -40,7 +42,14 @@ export default async function ProjectsPage({
       <div className="container">
         <div className="mb-10">
           <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('h1')}</h1>
-          <p className="text-muted-foreground">{t('description')}</p>
+          <p className="mb-3 text-muted-foreground">
+            {t('description')}
+            {' '}
+            <ProductLinkSentence slugs={PAGE_P1_LINK.projects} locale={loc} lead="See also" />
+          </p>
+          <p className="text-muted-foreground">
+            <ProductLinkSentence slugs={PAGE_P2_LINK.projects} locale={loc} lead="Related products:" />
+          </p>
         </div>
         <div className="grid gap-8 sm:grid-cols-2">
           {projects.map((project) => (

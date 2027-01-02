@@ -4,6 +4,8 @@ import { Link, routing } from '@/i18n/routing';
 import { blogPosts, getLocalized } from '@/lib/data';
 import { buildMetadata } from '@/lib/metadata';
 import { IndexGuide } from '@/components/sections/index-guide';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P1_LINK, PAGE_P2_LINK } from '@/lib/internal-links';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
@@ -40,7 +42,14 @@ export default async function BlogPage({
       <div className="container">
         <div className="mb-10">
           <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('h1')}</h1>
-          <p className="text-muted-foreground">{t('description')}</p>
+          <p className="mb-3 text-muted-foreground">
+            {t('description')}
+            {' '}
+            <ProductLinkSentence slugs={PAGE_P1_LINK.blog} locale={loc} lead="See also" />
+          </p>
+          <p className="text-muted-foreground">
+            <ProductLinkSentence slugs={PAGE_P2_LINK.blog} locale={loc} lead="Related products:" />
+          </p>
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => (

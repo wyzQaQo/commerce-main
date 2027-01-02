@@ -41,6 +41,7 @@ export default async function AboutPage({
         legalName={t('legalName')}
         title={t('h1')}
         description={t('description')}
+        locale={locale as Locale}
       />
       <AboutPageContent locale={locale as Locale} />
     </>

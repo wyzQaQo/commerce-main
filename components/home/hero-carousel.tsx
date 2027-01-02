@@ -128,6 +128,7 @@ export function HeroCarousel({ locale }: HeroCarouselProps) {
                 title={getLocalized(current.title, locale)}
                 subtitle={getLocalized(current.subtitle, locale)}
                 ctaLabel={getLocalized(current.cta, locale)}
+                locale={locale}
               />
             </div>
 

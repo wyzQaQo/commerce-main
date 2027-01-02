@@ -8,6 +8,9 @@ import {
 } from '@/lib/constants';
 import { buildMetadata } from '@/lib/metadata';
 import { IndexGuide } from '@/components/sections/index-guide';
+import { ProductLinkSentence } from '@/components/seo/product-link-sentence';
+import { PAGE_P1_LINK, PAGE_P2_LINK } from '@/lib/internal-links';
+import type { Locale } from '@/lib/types';
 import { routing } from '@/i18n/routing';
 
 export function generateStaticParams() {
@@ -37,13 +40,21 @@ export default async function ContactPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('contact');
+  const loc = locale as Locale;
 
   return (
     <div className="section-padding">
       <div className="container grid gap-12 lg:grid-cols-2">
         <div>
           <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('h1')}</h1>
-          <p className="mb-8 text-muted-foreground">{t('description')}</p>
+          <p className="mb-3 text-muted-foreground">
+            {t('description')}
+            {' '}
+            <ProductLinkSentence slugs={PAGE_P1_LINK.contact} locale={loc} lead="See also" />
+          </p>
+          <p className="mb-8 text-muted-foreground">
+            <ProductLinkSentence slugs={PAGE_P2_LINK.contact} locale={loc} lead="Related products:" />
+          </p>
           <ul className="space-y-3 text-sm text-muted-foreground">
             <li>{CONTACT_ADDRESS}</li>
             <li>
