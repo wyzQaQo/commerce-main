@@ -23,22 +23,21 @@ export function AboutHero({ founded, legalName, title, description, locale }: Ab
           {founded}
         </div>
         <h1 className="mb-3 max-w-3xl text-3xl font-bold text-white md:text-5xl">{title}</h1>
-        <p className="mb-3 max-w-2xl text-base text-white/75 md:text-lg">
+        <p className="mb-3 max-w-3xl text-base text-white/80 md:text-lg">
           {description}
-          {" "}
           <ProductLinkSentence
             slugs={PAGE_P1_LINK.about}
             locale={locale}
-            lead="See also"
-            linkClassName="font-medium text-sky-300 underline hover:text-white"
+            lead="Featured systems:"
+            variant="dark"
           />
         </p>
-        <p className="mb-4 max-w-2xl text-base text-white/70 md:text-lg">
+        <p className="mb-5 max-w-3xl text-base text-white/75 md:text-lg">
           <ProductLinkSentence
             slugs={PAGE_P2_LINK.about}
             locale={locale}
             lead="Related products:"
-            linkClassName="font-medium text-sky-300 underline hover:text-white"
+            variant="dark"
           />
         </p>
         <p className="text-sm font-medium text-sky-200/80">{legalName}</p>

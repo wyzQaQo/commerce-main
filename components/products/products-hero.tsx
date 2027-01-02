@@ -22,12 +22,12 @@ export function ProductsHero({ title, description, children, lead }: ProductsHer
           B2B Export Catalog
         </div>
         <h1 className="mb-4 max-w-3xl text-3xl font-bold text-white md:text-5xl">{title}</h1>
-        <p className="max-w-2xl text-base text-white/75 md:text-lg">
+        <p className="max-w-3xl text-base text-white/80 md:text-lg">
           {description}
           {children}
         </p>
         {lead ? (
-          <p className="mt-3 max-w-2xl text-sm text-white/70 md:text-base">{lead}</p>
+          <p className="mt-3 max-w-3xl text-sm text-white/75 md:text-base">{lead}</p>
         ) : null}
       </div>
     </section>

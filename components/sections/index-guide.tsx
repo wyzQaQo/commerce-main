@@ -28,19 +28,35 @@ export async function IndexGuide({
   if (!guide?.items?.length) return null;
 
   return (
-    <section className="container mt-16 max-w-screen-lg">
-      <h2 className="mb-4 text-2xl font-bold md:text-3xl">{guide.title}</h2>
-      <p className="mb-8 text-muted-foreground">{guide.body}</p>
-      <dl className="grid gap-6 sm:grid-cols-2">
-        {guide.items.map((item) => (
-          <div key={item.term}>
-            <dt className="mb-1 font-semibold">{item.term}</dt>
-            <dd className="text-sm leading-relaxed text-muted-foreground">
-              {item.detail}
-            </dd>
-          </div>
-        ))}
-      </dl>
+    <section className="container mt-12 max-w-screen-2xl">
+      <div className="rounded-2xl border border-sky-100/90 bg-gradient-to-br from-white via-sky-50/30 to-amber-50/25 p-6 shadow-sm md:p-10">
+        <div className="max-w-3xl">
+          <h2 className="mb-3 text-2xl font-bold tracking-tight text-brand-navy md:text-3xl">
+            {guide.title}
+          </h2>
+          <p className="mb-8 text-sm leading-relaxed text-muted-foreground md:text-base">
+            {guide.body}
+          </p>
+        </div>
+        <dl className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {guide.items.map((item, idx) => (
+            <div
+              key={item.term}
+              className="rounded-xl border border-slate-200/75 bg-white/90 p-5 shadow-xs transition-all hover:border-sky-200 hover:shadow-md"
+            >
+              <dt className="mb-2 flex items-start gap-2.5 font-semibold text-brand-navy">
+                <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky-100 text-[11px] font-bold text-brand-ocean">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                <span>{item.term}</span>
+              </dt>
+              <dd className="text-sm leading-relaxed text-muted-foreground">
+                {item.detail}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
     </section>
   );
 }

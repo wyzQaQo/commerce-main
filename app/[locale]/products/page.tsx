@@ -42,11 +42,8 @@ export default async function ProductsPage({
 
   return (
     <div className="min-h-screen w-full bg-gradient-to-b from-sky-50/40 to-white">
-      {/* The grid below is a client component behind Suspense, so the product
-          URLs it renders are not in the server HTML a crawler fetches — the hub
-          measured zero crawlable links to its own 36 product pages. This block
-          emits the same links server-side, which both gives crawlers the paths
-          and carries the ItemList graph saying "this URL indexes the range". */}
+      {/* NOTE: 产品链接已通过 ProductsListPanel 的 SSR 静态产品网格直出，不再在 Hero 顶部堆砌破坏视觉的纯文字链接墙；
+          同时保留 ItemList 与 BreadcrumbList JSON-LD 结构化数据，确保搜索引擎完整索引全部 SKU。 */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -78,27 +75,15 @@ export default async function ProductsPage({
           })
         }}
       />
-      <nav aria-label="Product index" className="container w-full max-w-screen-2xl pt-6">
-        <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-sky-700">
-          {products.map((p) => (
-            <li key={p.slug}>
-              <a href={`/${locale}/products/${p.slug}`}>
-                {p.name[loc] ?? p.name.en}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
 
       {/* The H1 used to be the bare nav label "Products" ("Productos",
               "Продукция"), which gives a crawler no category signal at all. */}
       <ProductsHero
         title={t('h1')}
         description={t('description')}
-        lead={<ProductLinkSentence slugs={PAGE_P2_LINK.products} locale={loc} lead="Related products:" linkClassName="font-medium text-sky-300 underline hover:text-white" />}
+        lead={<ProductLinkSentence slugs={PAGE_P2_LINK.products} locale={loc} lead="Related products:" variant="dark" />}
       >
-        {' '}
-        <ProductLinkSentence slugs={PAGE_P1_LINK.products} locale={loc} lead="See also" linkClassName="font-medium text-sky-300 underline hover:text-white" />
+        <ProductLinkSentence slugs={PAGE_P1_LINK.products} locale={loc} lead="Featured systems:" variant="dark" />
       </ProductsHero>
 
       <div className="container w-full max-w-screen-2xl py-10 md:py-14">
@@ -109,10 +94,10 @@ export default async function ProductsPage({
           <ProductsSidebar />
         </div>
       </div>
-      <IndexGuide namespace="products" />
-      {/* A second block: the route measured 255 words in en and 228 in ru, the
-          shortest index page on the site. */}
-      <IndexGuide namespace="products" slot="guide2" />
+      <div className="pb-16">
+        <IndexGuide namespace="products" />
+        <IndexGuide namespace="products" slot="guide2" />
+      </div>
     </div>
   );
 }
